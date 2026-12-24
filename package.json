@@ -1,0 +1,13 @@
+{
+  "description": "Les Batostyles et la lecture — cartes Lecture basique, Lecture spéciale et Obstacle à valider, avec classement des participants.",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "batostyles-et-la-lecture",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}

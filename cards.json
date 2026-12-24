@@ -1,0 +1,458 @@
+[
+  {
+    "key": "basique-1",
+    "category": "Lecture basique",
+    "number": 1,
+    "name": "Le petit grignoteur de mots",
+    "tl": null,
+    "points": 5,
+    "typeLabel": "Livre 1",
+    "image": "/cards/basique-1.jpg"
+  },
+  {
+    "key": "basique-2",
+    "category": "Lecture basique",
+    "number": 2,
+    "name": "Le mangeur de pages",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Livre 2",
+    "image": "/cards/basique-2.jpg"
+  },
+  {
+    "key": "basique-3",
+    "category": "Lecture basique",
+    "number": 3,
+    "name": "Le lecteur ventouse",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Livre 3",
+    "image": "/cards/basique-3.jpg"
+  },
+  {
+    "key": "basique-4",
+    "category": "Lecture basique",
+    "number": 4,
+    "name": "Le lecteur increvable",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Livre 4",
+    "image": "/cards/basique-4.jpg"
+  },
+  {
+    "key": "basique-5",
+    "category": "Lecture basique",
+    "number": 5,
+    "name": "Le marathonien des mots",
+    "tl": null,
+    "points": 30,
+    "typeLabel": "Livre 5",
+    "image": "/cards/basique-5.jpg"
+  },
+  {
+    "key": "basique-6",
+    "category": "Lecture basique",
+    "number": 6,
+    "name": "Le réveil des mots",
+    "tl": null,
+    "points": 5,
+    "typeLabel": "Livre 6",
+    "image": "/cards/basique-6.jpg"
+  },
+  {
+    "key": "basique-7",
+    "category": "Lecture basique",
+    "number": 7,
+    "name": "La bouche infatigable",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Livre 7",
+    "image": "/cards/basique-7.jpg"
+  },
+  {
+    "key": "basique-8",
+    "category": "Lecture basique",
+    "number": 8,
+    "name": "Le dompteur de virgules",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Livre 8",
+    "image": "/cards/basique-8.jpg"
+  },
+  {
+    "key": "basique-9",
+    "category": "Lecture basique",
+    "number": 9,
+    "name": "Le caméléon des voix",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Livre 9",
+    "image": "/cards/basique-9.jpg"
+  },
+  {
+    "key": "basique-10",
+    "category": "Lecture basique",
+    "number": 10,
+    "name": "Le conteur sans panne",
+    "tl": null,
+    "points": 25,
+    "typeLabel": "Livre 10",
+    "image": "/cards/basique-10.jpg"
+  },
+  {
+    "key": "basique-11",
+    "category": "Lecture basique",
+    "number": 11,
+    "name": "Le turbo des syllabes",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Livre 11",
+    "image": "/cards/basique-11.jpg"
+  },
+  {
+    "key": "basique-12",
+    "category": "Lecture basique",
+    "number": 12,
+    "name": "La fusée des mots",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Livre 12",
+    "image": "/cards/basique-12.jpg"
+  },
+  {
+    "key": "basique-13",
+    "category": "Lecture basique",
+    "number": 13,
+    "name": "Le chasseur de bafouilles",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Livre 13",
+    "image": "/cards/basique-13.jpg"
+  },
+  {
+    "key": "basique-14",
+    "category": "Lecture basique",
+    "number": 14,
+    "name": "Le pilote de mots",
+    "tl": null,
+    "points": 30,
+    "typeLabel": "Livre 14",
+    "image": "/cards/basique-14.jpg"
+  },
+  {
+    "key": "basique-15",
+    "category": "Lecture basique",
+    "number": 15,
+    "name": "Le détective des pages",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Livre 15",
+    "image": "/cards/basique-15.jpg"
+  },
+  {
+    "key": "basique-16",
+    "category": "Lecture basique",
+    "number": 16,
+    "name": "Le chercheur de mots perdus",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Livre 16",
+    "image": "/cards/basique-16.jpg"
+  },
+  {
+    "key": "basique-17",
+    "category": "Lecture basique",
+    "number": 17,
+    "name": "Le devin des pages",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Livre 17",
+    "image": "/cards/basique-17.jpg"
+  },
+  {
+    "key": "basique-18",
+    "category": "Lecture basique",
+    "number": 18,
+    "name": "Le presse-livre",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Livre 18",
+    "image": "/cards/basique-18.jpg"
+  },
+  {
+    "key": "basique-19",
+    "category": "Lecture basique",
+    "number": 19,
+    "name": "Le critique à lunettes",
+    "tl": null,
+    "points": 25,
+    "typeLabel": "Livre 19",
+    "image": "/cards/basique-19.jpg"
+  },
+  {
+    "key": "basique-20",
+    "category": "Lecture basique",
+    "number": 20,
+    "name": "Le cerveau bibliothèque",
+    "tl": null,
+    "points": 30,
+    "typeLabel": "Livre 20",
+    "image": "/cards/basique-20.jpg"
+  },
+  {
+    "key": "speciale-1",
+    "category": "Lecture spéciale",
+    "number": 1,
+    "name": "Le sac à pages",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Roman d'aventure",
+    "image": "/cards/speciale-1.jpg"
+  },
+  {
+    "key": "speciale-2",
+    "category": "Lecture spéciale",
+    "number": 2,
+    "name": "Le rigolomètre",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Roman humoristique",
+    "image": "/cards/speciale-2.jpg"
+  },
+  {
+    "key": "speciale-3",
+    "category": "Lecture spéciale",
+    "number": 3,
+    "name": "L'enquêteur de marge",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Roman policier",
+    "image": "/cards/speciale-3.jpg"
+  },
+  {
+    "key": "speciale-4",
+    "category": "Lecture spéciale",
+    "number": 4,
+    "name": "La machine à bouquins",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Roman historique",
+    "image": "/cards/speciale-4.jpg"
+  },
+  {
+    "key": "speciale-5",
+    "category": "Lecture spéciale",
+    "number": 5,
+    "name": "Le trouillomètre",
+    "tl": null,
+    "points": 25,
+    "typeLabel": "Roman fantastique",
+    "image": "/cards/speciale-5.jpg"
+  },
+  {
+    "key": "speciale-6",
+    "category": "Lecture spéciale",
+    "number": 6,
+    "name": "L'astronaute à marque-page",
+    "tl": null,
+    "points": 25,
+    "typeLabel": "Roman de science-fiction",
+    "image": "/cards/speciale-6.jpg"
+  },
+  {
+    "key": "speciale-7",
+    "category": "Lecture spéciale",
+    "number": 7,
+    "name": "Le rideau bavard",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Pièce de théâtre",
+    "image": "/cards/speciale-7.jpg"
+  },
+  {
+    "key": "speciale-8",
+    "category": "Lecture spéciale",
+    "number": 8,
+    "name": "Le rimeur à ressort",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Poésie",
+    "image": "/cards/speciale-8.jpg"
+  },
+  {
+    "key": "speciale-9",
+    "category": "Lecture spéciale",
+    "number": 9,
+    "name": "Le moraloscope",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Fable",
+    "image": "/cards/speciale-9.jpg"
+  },
+  {
+    "key": "speciale-10",
+    "category": "Lecture spéciale",
+    "number": 10,
+    "name": "Le baliseur d'histoires",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Conte",
+    "image": "/cards/speciale-10.jpg"
+  },
+  {
+    "key": "speciale-11",
+    "category": "Lecture spéciale",
+    "number": 11,
+    "name": "L'attrape-émotions",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Roman réaliste",
+    "image": "/cards/speciale-11.jpg"
+  },
+  {
+    "key": "speciale-12",
+    "category": "Lecture spéciale",
+    "number": 12,
+    "name": "Le miroir à souvenirs",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Autobiographie / Témoignage",
+    "image": "/cards/speciale-12.jpg"
+  },
+  {
+    "key": "speciale-13",
+    "category": "Lecture spéciale",
+    "number": 13,
+    "name": "Le dompteur de bulles",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Bande dessinée",
+    "image": "/cards/speciale-13.jpg"
+  },
+  {
+    "key": "speciale-14",
+    "category": "Lecture spéciale",
+    "number": 14,
+    "name": "Le cartable qui bulle",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "BD documentaire",
+    "image": "/cards/speciale-14.jpg"
+  },
+  {
+    "key": "speciale-15",
+    "category": "Lecture spéciale",
+    "number": 15,
+    "name": "Le lecteur à sens unique",
+    "tl": null,
+    "points": 10,
+    "typeLabel": "Manga",
+    "image": "/cards/speciale-15.jpg"
+  },
+  {
+    "key": "speciale-16",
+    "category": "Lecture spéciale",
+    "number": 16,
+    "name": "Le méga-résumeur",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Manga",
+    "image": "/cards/speciale-16.jpg"
+  },
+  {
+    "key": "speciale-17",
+    "category": "Lecture spéciale",
+    "number": 17,
+    "name": "L'archéologue des articles",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Magazine historique",
+    "image": "/cards/speciale-17.jpg"
+  },
+  {
+    "key": "speciale-18",
+    "category": "Lecture spéciale",
+    "number": 18,
+    "name": "Le labo des mots",
+    "tl": null,
+    "points": 25,
+    "typeLabel": "Magazine scientifique",
+    "image": "/cards/speciale-18.jpg"
+  },
+  {
+    "key": "speciale-19",
+    "category": "Lecture spéciale",
+    "number": 19,
+    "name": "Le safari des pages",
+    "tl": null,
+    "points": 15,
+    "typeLabel": "Magazine nature",
+    "image": "/cards/speciale-19.jpg"
+  },
+  {
+    "key": "speciale-20",
+    "category": "Lecture spéciale",
+    "number": 20,
+    "name": "Le globe-trotteur de kiosque",
+    "tl": null,
+    "points": 20,
+    "typeLabel": "Magazine géographique",
+    "image": "/cards/speciale-20.jpg"
+  },
+  {
+    "key": "obstacle-1",
+    "category": "Obstacle",
+    "number": 1,
+    "name": "L'empêcheur d'apprendre",
+    "tl": 10,
+    "typeLabel": null,
+    "image": "/cards/obstacle-1.jpg"
+  },
+  {
+    "key": "obstacle-2",
+    "category": "Obstacle",
+    "number": 2,
+    "name": "Le monstre de la flemme",
+    "tl": 30,
+    "typeLabel": null,
+    "image": "/cards/obstacle-2.jpg"
+  },
+  {
+    "key": "obstacle-3",
+    "category": "Obstacle",
+    "number": 3,
+    "name": "Le monstre chronophage",
+    "tl": 10,
+    "typeLabel": null,
+    "image": "/cards/obstacle-3.jpg"
+  },
+  {
+    "key": "obstacle-4",
+    "category": "Obstacle",
+    "number": 4,
+    "name": "Le monstre de la confusion",
+    "tl": 25,
+    "typeLabel": null,
+    "image": "/cards/obstacle-4.jpg"
+  },
+  {
+    "key": "obstacle-5",
+    "category": "Obstacle",
+    "number": 5,
+    "name": "Le monstre briseur d'alliance",
+    "tl": 20,
+    "typeLabel": null,
+    "image": "/cards/obstacle-5.jpg"
+  },
+  {
+    "key": "banco-1",
+    "category": "Banco",
+    "number": 1,
+    "name": "Banco : je mise sur ma lecture !",
+    "tl": null,
+    "typeLabel": "Carte Banco Lecteur",
+    "mode": "banco1",
+    "pointsLabel": "Réussi : points de la carte lecture × 10 · Raté : −points de la carte lecture",
+    "image": "/cards/banco-1.jpg"
+  }
+]

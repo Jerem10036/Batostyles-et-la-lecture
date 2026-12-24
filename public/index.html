@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Batostyles et la lecture</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🃏 Les Batostyles et la lecture</h1>
+  <p class="tagline">Lis, valide tes cartes et collectionne les 45 cartes !</p>
+  <div id="player-bar" hidden>
+    <span id="player-name"></span>
+    <span id="player-points" class="points-badge"></span>
+    <span id="player-collection" class="points-badge"></span>
+    <button id="logout-btn" type="button">Se déconnecter</button>
+  </div>
+</header>
+
+<main>
+  <!-- Connexion / inscription -->
+  <section id="auth-section">
+    <div class="auth-tabs">
+      <button id="tab-login" type="button" class="active">Se connecter</button>
+      <button id="tab-register" type="button">S'inscrire</button>
+    </div>
+    <form id="auth-form">
+      <label>Prénom <input id="first-name" required maxlength="50" autocomplete="given-name"></label>
+      <label>Nom <input id="last-name" required maxlength="50" autocomplete="family-name"></label>
+      <label>Code personnel
+        <input id="code" type="password" required minlength="4" maxlength="64" autocomplete="current-password">
+      </label>
+      <p id="auth-hint" class="hint" hidden>Choisis un code personnel (4 caractères minimum) et retiens-le bien : il te servira à retrouver ton compte et tes points.</p>
+      <p id="auth-error" class="error" role="alert"></p>
+      <button id="auth-submit" type="submit" class="primary">Se connecter</button>
+    </form>
+    <p class="admin-link"><a href="#" id="show-rules-auth">📜 Règles du jeu</a> · <a href="#" id="show-admin">Accès administrateur</a></p>
+  </section>
+
+  <!-- Jeu -->
+  <section id="game-section" hidden>
+    <nav class="tabs">
+      <button type="button" data-tab="cards" class="active">Cartes</button>
+      <button type="button" data-tab="reussites">Réussites (<span id="count-reussites">0</span>)</button>
+      <button type="button" data-tab="tentatives">Tentatives (<span id="count-tentatives">0</span>)</button>
+      <button type="button" data-tab="classement">🏆 Classement</button>
+      <button type="button" data-tab="regles">📜 Règles du jeu</button>
+    </nav>
+
+    <div id="tab-cards">
+      <div class="filters">
+        <select id="family-filter" aria-label="Famille de cartes">
+          <option value="">Toutes les cartes</option>
+          <option value="Lecture basique">Cartes Lecture basique</option>
+          <option value="Lecture spéciale">Cartes Lecture spéciale</option>
+          <option value="Obstacle">Cartes Obstacle</option>
+          <option value="Banco">Carte Banco 1 Lecteur</option>
+        </select>
+        <input id="search" type="search" placeholder="Rechercher une carte…">
+      </div>
+      <div id="cards-grid"></div>
+    </div>
+
+    <div id="tab-reussites" hidden><div id="reussites-list" class="plays-list"></div></div>
+    <div id="tab-tentatives" hidden><div id="tentatives-list" class="plays-list"></div></div>
+    <div id="tab-classement" hidden>
+      <h2>🏆 Classement des participants</h2>
+      <p id="ranking-summary" class="hint"></p>
+      <div id="ranking-list"></div>
+    </div>
+    <div id="tab-regles" hidden></div>
+  </section>
+
+
+  <!-- Règles du jeu -->
+  <section id="rules-section" hidden>
+    <div class="rules">
+      <h2>📜 Règles du jeu — Les Batostyles et la lecture</h2>
+      <p><strong>Le but :</strong> lire pour de vrai, valider tes cartes, cumuler le plus de points et collectionner les <strong>45 cartes différentes</strong> du jeu : 20 cartes Lecture basique, 20 cartes Lecture spéciale et 5 cartes Obstacle.</p>
+      <h3>Avant de commencer</h3>
+      <ul>
+        <li>Annonce toujours ton activité à l'adulte ou à l'observateur <strong>avant</strong> de commencer.</li>
+        <li>Réalise l'activité en respectant les contraintes écrites sur la carte.</li>
+        <li>À la fin, valide ton résultat sur le site. Tu peux rejouer la même carte plusieurs fois : elle apparaîtra à chaque fois dans tes Réussites ou tes Tentatives, et ses points s'ajouteront à chaque fois.</li>
+        <li>Une activité commencée mais pas terminée, c'est une <strong>tentative : +1 point</strong>. Essayer, ça compte déjà !</li>
+      </ul>
+      <h3>Les points par famille</h3>
+      <ul>
+        <li><strong>Lecture basique et Lecture spéciale :</strong> réussite (niveau 2) = les points écrits sur la carte ; tentative non réussie (niveau 1) = +1 point. Ces cartes lecture peuvent aussi être choisies pour le Banco 1 Lecteur.</li>
+        <li><strong>Obstacle :</strong> réussite = les points du TL ; tentative = +1 point.</li>
+      </ul>
+      <h3>La collection et le classement</h3>
+      <ul>
+        <li>Chaque carte <strong>réussie</strong> rejoint ta collection. Une carte réussie plusieurs fois ne compte qu'<strong>une seule fois</strong> dans ton nombre de cartes différentes collectionnées, sur 45, mais elle rapporte ses points à chaque réussite.</li>
+        <li>Le <strong>classement des participants</strong> est trié d'abord par les points gagnés. À égalité de points, celui qui a collectionné le plus de cartes différentes passe devant.</li>
+      </ul>
+      <h3>La carte Banco 1 Lecteur : le pari ! 🎲</h3>
+      <ul>
+        <li>On annonce « <strong>Banco !</strong> » <strong>avant</strong> de commencer la lecture, jamais après coup.</li>
+        <li>Choisis une carte Lecture basique ou Lecture spéciale, lis-la, puis raconte ce que tu as lu à l'observateur en 1 minute maximum. Il peut te poser des questions.</li>
+        <li>Le Banco <strong>remplace</strong> les points normaux de la carte lecture : on ne cumule pas les deux.</li>
+        <li>Banco réussi : les points de la carte lecture sont <strong>multipliés par 10</strong>, et la carte lecture choisie rejoint ta collection. Banco raté : tu <strong>perds les points de la carte lecture</strong>.</li>
+        <li>La carte Banco 1 elle-même ne fait pas partie des 45 cartes à collectionner.</li>
+        <li>À la fin, annonce le résultat à l'observateur et réponds à ses questions sans confusion.</li>
+      </ul>
+      <p>Bon jeu, et que le meilleur lecteur gagne ! 🃏</p>
+            <p id="rules-back-row"><button type="button" id="rules-back">Retour</button></p>
+    </div>
+  </section>
+
+  <!-- Administration -->
+  <section id="admin-section" hidden>
+    <h2>Administration</h2>
+    <form id="admin-login-form">
+      <label>Mot de passe administrateur
+        <input id="admin-password" type="password" required autocomplete="current-password">
+      </label>
+      <p id="admin-error" class="error" role="alert"></p>
+      <button type="submit" class="primary">Entrer</button>
+      <button type="button" id="admin-back">Retour au jeu</button>
+    </form>
+    <div id="admin-panel" hidden>
+      <p><button type="button" id="admin-logout">Se déconnecter de l'administration</button></p>
+      <h3>Classement des joueurs</h3>
+      <div id="admin-ranking"></div>
+      <h3 id="admin-history-title">Historique</h3>
+      <div id="admin-history" class="plays-list"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

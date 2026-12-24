@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #fff8e6; color: #222;
+}
+header {
+  background: linear-gradient(135deg, #ffd23f, #ff9f1c);
+  padding: 16px; text-align: center; border-bottom: 4px solid #222;
+}
+header h1 { margin: 0; font-size: 2rem; }
+.tagline { margin: 4px 0 0; font-weight: 600; }
+#player-bar { margin-top: 10px; display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap; }
+.points-badge { background: #222; color: #ffd23f; padding: 4px 12px; border-radius: 999px; font-weight: 700; }
+main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+button {
+  font: inherit; cursor: pointer; border: 2px solid #222; border-radius: 10px;
+  background: #fff; padding: 8px 14px; font-weight: 600;
+}
+button.primary { background: #2a9d8f; color: #fff; }
+button:active { transform: translateY(1px); }
+input, select {
+  font: inherit; padding: 10px; border: 2px solid #bbb; border-radius: 10px; width: 100%;
+}
+label { display: block; margin: 12px 0; font-weight: 600; }
+label input { margin-top: 4px; font-weight: 400; }
+#auth-section, #admin-section {
+  max-width: 440px; margin: 24px auto; background: #fff; border: 2px solid #222;
+  border-radius: 16px; padding: 20px;
+}
+.auth-tabs, .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.auth-tabs button, .tabs button { flex: 1; }
+.auth-tabs button.active, .tabs button.active { background: #ffd23f; }
+.hint { color: #555; font-size: .92rem; }
+.error { color: #c1121f; font-weight: 600; min-height: 1.2em; }
+.admin-link { text-align: center; margin-top: 16px; font-size: .9rem; }
+.filters { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+.filters select, .filters input { flex: 1; min-width: 180px; width: auto; }
+#cards-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
+}
+.card {
+  background: #fff; border: 2px solid #222; border-radius: 14px; overflow: hidden;
+  display: flex; flex-direction: column;
+}
+.card img { width: 100%; display: block; background: #eee; }
+.card .meta { padding: 10px; flex: 1; }
+.card .meta .title { font-weight: 700; }
+.card .meta .sub { color: #555; font-size: .9rem; margin-top: 2px; }
+.badge {
+  display: inline-block; background: #ffd23f; border: 1.5px solid #222; border-radius: 999px;
+  padding: 1px 8px; font-size: .8rem; font-weight: 700; margin-left: 6px;
+}
+.card .actions { display: flex; gap: 8px; padding: 0 10px 12px; }
+.card .actions button { flex: 1; }
+.btn-reussite { background: #2a9d8f; color: #fff; }
+.btn-tentative { background: #e76f51; color: #fff; }
+.plays-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.play { background: #fff; border: 2px solid #222; border-radius: 14px; overflow: hidden; }
+.play img { width: 100%; display: block; }
+.play .meta { padding: 10px; font-size: .95rem; }
+.empty { color: #555; padding: 24px; text-align: center; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1.5px solid #ccc; padding: 8px; text-align: left; }
+th { background: #ffd23f; }
+tr.clickable { cursor: pointer; }
+tr.clickable:hover { background: #fff3cf; }
+#toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(80px);
+  background: #222; color: #fff; padding: 12px 20px; border-radius: 999px; font-weight: 700;
+  transition: transform .25s; z-index: 10; max-width: 92vw; text-align: center;
+}
+#toast.show { transform: translateX(-50%) translateY(0); }
+@media (max-width: 560px) {
+  #cards-grid, .plays-list { grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 10px; }
+  header h1 { font-size: 1.6rem; }
+}
+.card .actions-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.banco-picker { padding: 0 10px 10px; }
+.banco-picker label { margin: 0 0 4px; font-size: .92rem; }
+#rules-section { max-width: 760px; margin: 24px auto; }
+.rules { background: #fff; border: 2px solid #222; border-radius: 16px; padding: 20px 24px; line-height: 1.5; }
+.rules h2 { margin-top: 0; }
+.rules h3 { margin-bottom: 6px; }
+.rules ul { margin-top: 6px; padding-left: 22px; }
+#tab-classement { max-width: 820px; margin: 0 auto; }
+#tab-classement h2 { text-align: center; }
+tr.current-player { background: #fff3cf; font-weight: 700; }

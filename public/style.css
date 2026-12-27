@@ -85,3 +85,9 @@ tr.clickable:hover { background: #fff3cf; }
 #tab-classement { max-width: 820px; margin: 0 auto; }
 #tab-classement h2 { text-align: center; }
 tr.current-player { background: #fff3cf; font-weight: 700; }
+
+/* Cartes monstres 1 à 4 affichées en grand pour être lisibles sans zoomer */
+.card-large { grid-column: span 2; }
+@media (max-width: 560px) {
+  .card-large { grid-column: span 2; }
+}

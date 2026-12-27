@@ -123,7 +123,8 @@ function renderCards() {
     return;
   }
   for (const card of visible) {
-    const box = el('article', 'card');
+    const large = ['obstacle-1','obstacle-2','obstacle-3','obstacle-4'].includes(card.key);
+    const box = el('article', large ? 'card card-large' : 'card');
     const img = el('img');
     img.src = card.image;
     img.alt = card.name;
@@ -186,7 +187,7 @@ function renderCards() {
       const koBtn = addBtn('', 'btn-tentative', 'hasard-rate', linked);
       okBtn.hidden = true; koBtn.hidden = true;
       drawBtn.addEventListener('click', () => {
-        const pool = cards.filter((c) => c.mode !== 'banco1' && c.mode !== 'hasard');
+        const pool = cards.filter((c) => c.category === 'Lecture basique');
         designated = pool[Math.floor(Math.random() * pool.length)];
         const pts = successPoints(designated);
         tirage.textContent = '🎲 Le hasard a désigné : ' + designated.category +

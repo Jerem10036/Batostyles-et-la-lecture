@@ -342,7 +342,7 @@ async function handleApi(req, res, url) {
         return sendJson(res, 400, { error: 'Résultat invalide pour la carte Hasard.' });
       }
       const linked = CARD_BY_KEY.get(body.linkedCardKey);
-      if (!linked || !COLLECTIBLE_KEYS.has(linked.key) || linked.mode === 'hasard') {
+      if (!linked || linked.category !== 'Lecture basique') {
         return sendJson(res, 400, { error: 'Tire d\'abord une carte au hasard.' });
       }
       linkedCardKey = linked.key;

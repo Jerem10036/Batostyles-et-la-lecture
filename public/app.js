@@ -38,8 +38,10 @@ const RESULT_LABELS = {
   tentative: '💪 Tentative',
   'banco-reussi': '🎲 Banco réussi',
   'banco-rate': '🎲 Banco raté',
+  'hasard-reussi': '❓ Hasard réussi',
+  'hasard-rate': '❓ Hasard raté',
 };
-const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi']);
+const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi', 'hasard-reussi']);
 function pointsText(points) {
   const sign = points > 0 ? '+' : '';
   return sign + points + ' point' + (Math.abs(points) > 1 ? 's' : '');
@@ -170,6 +172,31 @@ function renderCards() {
       };
       select.addEventListener('change', refreshLabels);
       refreshLabels();
+    } else if (card.mode === 'hasard') {
+      const picker = el('div', 'banco-picker');
+      const tirage = el('p', 'sub', 'Clique pour tirer une carte au hasard parmi les 45 cartes à réaliser.');
+      picker.appendChild(tirage);
+      box.appendChild(picker);
+      let designated = null;
+      const drawBtn = el('button', 'btn-reussite', '❓ Tirer une carte au hasard');
+      drawBtn.type = 'button';
+      actions.appendChild(drawBtn);
+      const linked = () => ({ linkedCardKey: designated ? designated.key : null });
+      const okBtn = addBtn('', 'btn-reussite', 'hasard-reussi', linked);
+      const koBtn = addBtn('', 'btn-tentative', 'hasard-rate', linked);
+      okBtn.hidden = true; koBtn.hidden = true;
+      drawBtn.addEventListener('click', () => {
+        const pool = cards.filter((c) => c.mode !== 'banco1' && c.mode !== 'hasard');
+        designated = pool[Math.floor(Math.random() * pool.length)];
+        const pts = successPoints(designated);
+        tirage.textContent = '🎲 Le hasard a désigné : ' + designated.category +
+          (designated.number != null ? ' n°' + designated.number : '') + ' — ' + designated.name +
+          ' (' + pts + ' points). Réalise-la, puis valide ton résultat !';
+        okBtn.textContent = '❓ Hasard réussi +' + (pts * 100);
+        koBtn.textContent = '❓ Hasard raté +' + (pts / 100);
+        okBtn.hidden = false; koBtn.hidden = false;
+        drawBtn.textContent = '❓ Tirer une autre carte au hasard';
+      });
     } else {
       addBtn('Réussite +' + successPoints(card), 'btn-reussite', 'reussite');
       addBtn('Tentative +1', 'btn-tentative', 'tentative');

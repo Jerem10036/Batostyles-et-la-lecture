@@ -179,13 +179,15 @@ function nameKey(firstName, lastName) {
   return (firstName + ' ' + lastName).toLocaleLowerCase('fr-FR')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
-const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi']);
+const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi', 'hasard-reussi']);
 function collectedCardKeys(plays) {
   const keys = new Set();
   for (const play of plays) {
     if (play.result === 'reussite' && COLLECTIBLE_KEYS.has(play.cardKey)) keys.add(play.cardKey);
     // Un Banco 1 réussi collectionne la carte lecture choisie, pas la carte Banco elle-même.
-    if (play.result === 'banco-reussi' && COLLECTIBLE_KEYS.has(play.linkedCardKey)) keys.add(play.linkedCardKey);
+    if ((play.result === 'banco-reussi' || play.result === 'hasard-reussi') && COLLECTIBLE_KEYS.has(play.linkedCardKey)) keys.add(play.linkedCardKey);
+    // Un Hasard réussi collectionne aussi la carte Hasard elle-même, pour inciter à la jouer.
+    if (play.result === 'hasard-reussi') keys.add('hasard-1');
   }
   return keys;
 }
@@ -335,6 +337,21 @@ async function handleApi(req, res, url) {
       detail = result === 'banco-reussi'
         ? 'Carte lecture : ' + label + ' (' + base + ' points × 10)'
         : 'Carte lecture : ' + label + ' (−' + base + ' points)';
+    } else if (card.mode === 'hasard') {
+      if (result !== 'hasard-reussi' && result !== 'hasard-rate') {
+        return sendJson(res, 400, { error: 'Résultat invalide pour la carte Hasard.' });
+      }
+      const linked = CARD_BY_KEY.get(body.linkedCardKey);
+      if (!linked || !COLLECTIBLE_KEYS.has(linked.key) || linked.mode === 'hasard') {
+        return sendJson(res, 400, { error: 'Tire d\'abord une carte au hasard.' });
+      }
+      linkedCardKey = linked.key;
+      const base = linked.points != null ? linked.points : linked.tl;
+      points = result === 'hasard-reussi' ? base * 100 : base / 100;
+      const label = linked.category + (linked.number != null ? ' n°' + linked.number + ' ' : ' ') + linked.name;
+      detail = result === 'hasard-reussi'
+        ? 'Carte désignée par le hasard : ' + label + ' (' + base + ' points × 100)'
+        : 'Carte désignée par le hasard : ' + label + ' (' + base + ' points ÷ 100)';
     } else {
       if (result !== 'reussite' && result !== 'tentative') {
         return sendJson(res, 400, { error: 'Résultat invalide.' });

@@ -454,5 +454,16 @@
     "mode": "banco1",
     "pointsLabel": "Réussi : points de la carte lecture × 10 · Raté : −points de la carte lecture",
     "image": "/cards/banco-1.jpg"
+  },
+  {
+    "key": "hasard-1",
+    "category": "Hasard",
+    "number": 1,
+    "name": "La carte Hasard",
+    "tl": null,
+    "typeLabel": "Carte Hasard",
+    "mode": "hasard",
+    "pointsLabel": "Réussie : points de la carte désignée × 100 · Ratée : points de la carte désignée ÷ 100",
+    "image": "/cards/hasard-1.jpg"
   }
 ]

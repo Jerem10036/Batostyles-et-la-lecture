@@ -91,3 +91,20 @@ tr.current-player { background: #fff3cf; font-weight: 700; }
 @media (max-width: 560px) {
   .card-large { grid-column: span 2; }
 }
+
+/* Cartes Quiz */
+.btn-quiz { background: #7b2d8b; color: #fff; }
+#quiz-section { max-width: 820px; margin: 24px auto; }
+.quiz-box { background: #fff; border: 2px solid #222; border-radius: 16px; padding: 20px 24px; line-height: 1.5; }
+.quiz-question { border: 1.5px solid #ccc; border-radius: 12px; margin: 14px 0; padding: 12px 16px; }
+.quiz-question legend { font-weight: 700; padding: 0 6px; }
+.quiz-choice { display: block; margin: 8px 0; font-weight: 400; cursor: pointer; }
+.quiz-choice input { width: auto; margin-right: 6px; }
+.quiz-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.quiz-actions button { flex: 1; min-width: 160px; }
+.quiz-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.quiz-correction { border: 1.5px solid #ccc; border-radius: 12px; margin: 12px 0; padding: 10px 16px; }
+.quiz-correction.ok { border-color: #2a9d8f; background: #eefaf7; }
+.quiz-correction.ko { border-color: #e76f51; background: #fdf1ec; }
+.quiz-correction li.correct { font-weight: 700; color: #146c43; }
+.quiz-correction li.wrong { color: #c1121f; }

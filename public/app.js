@@ -40,8 +40,12 @@ const RESULT_LABELS = {
   'banco-rate': '🎲 Banco raté',
   'hasard-reussi': '❓ Hasard réussi',
   'hasard-rate': '❓ Hasard raté',
+  'quiz-reussi': '🧠 Quiz réussi',
+  'quiz-tentative': '🧠 Quiz tenté',
+  'hasard-quiz-reussi': '❓🧠 Hasard Quiz réussi',
+  'hasard-quiz-rate': '❓🧠 Hasard Quiz raté',
 };
-const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi', 'hasard-reussi']);
+const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi', 'hasard-reussi', 'quiz-reussi', 'hasard-quiz-reussi']);
 function pointsText(points) {
   const sign = points > 0 ? '+' : '';
   return sign + points + ' point' + (Math.abs(points) > 1 ? 's' : '');
@@ -175,7 +179,7 @@ function renderCards() {
       refreshLabels();
     } else if (card.mode === 'hasard') {
       const picker = el('div', 'banco-picker');
-      const tirage = el('p', 'sub', 'Clique pour tirer une carte au hasard parmi les 45 cartes à réaliser.');
+      const tirage = el('p', 'sub', 'Clique pour tirer une carte au hasard parmi les 20 cartes Lecture basique, ou demande un Quiz au hasard parmi les 20 cartes Quiz.');
       picker.appendChild(tirage);
       box.appendChild(picker);
       let designated = null;
@@ -198,6 +202,15 @@ function renderCards() {
         okBtn.hidden = false; koBtn.hidden = false;
         drawBtn.textContent = '❓ Tirer une autre carte au hasard';
       });
+      const quizDrawBtn = el('button', 'btn-quiz', '🧠 Quiz au hasard');
+      quizDrawBtn.type = 'button';
+      quizDrawBtn.addEventListener('click', () => startQuiz({ hasard: true }, quizDrawBtn));
+      actions.appendChild(quizDrawBtn);
+    } else if (card.mode === 'quiz') {
+      const playBtn = el('button', 'btn-quiz', '🧠 Jouer le quiz : 10 questions');
+      playBtn.type = 'button';
+      playBtn.addEventListener('click', () => startQuiz({ cardKey: card.key }, playBtn));
+      actions.appendChild(playBtn);
     } else {
       addBtn('Réussite +' + successPoints(card), 'btn-reussite', 'reussite');
       addBtn('Tentative +1', 'btn-tentative', 'tentative');
@@ -206,6 +219,138 @@ function renderCards() {
     grid.appendChild(box);
   }
 }
+
+/* ---------- Quiz ---------- */
+let currentQuiz = null; // { sessionId, card, questions, viaHasard, done }
+async function startQuiz(payload, button) {
+  if (button) button.disabled = true;
+  try {
+    const data = await api('/api/quiz/start', { method: 'POST', body: JSON.stringify(payload) });
+    currentQuiz = Object.assign({ done: false }, data);
+    renderQuiz();
+    $('quiz-section').hidden = false;
+    $('quiz-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  } catch (err) {
+    toast(err.message);
+  } finally {
+    if (button) button.disabled = false;
+  }
+}
+function quizAnsweredCount() {
+  if (!currentQuiz) return 0;
+  let count = 0;
+  currentQuiz.questions.forEach((item, qi) => {
+    const checked = document.querySelectorAll('input[name="quiz-q' + qi + '"]:checked');
+    if (checked.length) count++;
+  });
+  return count;
+}
+function refreshQuizProgress() {
+  const done = quizAnsweredCount();
+  $('quiz-progress').textContent = done + ' / ' + currentQuiz.questions.length + ' questions répondues.';
+  $('quiz-submit').disabled = done !== currentQuiz.questions.length;
+}
+function renderQuiz() {
+  const card = currentQuiz.card;
+  $('quiz-title').textContent = '🧠 Quiz n°' + card.number + ' — ' + card.name;
+  $('quiz-intro').textContent = (currentQuiz.viaHasard
+    ? 'La carte Hasard a désigné ce quiz ! Thème : ' + card.typeLabel + '. '
+    : 'Thème : ' + card.typeLabel + '. ') +
+    '10 questions, 4 choix, parfois plusieurs bonnes réponses (c’est indiqué dans la question). ' +
+    '10 points par bonne réponse, 1000 points si tu fais un sans-faute. ' +
+    (currentQuiz.viaHasard
+      ? 'Au moins 5 bonnes réponses : score du quiz × 100. En dessous : score ÷ 100.'
+      : 'La carte entre dans ta collection à partir de 5 bonnes réponses.');
+  $('quiz-error').textContent = '';
+  $('quiz-result').replaceChildren();
+  $('quiz-submit').hidden = false;
+  $('quiz-replay').hidden = true;
+  const container = $('quiz-questions');
+  container.replaceChildren();
+  currentQuiz.questions.forEach((item, qi) => {
+    const box = el('fieldset', 'quiz-question');
+    const legend = el('legend', null, 'Question ' + (qi + 1) + ' / 10 — ' + item.q);
+    box.appendChild(legend);
+    if (item.multi) box.appendChild(el('p', 'hint', 'Plusieurs bonnes réponses possibles : coche-les toutes !'));
+    item.choices.forEach((choice, ci) => {
+      const label = el('label', 'quiz-choice');
+      const input = el('input');
+      input.type = item.multi ? 'checkbox' : 'radio';
+      input.name = 'quiz-q' + qi;
+      input.value = String(ci);
+      input.addEventListener('change', refreshQuizProgress);
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(' ' + choice));
+      box.appendChild(label);
+    });
+    container.appendChild(box);
+  });
+  refreshQuizProgress();
+}
+$('quiz-submit').addEventListener('click', async () => {
+  if (!currentQuiz || currentQuiz.done) return;
+  const answers = currentQuiz.questions.map((item, qi) =>
+    Array.from(document.querySelectorAll('input[name="quiz-q' + qi + '"]:checked')).map((i) => Number(i.value)));
+  $('quiz-submit').disabled = true;
+  $('quiz-error').textContent = '';
+  try {
+    const data = await api('/api/quiz/submit', {
+      method: 'POST',
+      body: JSON.stringify({ sessionId: currentQuiz.sessionId, answers }),
+    });
+    currentQuiz.done = true;
+    me.plays.push(data.play);
+    me.player = data.player;
+    ranking = null;
+    render();
+    $('quiz-section').hidden = false;
+    renderQuizResult(data);
+    toast((RESULT_LABELS[data.play.result] || 'Quiz') + ' : ' + pointsText(data.play.points) + ' !');
+  } catch (err) {
+    $('quiz-error').textContent = err.message;
+    refreshQuizProgress();
+  }
+});
+function renderQuizResult(data) {
+  $('quiz-submit').hidden = true;
+  $('quiz-replay').hidden = false;
+  $('quiz-progress').textContent = '';
+  const container = $('quiz-result');
+  container.replaceChildren();
+  const headline = data.correctCount === 10
+    ? '🏆 Sans faute : 10/10, tu gagnes 1000 points de quiz !'
+    : 'Tu as ' + data.correctCount + ' / 10 bonnes réponses, soit ' + data.quizPoints + ' points de quiz.';
+  container.appendChild(el('h3', null, headline));
+  container.appendChild(el('p', null,
+    'Points gagnés : ' + pointsText(data.play.points) + '. ' +
+    (data.success
+      ? 'Bravo, la carte Quiz rejoint ta collection' + (data.viaHasard ? ', avec la carte Hasard !' : ' !')
+      : 'En dessous de 5 bonnes réponses, la carte n’entre pas encore dans ta collection. Rejoue, les questions se renouvellent !')));
+  data.corrections.forEach((item, qi) => {
+    const box = el('div', 'quiz-correction ' + (item.ok ? 'ok' : 'ko'));
+    box.appendChild(el('p', null, (item.ok ? '✅ ' : '❌ ') + 'Question ' + (qi + 1) + ' — ' + item.q));
+    const list = el('ul');
+    item.choices.forEach((choice, ci) => {
+      const isCorrect = item.correct.includes(ci);
+      const isChosen = item.chosen.includes(ci);
+      const li = el('li', isCorrect ? 'correct' : (isChosen ? 'wrong' : null),
+        (isCorrect ? '✔ ' : (isChosen ? '✘ ' : '· ')) + choice +
+        (isChosen ? ' (ta réponse)' : ''));
+      list.appendChild(li);
+    });
+    box.appendChild(list);
+    container.appendChild(box);
+  });
+}
+$('quiz-replay').addEventListener('click', () => {
+  if (!currentQuiz) return;
+  startQuiz(currentQuiz.viaHasard ? { hasard: true } : { cardKey: currentQuiz.card.key }, $('quiz-replay'));
+});
+$('quiz-close').addEventListener('click', () => {
+  $('quiz-section').hidden = true;
+  currentQuiz = null;
+});
+
 async function recordPlay(card, result, button, extra) {
   button.disabled = true;
   try {

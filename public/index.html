@@ -9,7 +9,7 @@
 <body>
 <header>
   <h1>🃏 Les Batostyles et la lecture</h1>
-  <p class="tagline">Lis, valide tes cartes et collectionne les 46 cartes !</p>
+  <p class="tagline">Lis, valide tes cartes et collectionne les 66 cartes !</p>
   <div id="player-bar" hidden>
     <span id="player-name"></span>
     <span id="player-points" class="points-badge"></span>
@@ -56,6 +56,7 @@
           <option value="Lecture spéciale">Cartes Lecture spéciale</option>
           <option value="Obstacle">Cartes Obstacle</option>
           <option value="Banco">Carte Banco 1 Lecteur</option>
+          <option value="Quiz">Cartes Quiz</option>
           <option value="Hasard">Carte Hasard</option>
         </select>
         <input id="search" type="search" placeholder="Rechercher une carte…">
@@ -74,11 +75,28 @@
   </section>
 
 
+  <!-- Quiz -->
+  <section id="quiz-section" hidden>
+    <div class="quiz-box">
+      <h2 id="quiz-title">❓ Quiz</h2>
+      <p id="quiz-intro" class="hint"></p>
+      <div id="quiz-questions"></div>
+      <p id="quiz-progress" class="hint"></p>
+      <p id="quiz-error" class="error" role="alert"></p>
+      <div class="quiz-actions">
+        <button type="button" id="quiz-submit" class="primary">Valider mes réponses</button>
+        <button type="button" id="quiz-replay" hidden>Rejouer un quiz</button>
+        <button type="button" id="quiz-close">Fermer</button>
+      </div>
+      <div id="quiz-result"></div>
+    </div>
+  </section>
+
   <!-- Règles du jeu -->
   <section id="rules-section" hidden>
     <div class="rules">
       <h2>📜 Règles du jeu — Les Batostyles et la lecture</h2>
-      <p><strong>Le but :</strong> lire pour de vrai, valider tes cartes, cumuler le plus de points et collectionner les <strong>46 cartes différentes</strong> du jeu : 20 cartes Lecture basique, 20 cartes Lecture spéciale, 5 cartes Obstacle et la carte Hasard.</p>
+      <p><strong>Le but :</strong> lire pour de vrai, valider tes cartes, cumuler le plus de points et collectionner les <strong>66 cartes différentes</strong> du jeu : 20 cartes Lecture basique, 20 cartes Lecture spéciale, 5 cartes Obstacle, 20 cartes Quiz et la carte Hasard.</p>
       <h3>Avant de commencer</h3>
       <ul>
         <li>Annonce toujours ton activité à l'adulte ou à l'observateur <strong>avant</strong> de commencer.</li>
@@ -93,7 +111,7 @@
       </ul>
       <h3>La collection et le classement</h3>
       <ul>
-        <li>Chaque carte <strong>réussie</strong> rejoint ta collection. Une carte réussie plusieurs fois ne compte qu'<strong>une seule fois</strong> dans ton nombre de cartes différentes collectionnées, sur 46, mais elle rapporte ses points à chaque réussite.</li>
+        <li>Chaque carte <strong>réussie</strong> rejoint ta collection. Une carte réussie plusieurs fois ne compte qu'<strong>une seule fois</strong> dans ton nombre de cartes différentes collectionnées, sur 66, mais elle rapporte ses points à chaque réussite.</li>
         <li>Le <strong>classement des participants</strong> est trié d'abord par les points gagnés. À égalité de points, celui qui a collectionné le plus de cartes différentes passe devant.</li>
       </ul>
       <h3>La carte Banco 1 Lecteur : le pari ! 🎲</h3>
@@ -102,15 +120,24 @@
         <li>Choisis une carte Lecture basique ou Lecture spéciale, lis-la, puis raconte ce que tu as lu à l'observateur en 1 minute maximum. Il peut te poser des questions.</li>
         <li>Le Banco <strong>remplace</strong> les points normaux de la carte lecture : on ne cumule pas les deux.</li>
         <li>Banco réussi : les points de la carte lecture sont <strong>multipliés par 10</strong>, et la carte lecture choisie rejoint ta collection. Banco raté : tu <strong>perds les points de la carte lecture</strong>.</li>
-        <li>La carte Banco 1 elle-même ne fait pas partie des 46 cartes à collectionner.</li>
+        <li>La carte Banco 1 elle-même ne fait pas partie des 66 cartes à collectionner.</li>
         <li>À la fin, annonce le résultat à l'observateur et réponds à ses questions sans confusion.</li>
+      </ul>
+      <h3>Les cartes Quiz : 10 questions par thème ! 🧠</h3>
+      <ul>
+        <li>Il y a <strong>20 cartes Quiz</strong>, une par univers des cartes Lecture spéciale : roman d'aventure, roman policier, poésie, manga, magazine nature… Choisis ta carte Quiz et clique sur « Jouer le quiz ».</li>
+        <li>Tu réponds à <strong>10 questions</strong> sur le thème, en choix multiples avec <strong>4 propositions</strong>. Il peut y avoir <strong>une ou plusieurs bonnes réponses</strong> : quand il y en a plusieurs, c'est indiqué dans la question, coche-les toutes !</li>
+        <li>Les questions <strong>se renouvellent à chaque partie</strong> : tu ne retomberas pas forcément sur les mêmes questions sur le même thème.</li>
+        <li>Chaque bonne réponse vaut <strong>10 points</strong>. Si tu réponds juste aux <strong>10 questions, tu gagnes 1000 points</strong> !</li>
+        <li>La carte Quiz rejoint ta collection quand tu termines la partie avec <strong>au moins 5 bonnes réponses sur 10</strong>. En dessous de 5, c'est une tentative : tu gardes tes points, mais la carte n'entre pas encore dans ta collection. Tu peux rejouer le quiz autant de fois que tu veux.</li>
       </ul>
       <h3>La carte Hasard : le grand tirage ! ❓</h3>
       <ul>
         <li>Clique sur la carte Hasard : elle désigne <strong>au hasard</strong> une carte parmi les 20 cartes Lecture basique à réaliser.</li>
         <li>Annonce la carte désignée à l'observateur et réalise-la en respectant ses contraintes. Impossible de changer de carte !</li>
         <li>Hasard réussi : les points de la carte désignée sont <strong>multipliés par 100</strong>, et la carte désignée rejoint ta collection. Hasard raté : tu gagnes les points de la carte désignée <strong>divisés par 100</strong>.</li>
-        <li>La carte Hasard fait partie des 46 cartes à collectionner : un Hasard réussi la fait entrer dans ta collection, en plus de la carte désignée.</li>
+        <li>Tu peux aussi demander un <strong>Quiz au hasard</strong> : la carte Hasard désigne alors une carte parmi les <strong>20 cartes Quiz</strong>, et tu réponds à ses 10 questions. Si tu réussis le quiz avec <strong>au moins 5 bonnes réponses</strong>, le score du quiz est <strong>multiplié par 100</strong> et la carte Quiz désignée rejoint ta collection. En dessous de 5 bonnes réponses, le score du quiz est <strong>divisé par 100</strong>.</li>
+        <li>La carte Hasard fait partie des 66 cartes à collectionner : un Hasard réussi la fait entrer dans ta collection, en plus de la carte désignée.</li>
       </ul>
       <p>Bon jeu, et que le meilleur lecteur gagne ! 🃏</p>
             <p id="rules-back-row"><button type="button" id="rules-back">Retour</button></p>

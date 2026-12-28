@@ -1,0 +1,7481 @@
+{
+ "1": [
+  {
+   "choices": [
+    "Le capitaine Nemo",
+    "Phileas Fogg",
+    "Michel Strogoff",
+    "Robinson Crusoé"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Tour du monde en quatre-vingts jours » de Jules Verne, qui fait le pari de faire le tour du monde en 80 jours ?"
+  },
+  {
+   "choices": [
+    "Daniel Defoe",
+    "Alexandre Dumas",
+    "Jules Verne",
+    "Mark Twain"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Robinson Crusoé », l'histoire d'un naufragé sur une île déserte ?"
+  },
+  {
+   "choices": [
+    "Athos",
+    "Porthos",
+    "d'Artagnan",
+    "Aramis"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Les Trois Mousquetaires », quel jeune Gascon rêve de devenir mousquetaire du roi ?"
+  },
+  {
+   "choices": [
+    "Le capitaine Nemo",
+    "Phileas Fogg",
+    "d'Artagnan",
+    "Michel Strogoff"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages ont été créés par Jules Verne ?"
+  },
+  {
+   "choices": [
+    "Une couronne magique",
+    "Un dragon endormi",
+    "Une potion d'invisibilité",
+    "Le trésor du capitaine Flint"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « L'Île au trésor » de Robert Louis Stevenson, que cherchent les pirates ?"
+  },
+  {
+   "choices": [
+    "Le Nautilus",
+    "Le Titanic",
+    "Le Beagle",
+    "L'Albatros"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment s'appelle le sous-marin du capitaine Nemo dans « Vingt mille lieues sous les mers » ?"
+  },
+  {
+   "choices": [
+    "Un requin géant",
+    "Une baleine blanche",
+    "Une pieuvre géante",
+    "Un cachalot noir"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Moby Dick » d'Herman Melville, quel animal poursuit le capitaine Achab ?"
+  },
+  {
+   "choices": [
+    "Jean Valjean",
+    "Julien Sorel",
+    "Edmond Dantès",
+    "Cyrano de Bergerac"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui est le héros du « Comte de Monte-Cristo » d'Alexandre Dumas ?"
+  },
+  {
+   "choices": [
+    "Des voyages et des dangers",
+    "Des péripéties et du suspense",
+    "Uniquement des recettes de cuisine",
+    "Un héros qui affronte des épreuves"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : quels éléments trouve-t-on souvent dans un roman d'aventure ?"
+  },
+  {
+   "choices": [
+    "Tarzan",
+    "Mowgli",
+    "Kim",
+    "Peter Pan"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Livre de la jungle » de Rudyard Kipling, comment s'appelle le petit garçon élevé par des loups ?"
+  },
+  {
+   "choices": [
+    "Le Sahara",
+    "L'Amazonie",
+    "Le Klondike, en Alaska et au Canada",
+    "L'Australie"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "« Croc-Blanc » de Jack London se déroule surtout dans quelle région froide ?"
+  },
+  {
+   "choices": [
+    "Une grotte en France",
+    "Un puits en Égypte",
+    "Une mine en Angleterre",
+    "Un volcan en Islande"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Voyage au centre de la Terre » de Jules Verne, par où les héros commencent-ils leur descente ?"
+  },
+  {
+   "choices": [
+    "Mark Twain",
+    "Charles Dickens",
+    "Herman Melville",
+    "Jack London"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Les Aventures de Tom Sawyer » ?"
+  },
+  {
+   "choices": [
+    "Les Trois Mousquetaires",
+    "Le Comte de Monte-Cristo",
+    "Le Tour du monde en quatre-vingts jours",
+    "Vingt ans après"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres ont été écrites par Alexandre Dumas ?"
+  },
+  {
+   "choices": [
+    "Traverser l'océan à la nage",
+    "Porter un message du tsar à travers la Sibérie",
+    "Trouver un trésor sous-marin",
+    "Faire le tour du monde en ballon"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Michel Strogoff » de Jules Verne, quelle mission le héros doit-il accomplir ?"
+  },
+  {
+   "choices": [
+    "Sancho Panza",
+    "Vendredi",
+    "Passepartout",
+    "Planchet"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment s'appelle le fidèle valet de Phileas Fogg ?"
+  },
+  {
+   "choices": [
+    "Ulysse",
+    "Le capitaine Achab",
+    "Jim Hawkins",
+    "Sindbad le marin"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans les contes des « Mille et Une Nuits », quel marin vit de fabuleux voyages en mer ?"
+  },
+  {
+   "choices": [
+    "Ulysse",
+    "Achille",
+    "Hector",
+    "Énée"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « L'Odyssée » d'Homère, quel héros cherche à rentrer chez lui à Ithaque après la guerre de Troie ?"
+  },
+  {
+   "choices": [
+    "Une boussole",
+    "Une carte",
+    "Une longue-vue",
+    "Un four à pain"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels objets aident souvent les héros d'aventure à s'orienter ou à observer au loin ?"
+  },
+  {
+   "choices": [
+    "Des arbres",
+    "Des moulins à vent",
+    "Des statues",
+    "Des bateaux"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Don Quichotte » de Cervantès, contre quoi le héros charge-t-il en croyant affronter des géants ?"
+  },
+  {
+   "choices": [
+    "Passepartout",
+    "Vendredi",
+    "Sancho Panza",
+    "Watson"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment s'appelle l'écuyer fidèle de Don Quichotte ?"
+  },
+  {
+   "choices": [
+    "Milou",
+    "Rantanplan",
+    "Idéfix",
+    "Timmy"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Club des Cinq » d'Enid Blyton, comment s'appelle le chien du groupe ?"
+  },
+  {
+   "choices": [
+    "Un événement imprévu qui relance l'action",
+    "La fin heureuse obligatoire",
+    "Le nom du héros",
+    "Une longue description d'un paysage"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Que signifie le mot « péripétie » dans un récit d'aventure ?"
+  },
+  {
+   "choices": [
+    "Robinson Crusoé",
+    "L'Île au trésor",
+    "L'Île mystérieuse",
+    "Les Trois Mousquetaires"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces romans se passent en grande partie sur une île ?"
+  },
+  {
+   "choices": [
+    "Lundi",
+    "Vendredi",
+    "Dimanche",
+    "Jeudi"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Robinson Crusoé », comment s'appelle le compagnon que le héros sauve et qui devient son ami ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Jules Verne",
+    "Gustave Flaubert"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quel écrivain français est surnommé le père du roman d'anticipation et a écrit « De la Terre à la Lune » ?"
+  },
+  {
+   "choices": [
+    "À la Préhistoire",
+    "Au XXIe siècle",
+    "Pendant la Révolution française",
+    "Au Moyen Âge, au temps des chevaliers"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Ivanhoé » de Walter Scott, à quelle époque se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "La perte ou l'échouage d'un bateau en mer",
+    "Le départ d'un train",
+    "Une fête sur un bateau",
+    "La construction d'un phare"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Que désigne un « naufrage » ?"
+  },
+  {
+   "choices": [
+    "Huckleberry Finn sur un radeau",
+    "Jim Hawkins vers l'île au trésor",
+    "d'Artagnan à cheval vers Paris",
+    "Le capitaine Nemo sous les mers"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : quels héros naviguent sur un fleuve ou sur la mer dans leurs aventures ?"
+  },
+  {
+   "choices": [
+    "La Seine",
+    "Le Mississippi",
+    "Le Nil",
+    "Le Danube"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Les Aventures de Huckleberry Finn », sur quel fleuve Huck descend-il en radeau ?"
+  }
+ ],
+ "2": [
+  {
+   "choices": [
+    "René Goscinny",
+    "Jules Verne",
+    "Victor Hugo",
+    "Alexandre Dumas"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit les histoires du « Petit Nicolas » ?"
+  },
+  {
+   "choices": [
+    "Albert Uderzo",
+    "Jean-Jacques Sempé",
+    "Hergé",
+    "Peyo"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a dessiné les illustrations du « Petit Nicolas » ?"
+  },
+  {
+   "choices": [
+    "Agnan",
+    "Clotaire",
+    "Alceste",
+    "Eudes"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Petit Nicolas », quel camarade est toujours en train de manger ?"
+  },
+  {
+   "choices": [
+    "Molière",
+    "François Rabelais",
+    "René Goscinny",
+    "Émile Zola"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels auteurs français sont célèbres pour leurs œuvres comiques ?"
+  },
+  {
+   "choices": [
+    "Un petit lutin",
+    "Un roi minuscule",
+    "Un chat parlant",
+    "Un géant à l'appétit énorme"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Gargantua » de Rabelais, qui est Gargantua ?"
+  },
+  {
+   "choices": [
+    "Un jeu de mots fondé sur des sons qui se ressemblent",
+    "Un animal imaginaire",
+    "Un type de château",
+    "Une danse ancienne"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'un « calembour » ?"
+  },
+  {
+   "choices": [
+    "Hergé",
+    "René Goscinny",
+    "Morris",
+    "Franquin"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans les albums d'Astérix, qui écrit les scénarios des premiers albums avec Uderzo ?"
+  },
+  {
+   "choices": [
+    "Charles Dickens",
+    "J.R.R. Tolkien",
+    "Roald Dahl",
+    "Lewis Carroll"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quel auteur anglais a écrit « Charlie et la chocolaterie » et « Matilda », pleins d'humour ?"
+  },
+  {
+   "choices": [
+    "Matilda",
+    "Sacrées sorcières",
+    "Le Petit Nicolas",
+    "Charlie et la chocolaterie"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres sont de Roald Dahl ?"
+  },
+  {
+   "choices": [
+    "Un trésor caché",
+    "Un malentendu où l'on prend une personne ou une chose pour une autre",
+    "Un voyage en train",
+    "Un repas de fête"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'appelle-t-on un « quiproquo » dans une histoire drôle ?"
+  },
+  {
+   "choices": [
+    "Il décrit des recettes",
+    "Il raconte une enquête policière",
+    "Il critique la société de son époque",
+    "Il explique les étoiles"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Candide » de Voltaire, que fait surtout l'auteur avec humour ?"
+  },
+  {
+   "choices": [
+    "Une tragédie",
+    "Une biographie",
+    "Un dictionnaire",
+    "Une parodie"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on une œuvre qui imite une autre œuvre de façon drôle ?"
+  },
+  {
+   "choices": [
+    "Agnan",
+    "Alceste",
+    "Clotaire",
+    "Joachim"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Petit Nicolas », qui est le premier de la classe et le chouchou de la maîtresse ?"
+  },
+  {
+   "choices": [
+    "Les jeux de mots",
+    "Les exagérations",
+    "Les situations absurdes",
+    "Les listes de dates sans histoire"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels procédés rendent un texte humoristique ?"
+  },
+  {
+   "choices": [
+    "Harpagon",
+    "Monsieur Jourdain",
+    "Tartuffe",
+    "Scapin"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui est le héros de Molière qui parle en prose sans le savoir dans « Le Bourgeois gentilhomme » ?"
+  },
+  {
+   "choices": [
+    "Il dort tout le temps",
+    "Il mange trop",
+    "Il est très avare, il ne veut pas dépenser son argent",
+    "Il parle trop fort"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « L'Avare » de Molière, quel est le grand défaut d'Harpagon ?"
+  },
+  {
+   "choices": [
+    "Dire exactement ce que l'on pense, sans détour",
+    "Crier très fort",
+    "Répéter le même mot",
+    "Dire le contraire de ce que l'on pense pour faire rire ou critiquer"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'est-ce que l'« ironie » ?"
+  },
+  {
+   "choices": [
+    "Le Chapelier fou",
+    "Le capitaine Nemo",
+    "Sherlock Holmes",
+    "Le Petit Prince"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Quel personnage de Lewis Carroll pose des questions absurdes à Alice au Pays des merveilles ?"
+  },
+  {
+   "choices": [
+    "Alceste",
+    "Eudes",
+    "Agnan",
+    "Obélix"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels personnages appartiennent à l'univers du Petit Nicolas ?"
+  },
+  {
+   "choices": [
+    "Ils traversent le désert",
+    "Ils remontent la Tamise en bateau en enchaînant les mésaventures",
+    "Ils escaladent une montagne",
+    "Ils ouvrent un restaurant"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Trois hommes dans un bateau » de Jerome K. Jerome, que font les trois amis ?"
+  },
+  {
+   "choices": [
+    "Un portrait très fidèle et sérieux",
+    "Une carte géographique",
+    "Un dessin ou un portrait qui exagère les traits pour faire rire",
+    "Un poème d'amour"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qu'appelle-t-on une « caricature » ?"
+  },
+  {
+   "choices": [
+    "Enid Blyton",
+    "Roald Dahl",
+    "Jules Verne",
+    "Georges Chaulet"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a créé le personnage de « Fantômette », jeune héroïne masquée pleine d'humour ?"
+  },
+  {
+   "choices": [
+    "Monsieur Heureux",
+    "Monsieur Grincheux",
+    "Monsieur Lent",
+    "Monsieur Sale"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans les histoires de « Monsieur » de Roger Hargreaves, comment s'appelle le personnage tout jaune et très joyeux ?"
+  },
+  {
+   "choices": [
+    "À mourir de rire",
+    "Tordant",
+    "Désopilant",
+    "Ennuyeux à pleurer"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles expressions décrivent une histoire très drôle ?"
+  },
+  {
+   "choices": [
+    "Raconter un voyage en mer",
+    "Se moquer de défauts ou de la société pour les critiquer",
+    "Expliquer une recette",
+    "Décrire un paysage"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Quel est le but principal d'une « satire » ?"
+  },
+  {
+   "choices": [
+    "Ils sont très courts",
+    "Ils sont écrits en vers",
+    "Ils sont pleins d'exagérations impossibles",
+    "Ils parlent de mathématiques"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Les Aventures du baron de Münchhausen », pourquoi les récits du baron font-ils rire ?"
+  },
+  {
+   "choices": [
+    "Un pirate",
+    "Un détective",
+    "Un roi de France",
+    "Le fils géant de Gargantua"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui est Pantagruel chez Rabelais ?"
+  },
+  {
+   "choices": [
+    "Une situation comique courte qui provoque le rire",
+    "Un type de chapeau",
+    "Un plat épicé",
+    "Une sorte de bateau"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'un « gag » ?"
+  },
+  {
+   "choices": [
+    "Le Petit Nicolas",
+    "Matilda",
+    "Les Misérables",
+    "Gargantua"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces livres sont connus pour leur humour ?"
+  },
+  {
+   "choices": [
+    "Agnan",
+    "Clotaire",
+    "Alceste",
+    "Rufus"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Petit Nicolas », qui est le dernier de la classe, souvent puni ?"
+  }
+ ],
+ "3": [
+  {
+   "choices": [
+    "Arthur Conan Doyle",
+    "Agatha Christie",
+    "Maurice Leblanc",
+    "Georges Simenon"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé le détective Sherlock Holmes ?"
+  },
+  {
+   "choices": [
+    "Le capitaine Hastings",
+    "Le docteur Watson",
+    "L'inspecteur Lestrade",
+    "Le commissaire Maigret"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment s'appelle l'ami et compagnon d'enquêtes de Sherlock Holmes ?"
+  },
+  {
+   "choices": [
+    "10, Downing Street",
+    "4, Privet Drive",
+    "221B, Baker Street",
+    "12, Grimmauld Place"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "À quelle adresse célèbre de Londres habite Sherlock Holmes ?"
+  },
+  {
+   "choices": [
+    "Hercule Poirot",
+    "Miss Marple",
+    "Sherlock Holmes",
+    "Le capitaine Hastings"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : quels personnages ont été créés par Agatha Christie ?"
+  },
+  {
+   "choices": [
+    "De France",
+    "D'Italie",
+    "D'Espagne",
+    "De Belgique"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "De quel pays vient Hercule Poirot, le détective à la moustache soignée ?"
+  },
+  {
+   "choices": [
+    "Dans un train bloqué par la neige",
+    "Dans un château en Écosse",
+    "Sur un bateau de croisière",
+    "Dans un avion"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Crime de l'Orient-Express » d'Agatha Christie, où se déroule l'enquête ?"
+  },
+  {
+   "choices": [
+    "Un commissaire de police",
+    "Un gentleman cambrioleur",
+    "Un détective anglais",
+    "Un juge d'instruction"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui est Arsène Lupin, le héros de Maurice Leblanc ?"
+  },
+  {
+   "choices": [
+    "Le commissaire Adamsberg",
+    "Le commissaire San-Antonio",
+    "Le commissaire Maigret",
+    "Le commissaire Brunetti"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quel commissaire à la pipe a été créé par Georges Simenon ?"
+  },
+  {
+   "choices": [
+    "Des indices",
+    "Des suspects",
+    "Un alibi à vérifier",
+    "Uniquement des chansons"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels éléments trouve-t-on dans un roman policier ?"
+  },
+  {
+   "choices": [
+    "L'arme du crime",
+    "La preuve qu'une personne était ailleurs au moment du crime",
+    "Le nom du détective",
+    "La dernière page du livre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'est-ce qu'un « alibi » ?"
+  },
+  {
+   "choices": [
+    "Le véhicule du coupable",
+    "Le lieu du crime",
+    "La raison qui a poussé le coupable à agir",
+    "L'heure du crime"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qu'appelle-t-on le « mobile » d'un crime ?"
+  },
+  {
+   "choices": [
+    "Sherlock Holmes",
+    "Hercule Poirot",
+    "Arsène Lupin",
+    "Le jeune reporter Rouletabille"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Mystère de la chambre jaune » de Gaston Leroux, qui mène l'enquête ?"
+  },
+  {
+   "choices": [
+    "Edgar Allan Poe",
+    "Jules Verne",
+    "Victor Hugo",
+    "Charles Dickens"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui est considéré comme un pionnier du roman policier avec « Double assassinat dans la rue Morgue » ?"
+  },
+  {
+   "choices": [
+    "Le Crime de l'Orient-Express",
+    "Mort sur le Nil",
+    "Le Chien des Baskerville",
+    "Ils étaient dix"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres sont des romans d'Agatha Christie ?"
+  },
+  {
+   "choices": [
+    "Dans un train",
+    "Sur une île isolée",
+    "Dans un théâtre",
+    "Dans un grand hôtel parisien"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Ils étaient dix » d'Agatha Christie, où les invités sont-ils réunis ?"
+  },
+  {
+   "choices": [
+    "Un chat noir",
+    "Un loup-garou",
+    "Un chien énorme et effrayant",
+    "Un corbeau géant"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quel animal mystérieux terrorise la famille Baskerville dans un roman de Conan Doyle ?"
+  },
+  {
+   "choices": [
+    "Un témoin qui a tout vu",
+    "Le détective principal",
+    "La victime",
+    "Une personne que l'on soupçonne d'avoir commis le crime"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'est-ce qu'un « suspect » dans une enquête ?"
+  },
+  {
+   "choices": [
+    "Le dénouement",
+    "Le prologue",
+    "L'épigraphe",
+    "La préface"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on la fin d'un roman policier où la vérité est révélée ?"
+  },
+  {
+   "choices": [
+    "Sherlock Holmes",
+    "Hercule Poirot",
+    "Le commissaire Maigret",
+    "Phileas Fogg"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels détectives sont des personnages de fiction célèbres ?"
+  },
+  {
+   "choices": [
+    "Un sous-marin",
+    "Un bateau de croisière sur le Nil",
+    "Un voilier de pirates",
+    "Un ferry pour l'Angleterre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Mort sur le Nil » d'Agatha Christie, sur quel bateau se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "Une jeune policière parisienne",
+    "Une cambrioleuse masquée",
+    "Une vieille dame anglaise qui résout des enquêtes",
+    "Une chanteuse d'opéra"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui est Miss Marple ?"
+  },
+  {
+   "choices": [
+    "Arsène Lupin",
+    "Rouletabille",
+    "Le docteur Mabuse",
+    "Fantômas"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quel personnage masqué et mystérieux, maître du crime, a été créé par Souvestre et Allain ?"
+  },
+  {
+   "choices": [
+    "Des indices",
+    "Un trésor",
+    "Une recette",
+    "Un billet de train"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Que cherche d'abord un détective sur le lieu d'un crime ?"
+  },
+  {
+   "choices": [
+    "Indice",
+    "Témoin",
+    "Coupable",
+    "Mousquetaire"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels mots appartiennent au vocabulaire de l'enquête ?"
+  },
+  {
+   "choices": [
+    "Londres",
+    "Paris",
+    "New York",
+    "Bruxelles"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans quelle ville se déroulent la plupart des enquêtes du commissaire Maigret ?"
+  },
+  {
+   "choices": [
+    "Le Chien des Baskerville",
+    "Le Signe des quatre",
+    "Une étude en rouge",
+    "La Vallée de la peur"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quelle est la première enquête de Sherlock Holmes publiée par Conan Doyle ?"
+  },
+  {
+   "choices": [
+    "La personne qui a commis le crime",
+    "Le juge du tribunal",
+    "L'avocat du suspect",
+    "Une personne qui a vu ou entendu quelque chose d'important"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'appelle-t-on un « témoin » dans une enquête ?"
+  },
+  {
+   "choices": [
+    "La reine du crime",
+    "La dame de fer",
+    "La mère des pirates",
+    "La voix de l'Orient"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment surnomme-t-on souvent Agatha Christie ?"
+  },
+  {
+   "choices": [
+    "Le commissaire Maigret",
+    "Rouletabille",
+    "Arsène Lupin, qui déjoue aussi les mystères",
+    "Le capitaine Nemo"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces héros français mènent des enquêtes ?"
+  },
+  {
+   "choices": [
+    "Il conduit le train",
+    "Il cherche à deviner qui est le coupable",
+    "Il écrit la fin du livre",
+    "Il choisit la couverture"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans un roman policier, que fait le lecteur en même temps que le détective ?"
+  }
+ ],
+ "4": [
+  {
+   "choices": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Gustave Flaubert",
+    "Alexandre Dumas"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Les Misérables », roman historique et social du XIXe siècle ?"
+  },
+  {
+   "choices": [
+    "Javert",
+    "Jean Valjean",
+    "Marius",
+    "Gavroche"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Les Misérables », comment s'appelle l'ancien bagnard qui cherche à refaire sa vie ?"
+  },
+  {
+   "choices": [
+    "À la Préhistoire",
+    "Au XXIe siècle",
+    "Au Moyen Âge",
+    "Pendant la Seconde Guerre mondiale"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Notre-Dame de Paris » de Victor Hugo, à quelle époque se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "Cosette",
+    "Gavroche",
+    "Marius",
+    "Le commissaire Maigret"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels personnages des « Misérables » sont des enfants ou de jeunes gens ?"
+  },
+  {
+   "choices": [
+    "Frollo",
+    "Phoebus",
+    "Gringoire",
+    "Quasimodo"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Notre-Dame de Paris », comment s'appelle le sonneur de cloches bossu ?"
+  },
+  {
+   "choices": [
+    "Louis XIII",
+    "Louis XIV",
+    "Henri IV",
+    "François Ier"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "« Les Trois Mousquetaires » se déroule sous le règne de quel roi de France ?"
+  },
+  {
+   "choices": [
+    "Le cardinal Mazarin",
+    "Le cardinal de Richelieu",
+    "Le cardinal Dubois",
+    "Le cardinal de Retz"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Quel cardinal tout-puissant est l'adversaire des mousquetaires de Dumas ?"
+  },
+  {
+   "choices": [
+    "Alexandre le Grand",
+    "Jules César",
+    "Napoléon Bonaparte",
+    "Charlemagne"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Guerre et Paix » de Léon Tolstoï, quel conquérant envahit la Russie ?"
+  },
+  {
+   "choices": [
+    "Notre-Dame de Paris",
+    "Ivanhoé",
+    "Le Nom de la rose",
+    "Les Misérables"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres se déroulent au Moyen Âge ?"
+  },
+  {
+   "choices": [
+    "Arthur",
+    "Richard Cœur de Lion",
+    "Louis IX",
+    "Édouard III"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Ivanhoé » de Walter Scott, quel roi légendaire revient d'une croisade ?"
+  },
+  {
+   "choices": [
+    "Dans un palais romain",
+    "Sur un bateau viking",
+    "Dans une abbaye du Moyen Âge",
+    "Dans un château de la Renaissance"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Nom de la rose » d'Umberto Eco, où se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "Une pyramide",
+    "Un phare",
+    "Un pont suspendu",
+    "Une cathédrale"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Les Piliers de la terre » de Ken Follett, que construit-on pendant des années ?"
+  },
+  {
+   "choices": [
+    "Un élément qui n'existait pas à l'époque racontée",
+    "Un personnage très âgé",
+    "Un chapitre très long",
+    "Une carte ancienne"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'un « anachronisme » dans un roman historique ?"
+  },
+  {
+   "choices": [
+    "Le cardinal de Richelieu",
+    "Napoléon Bonaparte",
+    "Richard Cœur de Lion",
+    "Sherlock Holmes"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels personnages réels apparaissent dans des romans historiques célèbres ?"
+  },
+  {
+   "choices": [
+    "Marins pêcheurs",
+    "Mineurs de charbon",
+    "Chevaliers",
+    "Imprimeurs"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Germinal » d'Émile Zola, quel est le métier des héros ?"
+  },
+  {
+   "choices": [
+    "Les guerres napoléoniennes",
+    "La guerre de Cent Ans",
+    "Les guerres de Religion",
+    "La Première Guerre mondiale"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "« La Reine Margot » d'Alexandre Dumas se déroule pendant quelles guerres ?"
+  },
+  {
+   "choices": [
+    "Fabrice del Dongo",
+    "Lucien Leuwen",
+    "Frédéric Moreau",
+    "Julien Sorel"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Rouge et le Noir » de Stendhal, comment s'appelle le jeune héros ambitieux ?"
+  },
+  {
+   "choices": [
+    "La guerre de Sécession",
+    "La guerre d'Indépendance",
+    "La guerre du Vietnam",
+    "La guerre de 1812"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "« Autant en emporte le vent » de Margaret Mitchell se déroule pendant quelle guerre américaine ?"
+  },
+  {
+   "choices": [
+    "Des documents d'époque",
+    "Des recherches sur les costumes et les lieux",
+    "Des événements réels du passé",
+    "Uniquement son imagination sans aucune recherche"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : sur quoi un auteur de roman historique s'appuie-t-il pour être crédible ?"
+  },
+  {
+   "choices": [
+    "Au Moyen Âge",
+    "Dans l'Antiquité romaine",
+    "Au XVIIIe siècle",
+    "À la Préhistoire"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Ben-Hur » de Lew Wallace, à quelle époque se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Gustave Flaubert",
+    "Jules Verne"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Salammbô », roman situé dans la Carthage antique ?"
+  },
+  {
+   "choices": [
+    "Il est très petit",
+    "Il a les cheveux bleus",
+    "Il porte toujours un masque",
+    "Il a un très grand nez"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Cyrano de Bergerac » d'Edmond Rostand, quelle particularité physique a le héros ?"
+  },
+  {
+   "choices": [
+    "La période du passé où se déroule l'histoire",
+    "Le nombre de pages",
+    "Le nom de l'auteur",
+    "La fin du récit"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Que désigne le mot « époque » dans un roman historique ?"
+  },
+  {
+   "choices": [
+    "Notre-Dame de Paris",
+    "Les Misérables",
+    "Quatrevingt-treize",
+    "Le Petit Nicolas"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres de Victor Hugo sont situées dans le passé ?"
+  },
+  {
+   "choices": [
+    "La guerre de Cent Ans",
+    "La Révolution française",
+    "Les croisades",
+    "La conquête de la Gaule"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Quatrevingt-treize » de Victor Hugo, quel grand événement français est au cœur du récit ?"
+  },
+  {
+   "choices": [
+    "Lancelot",
+    "Tristan",
+    "Robin des Bois",
+    "Roland"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quel héros légendaire de la forêt de Sherwood apparaît dans « Ivanhoé » ?"
+  },
+  {
+   "choices": [
+    "Un personnage imaginaire",
+    "Un narrateur",
+    "Un figurant",
+    "Un personnage historique"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans un roman historique, comment appelle-t-on un personnage qui a vraiment existé ?"
+  },
+  {
+   "choices": [
+    "Alexandre Dumas",
+    "Victor Hugo",
+    "Stendhal",
+    "Honoré de Balzac"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Le Comte de Monte-Cristo », situé dans la France du XIXe siècle ?"
+  },
+  {
+   "choices": [
+    "Les costumes décrits",
+    "Les lieux anciens",
+    "Le langage et les coutumes du temps",
+    "Les téléphones portables au Moyen Âge"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels éléments aident le lecteur à se plonger dans une autre époque ?"
+  },
+  {
+   "choices": [
+    "Celles de la Révolution de 1789",
+    "Celles de Paris en 1832",
+    "Celles de la Commune de 1871",
+    "Celles de mai 1968"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Les Misérables », sur quelles barricades le jeune Gavroche trouve-t-il la mort ?"
+  }
+ ],
+ "5": [
+  {
+   "choices": [
+    "Bram Stoker",
+    "Mary Shelley",
+    "Edgar Allan Poe",
+    "Gaston Leroux"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Dracula », le célèbre roman de vampire ?"
+  },
+  {
+   "choices": [
+    "De Bretagne",
+    "De Transylvanie",
+    "De Sicile",
+    "De Norvège"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "De quelle région vient le comte Dracula ?"
+  },
+  {
+   "choices": [
+    "La créature elle-même",
+    "Un vampire",
+    "Le savant qui crée un être vivant",
+    "Un chasseur de fantômes"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Frankenstein » de Mary Shelley, qui est Frankenstein ?"
+  },
+  {
+   "choices": [
+    "Des vampires",
+    "Des fantômes",
+    "Des loups-garous",
+    "Des comptables ordinaires"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels êtres surnaturels rencontre-t-on dans les récits fantastiques ?"
+  },
+  {
+   "choices": [
+    "Un dragon dans son jardin",
+    "Un pirate dans sa maison",
+    "Un robot venu du futur",
+    "Un être invisible qui le hante"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Horla » de Guy de Maupassant, que craint le narrateur ?"
+  },
+  {
+   "choices": [
+    "Il se transforme en un autre personnage, M. Hyde",
+    "Il est un vampire",
+    "Il voyage dans le temps",
+    "Il parle aux animaux"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « L'Étrange Cas du docteur Jekyll et de M. Hyde », quel est le secret du docteur Jekyll ?"
+  },
+  {
+   "choices": [
+    "Bram Stoker",
+    "Robert Louis Stevenson",
+    "Oscar Wilde",
+    "H.P. Lovecraft"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « L'Étrange Cas du docteur Jekyll et de M. Hyde » ?"
+  },
+  {
+   "choices": [
+    "Le héros devient invisible",
+    "Le héros se change en loup",
+    "Le portrait vieillit à la place du héros",
+    "Le portrait parle toutes les nuits"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Portrait de Dorian Gray » d'Oscar Wilde, que se passe-t-il d'étrange ?"
+  },
+  {
+   "choices": [
+    "Dracula",
+    "Frankenstein",
+    "Le Horla",
+    "Le Petit Nicolas"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres appartiennent au fantastique ?"
+  },
+  {
+   "choices": [
+    "Dans une forêt",
+    "Dans les souterrains de l'Opéra de Paris",
+    "Dans un phare",
+    "Dans une pyramide"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Fantôme de l'Opéra » de Gaston Leroux, où se cache le fantôme ?"
+  },
+  {
+   "choices": [
+    "Très naturel et ordinaire",
+    "Qui vient d'un autre pays",
+    "Qui échappe aux lois de la nature, comme un fantôme",
+    "Qui est très ancien"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que signifie le mot « surnaturel » ?"
+  },
+  {
+   "choices": [
+    "Il le rend invisible",
+    "Il le transporte dans le passé",
+    "Il parle à sa place",
+    "Il exauce ses souhaits mais rétrécit à chaque fois"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « La Peau de chagrin » de Balzac, que fait l'objet magique du héros ?"
+  },
+  {
+   "choices": [
+    "Edgar Allan Poe",
+    "Guy de Maupassant",
+    "Bram Stoker",
+    "Mary Shelley"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Le Chat noir » et « La Chute de la maison Usher » ?"
+  },
+  {
+   "choices": [
+    "L'inquiétude",
+    "Le frisson",
+    "Le doute face à l'inexplicable",
+    "L'ennui total"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels sentiments un récit fantastique cherche-t-il souvent à provoquer ?"
+  },
+  {
+   "choices": [
+    "Une sorcière bienveillante",
+    "Une vampire",
+    "Une fée des bois",
+    "Une princesse endormie"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Carmilla » de Sheridan Le Fanu, qui est Carmilla ?"
+  },
+  {
+   "choices": [
+    "Un voyage en train",
+    "Une fête déguisée",
+    "La transformation d'un être en un autre",
+    "Un changement de saison"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qu'appelle-t-on une « métamorphose » dans un récit fantastique ?"
+  },
+  {
+   "choices": [
+    "Un chat noir",
+    "Un cheval blanc",
+    "Un vieil homme",
+    "Un clown"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Ça » de Stephen King, quelle forme prend souvent la créature qui terrorise les enfants ?"
+  },
+  {
+   "choices": [
+    "Grippe-Sou",
+    "Joker",
+    "Auguste",
+    "Bozo"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment s'appelle le clown de « Ça » de Stephen King ?"
+  },
+  {
+   "choices": [
+    "Edgar Allan Poe",
+    "Guy de Maupassant",
+    "Bram Stoker",
+    "René Goscinny"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels auteurs sont célèbres pour leurs récits fantastiques ?"
+  },
+  {
+   "choices": [
+    "Narnia",
+    "Poudlard",
+    "La Comté",
+    "Camelot"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Harry Potter » de J.K. Rowling, comment s'appelle l'école de sorcellerie ?"
+  },
+  {
+   "choices": [
+    "Par un miroir",
+    "Par une porte de cave",
+    "Par une armoire",
+    "Par un terrier de lapin"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Monde de Narnia » de C.S. Lewis, par où les enfants entrent-ils dans Narnia ?"
+  },
+  {
+   "choices": [
+    "Une bénédiction de fête",
+    "Un sort qui porte malheur à une personne ou à un lieu",
+    "Un type de potion de guérison",
+    "Un chant ancien"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'est-ce qu'une « malédiction » dans un récit fantastique ?"
+  },
+  {
+   "choices": [
+    "Une atmosphère mystérieuse et inquiétante autour d'un château",
+    "Une fête de village joyeuse",
+    "Un voyage sous-marin",
+    "Une course de chevaux"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Château des Carpathes » de Jules Verne, quelle atmosphère domine ?"
+  },
+  {
+   "choices": [
+    "Un vieux château isolé",
+    "Une maison hantée",
+    "Un cimetière la nuit",
+    "Un supermarché en plein jour"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels lieux sont souvent le théâtre de récits fantastiques ?"
+  },
+  {
+   "choices": [
+    "Qu'il leur apprenne à danser",
+    "Qu'il boive leur sang",
+    "Qu'il leur vole leurs livres",
+    "Qu'il les transforme en statues de pierre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que craint-on qu'un vampire fasse à ses victimes ?"
+  },
+  {
+   "choices": [
+    "Un miroir de poche",
+    "Une plume d'oie",
+    "Une croix",
+    "Une cloche en argent"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Selon la tradition des récits de vampires, quel objet repousse les vampires ?"
+  },
+  {
+   "choices": [
+    "Dans un château médiéval",
+    "Sur un bateau fantôme",
+    "Dans une école de sorciers",
+    "Dans un hôtel isolé dans la neige"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Shining » de Stephen King, où se déroule l'histoire ?"
+  },
+  {
+   "choices": [
+    "L'irruption d'événements surnaturels dans un monde qui semble réel",
+    "Uniquement des histoires d'amour",
+    "Des récits sans aucun personnage",
+    "Des histoires toujours situées dans l'espace"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qui caractérise le genre fantastique ?"
+  },
+  {
+   "choices": [
+    "Le comte Dracula",
+    "La créature de Frankenstein",
+    "Le fantôme de l'Opéra",
+    "Le commissaire Maigret"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages sont des créatures fantastiques ?"
+  },
+  {
+   "choices": [
+    "Le monde de la Bourse",
+    "Le monde du rêve",
+    "Le monde sous-marin",
+    "Le monde des pirates"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Aurélia » de Gérard de Nerval, quel monde envahit le récit ?"
+  }
+ ],
+ "6": [
+  {
+   "choices": [
+    "Jules Verne",
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Charles Perrault"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Vingt mille lieues sous les mers » ?"
+  },
+  {
+   "choices": [
+    "Capitaine Haddock",
+    "Capitaine Nemo",
+    "Capitaine Crochet",
+    "Capitaine Fracasse"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment s'appelle le capitaine du sous-marin Nautilus ?"
+  },
+  {
+   "choices": [
+    "Une fusée moderne",
+    "Un ballon",
+    "Un obus tiré par un canon géant",
+    "Un avion"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Voyage dans la Lune » de Jules Verne, les voyageurs partent grâce à…"
+  },
+  {
+   "choices": [
+    "Vénus",
+    "Jupiter",
+    "Saturne",
+    "Mars"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quelle planète est surnommée la planète rouge ?"
+  },
+  {
+   "choices": [
+    "Le Tour du monde en quatre-vingts jours",
+    "Les Misérables",
+    "Voyage au centre de la Terre",
+    "Cinq semaines en ballon"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces romans ont été écrits par Jules Verne ?"
+  },
+  {
+   "choices": [
+    "Le héros du Tour du monde en quatre-vingts jours",
+    "Un pirate",
+    "Un roi de conte",
+    "Un détective de Londres"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui est Phileas Fogg ?"
+  },
+  {
+   "choices": [
+    "Sancho Pança",
+    "Passepartout",
+    "Obélix",
+    "Vendredi"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment s'appelle le serviteur de Phileas Fogg ?"
+  },
+  {
+   "choices": [
+    "Un animal marin",
+    "Un habitant d'un autre pays",
+    "Un être venu d'une autre planète",
+    "Un robot ménager"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans la science-fiction, que désigne un extraterrestre ?"
+  },
+  {
+   "choices": [
+    "Science facile",
+    "Super fantaisie",
+    "Société française",
+    "Science-fiction"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Que signifie l'abréviation « SF » pour ce genre de romans ?"
+  },
+  {
+   "choices": [
+    "Des vaisseaux spatiaux",
+    "Des robots",
+    "Des licornes magiques uniquement",
+    "Des planètes lointaines"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces éléments trouve-t-on souvent dans un roman de science-fiction ?"
+  },
+  {
+   "choices": [
+    "H. G. Wells",
+    "Molière",
+    "Jean de La Fontaine",
+    "Hans Christian Andersen"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « La Guerre des mondes », où des Martiens envahissent la Terre ?"
+  },
+  {
+   "choices": [
+    "Sous la mer",
+    "Dans le temps",
+    "Sur Mars",
+    "Au centre de la Terre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « La Machine à explorer le temps » de H. G. Wells, le héros voyage…"
+  },
+  {
+   "choices": [
+    "Un sous-marin",
+    "Un dirigeable",
+    "Un vaisseau spatial",
+    "Un train"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on un engin qui voyage dans l'espace ?"
+  },
+  {
+   "choices": [
+    "Jules Verne",
+    "Antoine de Saint-Exupéry",
+    "Charles Perrault",
+    "George Orwell"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a écrit « 1984 », roman célèbre sur une société surveillée ?"
+  },
+  {
+   "choices": [
+    "Un sous-marin",
+    "Un calamar géant",
+    "Un dragon crachant du feu",
+    "Des fonds marins"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : dans « Vingt mille lieues sous les mers », que peut-on rencontrer ?"
+  },
+  {
+   "choices": [
+    "Le professeur Lidenbrock",
+    "Le professeur Tournesol",
+    "Le professeur Nimbus",
+    "Le professeur Moriarty"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment s'appelle le professeur qui part au centre de la Terre chez Jules Verne ?"
+  },
+  {
+   "choices": [
+    "Par une grotte en France",
+    "Par un volcan en Islande",
+    "Par un puits en Afrique",
+    "Par une mine en Amérique"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Par où les héros de « Voyage au centre de la Terre » entrent-ils dans la Terre ?"
+  },
+  {
+   "choices": [
+    "Une planète",
+    "Un animal préhistorique",
+    "Une machine qui peut agir comme un être vivant",
+    "Un vaisseau"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qu'est-ce qu'un robot, dans un roman de science-fiction ?"
+  },
+  {
+   "choices": [
+    "Jules Verne",
+    "H. G. Wells",
+    "George Orwell",
+    "Isaac Asimov"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a imaginé les « Trois lois de la robotique » ?"
+  },
+  {
+   "choices": [
+    "Jules Verne",
+    "Isaac Asimov",
+    "Molière",
+    "H. G. Wells"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs sont célèbres pour la science-fiction ?"
+  },
+  {
+   "choices": [
+    "Un voyage dans le temps",
+    "Un voyage en ballon",
+    "Une traversée",
+    "Une expédition polaire"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on le fait de voyager vers le passé ou le futur dans un récit ?"
+  },
+  {
+   "choices": [
+    "Le Nautilus",
+    "La Columbiad",
+    "L'Albatros",
+    "Le Duncan"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « De la Terre à la Lune », comment s'appelle le canon géant ?"
+  },
+  {
+   "choices": [
+    "Mars",
+    "Vénus",
+    "Mercure",
+    "Neptune"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quelle est la planète la plus proche du Soleil ?"
+  },
+  {
+   "choices": [
+    "Une fable",
+    "Un conte de fées",
+    "Une pièce de théâtre",
+    "Un roman d'anticipation"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on une histoire qui se passe dans un futur imaginaire avec des inventions ?"
+  },
+  {
+   "choices": [
+    "Une station spatiale",
+    "Une planète inconnue",
+    "Une ville du futur",
+    "Un château médiéval uniquement"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces lieux peuvent servir de décor à un roman de science-fiction ?"
+  },
+  {
+   "choices": [
+    "Cyrus Smith et ses compagnons",
+    "Robinson Crusoé",
+    "D'Artagnan",
+    "Gavroche"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui est le héros de « L'Île mystérieuse » de Jules Verne ?"
+  },
+  {
+   "choices": [
+    "Un sous-marin",
+    "Une machine volante, l'Albatros",
+    "Un train",
+    "Un bateau à voiles"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Robur le Conquérant », Robur voyage à bord de…"
+  },
+  {
+   "choices": [
+    "Entre les mers",
+    "Sous la terre",
+    "Entre les étoiles",
+    "Dans les nuages"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que veut dire « interstellaire » ?"
+  },
+  {
+   "choices": [
+    "Andromède",
+    "La Grande Ourse",
+    "Orion",
+    "La Voie lactée"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment s'appelle notre galaxie ?"
+  },
+  {
+   "choices": [
+    "Michel Strogoff",
+    "Les Enfants du capitaine Grant",
+    "Le Petit Poucet",
+    "L'Île mystérieuse"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces titres sont des romans de Jules Verne ?"
+  }
+ ],
+ "7": [
+  {
+   "choices": [
+    "Un acte",
+    "Un chapitre",
+    "Un couplet",
+    "Un paragraphe"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on une grande partie d'une pièce de théâtre ?"
+  },
+  {
+   "choices": [
+    "Un vers",
+    "Une scène",
+    "Une strophe",
+    "Une morale"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on une partie d'un acte, quand les personnages présents changent ?"
+  },
+  {
+   "choices": [
+    "Racine",
+    "Corneille",
+    "Molière",
+    "La Fontaine"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Le Malade imaginaire » ?"
+  },
+  {
+   "choices": [
+    "Harpagon",
+    "Tartuffe",
+    "Alceste",
+    "Argan"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Malade imaginaire », comment s'appelle le personnage principal qui se croit toujours malade ?"
+  },
+  {
+   "choices": [
+    "L'Avare",
+    "Le Bourgeois gentilhomme",
+    "Phèdre",
+    "Les Fourberies de Scapin"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces pièces ont été écrites par Molière ?"
+  },
+  {
+   "choices": [
+    "Harpagon",
+    "Argan",
+    "Scapin",
+    "Jourdain"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment s'appelle l'avare dans la pièce « L'Avare » de Molière ?"
+  },
+  {
+   "choices": [
+    "« Au feu ! »",
+    "« Au voleur ! »",
+    "« À l'aide, docteur ! »",
+    "« Vive le roi ! »"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que crie Harpagon quand on lui vole sa cassette d'or ?"
+  },
+  {
+   "choices": [
+    "Un dialogue",
+    "Une didascalie",
+    "Un monologue",
+    "Un prologue"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on les paroles qu'un personnage prononce seul sur scène ?"
+  },
+  {
+   "choices": [
+    "Les répliques",
+    "Les actes",
+    "Les rimes",
+    "Les didascalies"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on les indications écrites en italique qui disent comment jouer la scène ?"
+  },
+  {
+   "choices": [
+    "Un geste à faire",
+    "Un ton de voix",
+    "Le décor",
+    "La morale de l'histoire"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : que peut contenir une didascalie ?"
+  },
+  {
+   "choices": [
+    "Racine",
+    "Molière",
+    "Beaumarchais",
+    "Marivaux"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit la tragédie « Phèdre » ?"
+  },
+  {
+   "choices": [
+    "Racine",
+    "Corneille",
+    "Molière",
+    "Voltaire"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « Le Cid » ?"
+  },
+  {
+   "choices": [
+    "Une comédie",
+    "Une farce",
+    "Une tragédie",
+    "Un opéra"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on une pièce triste qui finit mal, souvent par la mort du héros ?"
+  },
+  {
+   "choices": [
+    "Une tragédie",
+    "Un drame sombre",
+    "Une épopée",
+    "Une comédie"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on une pièce drôle destinée à faire rire ?"
+  },
+  {
+   "choices": [
+    "Tartuffe",
+    "Scapin",
+    "Cyrano de Bergerac",
+    "Monsieur Jourdain"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages appartiennent à des pièces de Molière ?"
+  },
+  {
+   "choices": [
+    "Edmond Rostand",
+    "Molière",
+    "Racine",
+    "Victor Hugo"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Cyrano de Bergerac » ?"
+  },
+  {
+   "choices": [
+    "Sa petite taille",
+    "Son très long nez",
+    "Sa voix faible",
+    "Ses cheveux rouges"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'est-ce qui rend Cyrano célèbre dans la pièce ?"
+  },
+  {
+   "choices": [
+    "Le souffleur",
+    "Le régisseur uniquement",
+    "Le metteur en scène",
+    "Le spectateur"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on la personne qui met en scène une pièce, en guidant les comédiens ?"
+  },
+  {
+   "choices": [
+    "Le scénario de film",
+    "Le sommaire",
+    "La préface",
+    "Le texte dramatique"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on le texte d'une pièce de théâtre ?"
+  },
+  {
+   "choices": [
+    "Réplique",
+    "Rideau",
+    "Scène",
+    "Rime croisée uniquement"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces mots appartiennent au vocabulaire du théâtre ?"
+  },
+  {
+   "choices": [
+    "Une réplique",
+    "Une strophe",
+    "Un refrain",
+    "Une morale"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on ce que dit un personnage à un autre, à tour de rôle ?"
+  },
+  {
+   "choices": [
+    "À nager",
+    "À parler et à se comporter comme un noble",
+    "À piloter un avion",
+    "À cuisiner"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Bourgeois gentilhomme », Monsieur Jourdain veut apprendre…"
+  },
+  {
+   "choices": [
+    "Qu'il sait chanter",
+    "Qu'il sait danser",
+    "Qu'il parle en prose sans le savoir",
+    "Qu'il est roi"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que découvre Monsieur Jourdain avec étonnement ?"
+  },
+  {
+   "choices": [
+    "Molière",
+    "Racine",
+    "Corneille",
+    "Beaumarchais"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a écrit « Le Mariage de Figaro » ?"
+  },
+  {
+   "choices": [
+    "Molière",
+    "William Shakespeare",
+    "Charles Perrault",
+    "Racine"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs ont écrit des pièces de théâtre célèbres ?"
+  },
+  {
+   "choices": [
+    "William Shakespeare",
+    "Molière",
+    "Jules Verne",
+    "La Fontaine"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Roméo et Juliette » ?"
+  },
+  {
+   "choices": [
+    "Les coulisses",
+    "La scène",
+    "Le foyer",
+    "La loge"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on le lieu où les comédiens jouent devant le public ?"
+  },
+  {
+   "choices": [
+    "La salle",
+    "Le balcon",
+    "Les coulisses",
+    "L'orchestre"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on les endroits cachés où les comédiens attendent avant d'entrer en scène ?"
+  },
+  {
+   "choices": [
+    "Un monologue chanté",
+    "Un prologue",
+    "Un chœur",
+    "Un aparté"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on les paroles qu'un personnage adresse au public, sans que les autres personnages les entendent ?"
+  },
+  {
+   "choices": [
+    "L'Avare",
+    "Les Fourberies de Scapin",
+    "Phèdre",
+    "Le Malade imaginaire"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces pièces sont des comédies ?"
+  }
+ ],
+ "8": [
+  {
+   "choices": [
+    "Un vers",
+    "Une phrase",
+    "Un acte",
+    "Une scène"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on une ligne d'un poème ?"
+  },
+  {
+   "choices": [
+    "Un chapitre",
+    "Une strophe",
+    "Un paragraphe",
+    "Une réplique"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on un groupe de vers séparé par un blanc ?"
+  },
+  {
+   "choices": [
+    "Le titre du poème",
+    "Le nom du poète",
+    "La répétition du même son à la fin des vers",
+    "Le premier mot du poème"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qu'est-ce qu'une rime ?"
+  },
+  {
+   "choices": [
+    "Un octosyllabe",
+    "Un décasyllabe",
+    "Un alexandrin de six syllabes",
+    "Un alexandrin"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on un vers de douze syllabes ?"
+  },
+  {
+   "choices": [
+    "Vers",
+    "Rime",
+    "Strophe",
+    "Cassette d'or"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces mots appartiennent au vocabulaire de la poésie ?"
+  },
+  {
+   "choices": [
+    "Arthur Rimbaud",
+    "Victor Hugo",
+    "Paul Verlaine",
+    "Charles Baudelaire"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit le poème « Le Dormeur du val » ?"
+  },
+  {
+   "choices": [
+    "Arthur Rimbaud",
+    "Victor Hugo",
+    "Jean de La Fontaine",
+    "Molière"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « Demain, dès l'aube… », poème sur le voyage vers la tombe de sa fille ?"
+  },
+  {
+   "choices": [
+    "Une ballade",
+    "Une ode",
+    "Un sonnet",
+    "Un haïku"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on un poème de quatorze vers, souvent deux quatrains et deux tercets ?"
+  },
+  {
+   "choices": [
+    "Un sonnet",
+    "Un quatrain",
+    "Une fable",
+    "Un haïku"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on un très court poème japonais de trois vers ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "Arthur Rimbaud",
+    "Charles Baudelaire",
+    "Jules Verne uniquement comme poète"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces poètes sont célèbres en France ?"
+  },
+  {
+   "choices": [
+    "Charles Baudelaire",
+    "Paul Verlaine",
+    "Arthur Rimbaud",
+    "Victor Hugo"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit le recueil « Les Fleurs du mal » ?"
+  },
+  {
+   "choices": [
+    "Un tercet",
+    "Un quatrain",
+    "Un distique",
+    "Un sizain"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on une strophe de quatre vers ?"
+  },
+  {
+   "choices": [
+    "Un quatrain",
+    "Un distique",
+    "Un tercet",
+    "Un huitain"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on une strophe de trois vers ?"
+  },
+  {
+   "choices": [
+    "Une assonance",
+    "Une métaphore",
+    "Une comparaison",
+    "Une allitération"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on la répétition d'un même son de consonne dans un vers ?"
+  },
+  {
+   "choices": [
+    "La métaphore",
+    "La comparaison",
+    "La personnification",
+    "La didascalie"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces figures de style trouve-t-on en poésie ?"
+  },
+  {
+   "choices": [
+    "Paul Verlaine",
+    "Victor Hugo",
+    "Arthur Rimbaud",
+    "Jacques Prévert"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Il pleure dans mon cœur / Comme il pleut sur la ville », qui est le poète ?"
+  },
+  {
+   "choices": [
+    "Paul Verlaine",
+    "Jacques Prévert",
+    "Charles Baudelaire",
+    "Arthur Rimbaud"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit le poème « Le Cancre » et le recueil « Paroles » ?"
+  },
+  {
+   "choices": [
+    "Un sonnet",
+    "Une ballade",
+    "Un poème en prose",
+    "Un alexandrin"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on un poème sans rimes ni vers réguliers, écrit comme de la prose ?"
+  },
+  {
+   "choices": [
+    "Des rimes croisées",
+    "Des rimes embrassées",
+    "Des rimes libres",
+    "Des rimes plates"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on des rimes qui se suivent deux par deux (AA BB) ?"
+  },
+  {
+   "choices": [
+    "Les Fleurs du mal",
+    "Le Dormeur du val",
+    "Paroles",
+    "Le Malade imaginaire"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces titres sont des poèmes ou recueils célèbres ?"
+  },
+  {
+   "choices": [
+    "Arthur Rimbaud",
+    "Victor Hugo",
+    "Paul Verlaine",
+    "Jacques Prévert"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Le Bateau ivre » ?"
+  },
+  {
+   "choices": [
+    "Une métaphore",
+    "Une comparaison",
+    "Une allitération",
+    "Une rime"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on le fait de comparer deux choses avec « comme » ?"
+  },
+  {
+   "choices": [
+    "Une rime plate",
+    "Un quatrain",
+    "Une personnification",
+    "Un vers libre"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on le fait de donner des traits humains à un objet ou à la nature ?"
+  },
+  {
+   "choices": [
+    "Un alexandrin",
+    "Un décasyllabe",
+    "Un sonnet",
+    "Un octosyllabe"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on un vers de huit syllabes ?"
+  },
+  {
+   "choices": [
+    "La nature",
+    "L'amour",
+    "Le passage du temps",
+    "Les recettes de cuisine uniquement"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces thèmes reviennent souvent en poésie ?"
+  },
+  {
+   "choices": [
+    "Charles Baudelaire",
+    "Arthur Rimbaud",
+    "Victor Hugo",
+    "Paul Verlaine"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « L'Albatros », poème sur un grand oiseau marin ?"
+  },
+  {
+   "choices": [
+    "Un acte",
+    "Un recueil",
+    "Une scène",
+    "Un chapitre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on l'ensemble des poèmes réunis dans un livre ?"
+  },
+  {
+   "choices": [
+    "Des rimes plates",
+    "Des rimes embrassées",
+    "Des rimes croisées",
+    "Des rimes suivies"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on des rimes disposées en ABAB ?"
+  },
+  {
+   "choices": [
+    "La morale",
+    "La didascalie",
+    "La prose",
+    "La musicalité"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on la musique et le rythme des vers dans un poème ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "Charles Baudelaire",
+    "Arthur Rimbaud",
+    "Jacques Prévert"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces poètes ont écrit au XIXe siècle ?"
+  }
+ ],
+ "9": [
+  {
+   "choices": [
+    "Jean de La Fontaine",
+    "Molière",
+    "Charles Perrault",
+    "Victor Hugo"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit les « Fables » les plus célèbres en français ?"
+  },
+  {
+   "choices": [
+    "La rime",
+    "La morale",
+    "La didascalie",
+    "Le refrain"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on la leçon à retenir à la fin d'une fable ?"
+  },
+  {
+   "choices": [
+    "Une grappe de raisin",
+    "Un morceau de pain",
+    "Un fromage",
+    "Une noix"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Corbeau et le Renard », que tient le corbeau dans son bec ?"
+  },
+  {
+   "choices": [
+    "En le lui volant de force",
+    "En grimpant à l'arbre",
+    "En lui donnant de l'or",
+    "En le flattant sur sa voix"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment le renard obtient-il le fromage du corbeau ?"
+  },
+  {
+   "choices": [
+    "Le Lièvre et la Tortue",
+    "La Cigale et la Fourmi",
+    "Le Petit Chaperon rouge",
+    "Le Loup et l'Agneau"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces fables ont été écrites par La Fontaine ?"
+  },
+  {
+   "choices": [
+    "Elle chantait",
+    "Elle travaillait",
+    "Elle dormait sous la neige",
+    "Elle voyageait"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « La Cigale et la Fourmi », que faisait la cigale pendant l'été ?"
+  },
+  {
+   "choices": [
+    "« Entre, je te nourrirai »",
+    "« Vous chantiez ? J'en suis fort aise : eh bien ! dansez maintenant »",
+    "« Va voir le renard »",
+    "« Reviens demain »"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que répond la fourmi à la cigale qui lui demande de la nourriture en hiver ?"
+  },
+  {
+   "choices": [
+    "Le lièvre",
+    "Personne",
+    "La tortue",
+    "Le renard"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Lièvre et la Tortue », qui gagne la course ?"
+  },
+  {
+   "choices": [
+    "Il se blesse",
+    "Il se perd",
+    "Il tombe dans l'eau",
+    "Il s'arrête et se repose, sûr de gagner"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Pourquoi le lièvre perd-il la course contre la tortue ?"
+  },
+  {
+   "choices": [
+    "Le renard rusé",
+    "Le loup",
+    "Le lion",
+    "Le dragon volant"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels animaux trouve-t-on souvent dans les fables de La Fontaine ?"
+  },
+  {
+   "choices": [
+    "Parce qu'il cherche un prétexte, le plus fort ayant toujours raison selon la morale",
+    "Parce que l'agneau l'a attaqué",
+    "Parce que l'agneau lui a volé son repas",
+    "Parce qu'ils sont amis"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Loup et l'Agneau », pourquoi le loup mange-t-il l'agneau ?"
+  },
+  {
+   "choices": [
+    "« Maître Corbeau, sur un arbre perché »",
+    "« La raison du plus fort est toujours la meilleure »",
+    "« Rien ne sert de courir »",
+    "« La Cigale, ayant chanté »"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Quelle est la première phrase célèbre de « Le Loup et l'Agneau » ?"
+  },
+  {
+   "choices": [
+    "« La raison du plus fort »",
+    "« Rien ne sert de courir »",
+    "« Maître Corbeau, sur un arbre perché »",
+    "« La Cigale, ayant chanté »"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment commence « Le Corbeau et le Renard » ?"
+  },
+  {
+   "choices": [
+    "« Tout flatteur vit aux dépens de celui qui l'écoute »",
+    "« La raison du plus fort est toujours la meilleure »",
+    "« On a souvent besoin d'un plus petit que soi »",
+    "« Rien ne sert de courir ; il faut partir à point »"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quelle morale résume « Le Lièvre et la Tortue » ?"
+  },
+  {
+   "choices": [
+    "Tout flatteur vit aux dépens de celui qui l'écoute",
+    "Rien ne sert de courir ; il faut partir à point",
+    "On a souvent besoin d'un plus petit que soi",
+    "Il faut toujours obéir au roi"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces morales viennent de fables de La Fontaine ?"
+  },
+  {
+   "choices": [
+    "En rongeant les mailles du filet qui le retient",
+    "En rugissant plus fort que lui",
+    "En lui apportant de la viande",
+    "En le portant sur son dos"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Lion et le Rat », comment le rat aide-t-il le lion ?"
+  },
+  {
+   "choices": [
+    "Elle devient un bœuf",
+    "Elle enfle tant qu'elle éclate",
+    "Elle gagne une course",
+    "Elle apprend à chanter"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « La Grenouille qui se veut faire aussi grosse que le bœuf », que se passe-t-il ?"
+  },
+  {
+   "choices": [
+    "Parce qu'il les a goûtés",
+    "Parce qu'il n'aime pas les fruits",
+    "Parce qu'il ne peut pas les atteindre",
+    "Parce qu'ils sont empoisonnés"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Le Renard et les Raisins », pourquoi le renard dit-il que les raisins sont trop verts ?"
+  },
+  {
+   "choices": [
+    "Un roi de France",
+    "Un personnage de Molière",
+    "Un poète romantique",
+    "Un fabuliste de la Grèce antique qui a inspiré La Fontaine"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui est Ésope ?"
+  },
+  {
+   "choices": [
+    "Des animaux qui parlent",
+    "Une morale",
+    "Une courte histoire",
+    "Un vaisseau spatial"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : que trouve-t-on presque toujours dans une fable ?"
+  },
+  {
+   "choices": [
+    "L'âne",
+    "Le lion",
+    "Le renard",
+    "Le loup"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Les Animaux malades de la peste », quel animal est finalement accusé ?"
+  },
+  {
+   "choices": [
+    "Le chêne",
+    "Le roseau, qui plie mais ne rompt pas",
+    "Les deux sont arrachés",
+    "Aucun des deux"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Chêne et le Roseau », lequel résiste à la tempête ?"
+  },
+  {
+   "choices": [
+    "Un dramaturge",
+    "Un conteur uniquement",
+    "Un fabuliste",
+    "Un romancier"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on l'auteur d'une fable ?"
+  },
+  {
+   "choices": [
+    "Il préfère le bruit",
+    "Il a peur des chats uniquement",
+    "Il veut devenir riche",
+    "Il préfère sa vie simple et tranquille"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Rat des villes et le Rat des champs », pourquoi le rat des champs repart-il ?"
+  },
+  {
+   "choices": [
+    "La cigale",
+    "La fourmi",
+    "Le corbeau",
+    "Le Petit Poucet"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages sont des animaux de fables célèbres ?"
+  },
+  {
+   "choices": [
+    "En piquant le chasseur au talon",
+    "En volant à sa place",
+    "En chantant",
+    "En lui donnant un fromage"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « La Colombe et la Fourmi », comment la fourmi sauve-t-elle la colombe ?"
+  },
+  {
+   "choices": [
+    "La force brute",
+    "La ruse",
+    "La lenteur",
+    "La paresse"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que représente souvent le renard dans les fables ?"
+  },
+  {
+   "choices": [
+    "La petitesse",
+    "La ruse",
+    "Le pouvoir et la force",
+    "La peur"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que représente souvent le lion dans les fables ?"
+  },
+  {
+   "choices": [
+    "En prose uniquement",
+    "En pièces de théâtre",
+    "En romans longs",
+    "En vers"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "En quelle forme La Fontaine a-t-il écrit la plupart de ses fables ?"
+  },
+  {
+   "choices": [
+    "La raison du plus fort est toujours la meilleure",
+    "On a souvent besoin d'un plus petit que soi",
+    "Tout flatteur vit aux dépens de celui qui l'écoute",
+    "Demain, dès l'aube, je partirai"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces phrases sont des morales de fables ?"
+  }
+ ],
+ "10": [
+  {
+   "choices": [
+    "Charles Perrault",
+    "Jean de La Fontaine",
+    "Molière",
+    "Jules Verne"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Le Petit Chaperon rouge » dans sa version française célèbre ?"
+  },
+  {
+   "choices": [
+    "Un chapeau bleu",
+    "Un chaperon rouge",
+    "Une couronne",
+    "Un bonnet vert"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que porte la petite fille du conte de Perrault sur la tête ?"
+  },
+  {
+   "choices": [
+    "Un renard",
+    "Un ours",
+    "Un loup",
+    "Un lion"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui le Petit Chaperon rouge rencontre-t-il dans la forêt ?"
+  },
+  {
+   "choices": [
+    "Chez sa tante",
+    "Chez le chasseur",
+    "Chez la fée",
+    "Chez sa grand-mère"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Chez qui le Petit Chaperon rouge doit-elle porter une galette et un pot de beurre ?"
+  },
+  {
+   "choices": [
+    "Cendrillon",
+    "Le Petit Poucet",
+    "La Belle au bois dormant",
+    "Le Vilain Petit Canard"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces contes ont été écrits par Charles Perrault ?"
+  },
+  {
+   "choices": [
+    "Une pantoufle de verre",
+    "Un gant",
+    "Une couronne",
+    "Un collier"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Cendrillon », que perd Cendrillon en fuyant le bal à minuit ?"
+  },
+  {
+   "choices": [
+    "Sa belle-mère",
+    "Sa marraine la fée",
+    "Le prince",
+    "Le chat botté"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui aide Cendrillon à aller au bal ?"
+  },
+  {
+   "choices": [
+    "En bateau",
+    "En château",
+    "En carrosse",
+    "En cheval"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "En quoi la citrouille de Cendrillon est-elle transformée ?"
+  },
+  {
+   "choices": [
+    "Des miettes de pain",
+    "Des graines",
+    "Des pièces d'or",
+    "Des petits cailloux blancs"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Le Petit Poucet », que sème le Petit Poucet pour retrouver son chemin la première fois ?"
+  },
+  {
+   "choices": [
+    "Le Chat botté",
+    "Barbe bleue",
+    "La Belle au bois dormant",
+    "Le Vilain Petit Canard"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages appartiennent aux contes de Perrault ?"
+  },
+  {
+   "choices": [
+    "Des bottes et un sac",
+    "Une épée",
+    "Un cheval",
+    "Une couronne"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Chat botté », que demande le chat à son maître avant de l'aider ?"
+  },
+  {
+   "choices": [
+    "Le comte de Monte-Cristo",
+    "Le marquis de Carabas",
+    "Le baron de Münchhausen",
+    "Le prince charmant"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Quel nom le Chat botté invente-t-il pour son maître ?"
+  },
+  {
+   "choices": [
+    "Cent jours",
+    "Dix ans",
+    "Cent ans",
+    "Un an"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « La Belle au bois dormant », combien de temps la princesse doit-elle dormir ?"
+  },
+  {
+   "choices": [
+    "Une épine de rose",
+    "Une aiguille à coudre",
+    "Un couteau",
+    "Un fuseau"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Par quoi la Belle au bois dormant se pique-t-elle le doigt ?"
+  },
+  {
+   "choices": [
+    "La Petite Sirène",
+    "Le Vilain Petit Canard",
+    "La Reine des neiges",
+    "Cendrillon"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces contes ont été écrits par Hans Christian Andersen ?"
+  },
+  {
+   "choices": [
+    "En cygne",
+    "En oie",
+    "En poule",
+    "En aigle"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Le Vilain Petit Canard », en quoi le petit canard se transforme-t-il en grandissant ?"
+  },
+  {
+   "choices": [
+    "Charles Perrault",
+    "Hans Christian Andersen",
+    "Les frères Grimm",
+    "Jean de La Fontaine"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « La Petite Sirène » ?"
+  },
+  {
+   "choices": [
+    "« Demain, dès l'aube… »",
+    "« Maître Corbeau… »",
+    "« Il était une fois… »",
+    "« Au voleur ! »"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment commencent beaucoup de contes ?"
+  },
+  {
+   "choices": [
+    "Deux rois de France",
+    "Deux poètes romantiques",
+    "Deux personnages de conte",
+    "Deux frères allemands qui ont recueilli des contes célèbres"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui sont les frères Grimm ?"
+  },
+  {
+   "choices": [
+    "Hansel et Gretel",
+    "Blanche-Neige",
+    "Le Petit Chaperon rouge (version allemande)",
+    "La Petite Sirène"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces contes viennent des frères Grimm ?"
+  },
+  {
+   "choices": [
+    "De pain d'épices et de sucreries",
+    "De pierre",
+    "De bois uniquement",
+    "De glace"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Hansel et Gretel », de quoi est faite la maison de la sorcière ?"
+  },
+  {
+   "choices": [
+    "Cinq",
+    "Sept",
+    "Trois",
+    "Douze"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Blanche-Neige », combien de nains accueillent la princesse ?"
+  },
+  {
+   "choices": [
+    "Qui est la plus riche ?",
+    "Qui est la plus forte ?",
+    "Qui est la plus belle ?",
+    "Qui est la plus jeune ?"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que demande la méchante reine à son miroir magique dans « Blanche-Neige » ?"
+  },
+  {
+   "choices": [
+    "Une fable animalière uniquement",
+    "Une tragédie",
+    "Un roman policier",
+    "Un conte merveilleux"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on un récit merveilleux avec des fées, des sorcières et de la magie ?"
+  },
+  {
+   "choices": [
+    "Une fée",
+    "Un prince ou une princesse",
+    "Un objet magique",
+    "Un vaisseau spatial"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces éléments trouve-t-on souvent dans un conte ?"
+  },
+  {
+   "choices": [
+    "Un petit cabinet interdit",
+    "La porte du jardin",
+    "Un coffre de bijoux",
+    "La fenêtre de la tour"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Barbe bleue », qu'est-ce que la femme ne doit pas ouvrir ?"
+  },
+  {
+   "choices": [
+    "D'une cape rouge",
+    "D'une peau d'âne",
+    "D'une armure",
+    "D'un manteau de plumes"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Peau d'âne », de quoi la princesse se couvre-t-elle pour fuir ?"
+  },
+  {
+   "choices": [
+    "« La raison du plus fort… »",
+    "« Au voleur ! »",
+    "« Ils vécurent heureux et eurent beaucoup d'enfants »",
+    "« Rien ne sert de courir »"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment se terminent souvent les contes ?"
+  },
+  {
+   "choices": [
+    "La Petite Sirène",
+    "Cendrillon",
+    "Blanche-Neige",
+    "Gerda"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « La Reine des neiges » d'Andersen, qui part à la recherche de Kay ?"
+  },
+  {
+   "choices": [
+    "Cendrillon",
+    "Le Petit Poucet",
+    "Blanche-Neige",
+    "Harpagon"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages sont des héros ou héroïnes de contes ?"
+  }
+ ],
+ "11": [
+  {
+   "choices": [
+    "Un roman qui raconte la vie de façon fidèle au réel",
+    "Un roman avec des dragons et de la magie",
+    "Un roman écrit uniquement en vers",
+    "Un roman qui se passe dans le futur"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'un roman réaliste ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Jules Verne",
+    "Alexandre Dumas"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « La Comédie humaine », immense ensemble de romans sur la société française ?"
+  },
+  {
+   "choices": [
+    "Émile Zola",
+    "Guy de Maupassant",
+    "Gustave Flaubert",
+    "Stendhal"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui est l'auteur de « Madame Bovary » ?"
+  },
+  {
+   "choices": [
+    "Marins",
+    "Mineurs de charbon",
+    "Cheminots",
+    "Boulangers"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Germinal » d'Émile Zola, quel est le métier des personnages principaux ?"
+  },
+  {
+   "choices": [
+    "Guy de Maupassant",
+    "Honoré de Balzac",
+    "Gustave Flaubert",
+    "Émile Zola"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Bel-Ami », l'histoire de l'ambitieux Georges Duroy ?"
+  },
+  {
+   "choices": [
+    "Rastignac",
+    "Jean Valjean",
+    "Julien Sorel",
+    "Frédéric Moreau"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment s'appelle le héros ambitieux du « Rouge et le Noir » de Stendhal ?"
+  },
+  {
+   "choices": [
+    "Charles Dickens",
+    "Mark Twain",
+    "Jane Austen",
+    "Léon Tolstoï"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Oliver Twist », roman sur un enfant pauvre à Londres ?"
+  },
+  {
+   "choices": [
+    "Fiodor Dostoïevski",
+    "Anton Tchekhov",
+    "Alexandre Pouchkine",
+    "Léon Tolstoï"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a écrit « Anna Karénine » et « Guerre et Paix » ?"
+  },
+  {
+   "choices": [
+    "Léon Tolstoï",
+    "Fiodor Dostoïevski",
+    "Ivan Tourgueniev",
+    "Maxime Gorki"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « Crime et châtiment » ?"
+  },
+  {
+   "choices": [
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "Jane Austen",
+    "Virginia Woolf"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Orgueil et Préjugés » ?"
+  },
+  {
+   "choices": [
+    "Jean Valjean",
+    "Julien Sorel",
+    "Georges Duroy",
+    "Eugène de Rastignac"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Les Misérables » de Victor Hugo, quel ancien bagnard cherche à refaire sa vie ?"
+  },
+  {
+   "choices": [
+    "Emma",
+    "Gervaise",
+    "Nana",
+    "Thérèse"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « L'Assommoir » d'Émile Zola, comment s'appelle l'héroïne blanchisseuse ?"
+  },
+  {
+   "choices": [
+    "Alphonse Daudet",
+    "Frédéric Mistral",
+    "Marcel Pagnol",
+    "Jean Giono"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Jean de Florette », roman situé en Provence ?"
+  },
+  {
+   "choices": [
+    "Ernest Hemingway",
+    "William Faulkner",
+    "F. Scott Fitzgerald",
+    "John Steinbeck"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a écrit « Les Raisins de la colère », sur une famille de fermiers pendant la Grande Dépression ?"
+  },
+  {
+   "choices": [
+    "Harper Lee",
+    "Toni Morrison",
+    "Louisa May Alcott",
+    "Agatha Christie"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Ne tirez pas sur l'oiseau moqueur » ?"
+  },
+  {
+   "choices": [
+    "Julien Sorel",
+    "Eugène de Rastignac",
+    "Lucien de Rubempré",
+    "Georges Duroy"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Le Père Goriot » de Balzac, quel jeune étudiant ambitieux loge dans la pension Vauquer ?"
+  },
+  {
+   "choices": [
+    "Charles Bovary",
+    "Léon Dupuis",
+    "Frédéric Moreau",
+    "Rodolphe Boulanger"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment s'appelle le héros de « L'Éducation sentimentale » de Flaubert ?"
+  },
+  {
+   "choices": [
+    "La guerre de Cent Ans",
+    "La Première Guerre mondiale",
+    "La guerre d'Algérie",
+    "La guerre franco-prussienne de 1870"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "« Boule de suif » de Maupassant se déroule pendant quelle guerre ?"
+  },
+  {
+   "choices": [
+    "Dans un grand magasin",
+    "Dans une mine",
+    "Dans une ferme",
+    "Dans un théâtre"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Au Bonheur des Dames » de Zola, où travaille l'héroïne Denise ?"
+  },
+  {
+   "choices": [
+    "Jane Austen",
+    "Charlotte Brontë",
+    "Emily Brontë",
+    "George Eliot"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « Jane Eyre », roman sur une jeune gouvernante ?"
+  },
+  {
+   "choices": [
+    "Honoré de Balzac",
+    "Gustave Flaubert",
+    "Émile Zola",
+    "J. R. R. Tolkien"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs sont des romanciers réalistes français du XIXe siècle ?"
+  },
+  {
+   "choices": [
+    "Des personnages ordinaires",
+    "Des descriptions précises des lieux et des milieux",
+    "Une critique de la société",
+    "Des dragons qui parlent"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles sont des caractéristiques du roman réaliste ?"
+  },
+  {
+   "choices": [
+    "Le Comte de Monte-Cristo",
+    "Germinal",
+    "L'Assommoir",
+    "Nana"
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres ont été écrites par Émile Zola ?"
+  },
+  {
+   "choices": [
+    "Eugène de Rastignac",
+    "Jean Valjean",
+    "Le père Goriot",
+    "Vautrin"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages ont été créés par Balzac ?"
+  },
+  {
+   "choices": [
+    "L'argent",
+    "L'ambition",
+    "Les voyages interstellaires",
+    "Les inégalités sociales"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : quels thèmes reviennent souvent dans le roman réaliste ?"
+  },
+  {
+   "choices": [
+    "Bel-Ami",
+    "Oliver Twist",
+    "Anna Karénine",
+    "Orgueil et Préjugés"
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces romans réalistes ont été écrits par des auteurs étrangers (non français) ?"
+  },
+  {
+   "choices": [
+    "Un narrateur qui ne sait rien des personnages",
+    "Un narrateur qui connaît les pensées de tous les personnages",
+    "Un narrateur qui est le héros de l'histoire",
+    "Un narrateur qui ne parle qu'en dialogues"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans un roman, qu'est-ce qu'un narrateur omniscient ?"
+  },
+  {
+   "choices": [
+    "À remplir les pages sans raison",
+    "À cacher l'histoire au lecteur",
+    "À montrer précisément les lieux, les objets et les milieux de vie",
+    "À remplacer les dialogues"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "À quoi servent les longues descriptions dans un roman réaliste ?"
+  },
+  {
+   "choices": [
+    "Le roman réaliste est toujours plus court",
+    "Le roman fantastique n'a pas de personnages",
+    "Le roman réaliste n'a pas de dialogues",
+    "Le roman fantastique fait entrer des éléments surnaturels dans le réel"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quelle est la grande différence entre un roman réaliste et un roman fantastique ?"
+  },
+  {
+   "choices": [
+    "Le naturalisme",
+    "Le romantisme",
+    "Le surréalisme",
+    "Le symbolisme"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on le courant d'Émile Zola, qui observe la société comme un scientifique ?"
+  }
+ ],
+ "12": [
+  {
+   "choices": [
+    "Le récit de la vie d'une personne écrit par elle-même",
+    "Le récit de la vie d'une personne écrit par un journaliste",
+    "Un roman inventé de toutes pièces",
+    "Une liste de dates sans texte"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'une autobiographie ?"
+  },
+  {
+   "choices": [
+    "Voltaire",
+    "Jean-Jacques Rousseau",
+    "Denis Diderot",
+    "Montesquieu"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit les « Confessions », célèbre autobiographie du XVIIIe siècle ?"
+  },
+  {
+   "choices": [
+    "Simone de Beauvoir",
+    "George Sand",
+    "Anne Frank",
+    "Colette"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit le « Journal » tenu pendant qu'elle se cachait avec sa famille à Amsterdam ?"
+  },
+  {
+   "choices": [
+    "Elie Wiesel",
+    "Jorge Semprún",
+    "Robert Antelme",
+    "Primo Levi"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a écrit « Si c'est un homme », témoignage sur les camps de concentration nazis ?"
+  },
+  {
+   "choices": [
+    "Simone de Beauvoir",
+    "Marguerite Duras",
+    "Annie Ernaux",
+    "Françoise Sagan"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Mémoires d'une jeune fille rangée » ?"
+  },
+  {
+   "choices": [
+    "Sa carrière de cinéaste à Paris",
+    "Son enfance en Provence",
+    "Ses voyages en mer",
+    "La vie de son grand-père"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « La Gloire de mon père », Marcel Pagnol raconte quoi ?"
+  },
+  {
+   "choices": [
+    "Roald Dahl",
+    "J. K. Rowling",
+    "C. S. Lewis",
+    "Enid Blyton"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « Moi, Boy », récit de sa propre enfance ?"
+  },
+  {
+   "choices": [
+    "Martin Luther King",
+    "Desmond Tutu",
+    "Nelson Mandela",
+    "Barack Obama"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Un long chemin vers la liberté », récit de sa vie et de son combat contre l'apartheid ?"
+  },
+  {
+   "choices": [
+    "La protection des océans",
+    "Le droit des filles à aller à l'école",
+    "La conquête de l'espace",
+    "La sauvegarde des pandas"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "« Moi, Malala » raconte le combat de Malala Yousafzai pour quoi ?"
+  },
+  {
+   "choices": [
+    "Primo Levi",
+    "Anne Frank",
+    "Elie Wiesel",
+    "Charlotte Delbo"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « La Nuit », témoignage sur la déportation à Auschwitz ?"
+  },
+  {
+   "choices": [
+    "Victor Hugo",
+    "François-René de Chateaubriand",
+    "Alfred de Musset",
+    "Théophile Gautier"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit « Mémoires d'outre-tombe » ?"
+  },
+  {
+   "choices": [
+    "Madame de Staël",
+    "Colette",
+    "George Sand",
+    "Simone de Beauvoir"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Histoire de ma vie », autobiographie d'une grande romancière du XIXe siècle ?"
+  },
+  {
+   "choices": [
+    "Annie Ernaux",
+    "Marguerite Duras",
+    "Nathalie Sarraute",
+    "Simone de Beauvoir"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit « La Place », récit sur son père et son milieu d'origine ?"
+  },
+  {
+   "choices": [
+    "En Afrique du Nord",
+    "En Indochine (aujourd'hui le Vietnam)",
+    "Au Canada",
+    "En Bretagne"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « L'Amant » de Marguerite Duras, où se déroule son adolescence racontée ?"
+  },
+  {
+   "choices": [
+    "Albert Camus",
+    "Jean-Paul Sartre",
+    "Albert Cohen",
+    "André Gide"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit « Le Livre de ma mère », hommage à sa mère disparue ?"
+  },
+  {
+   "choices": [
+    "Un récit inventé pour faire peur",
+    "Un poème sur la nature",
+    "Une publicité déguisée",
+    "Le récit d'un événement réel vécu par celui qui raconte"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'est-ce qu'un témoignage ?"
+  },
+  {
+   "choices": [
+    "Un cahier où l'on note sa vie au jour le jour",
+    "Un journal vendu en kiosque",
+    "Un roman policier",
+    "Un livre de recettes"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'un journal intime ?"
+  },
+  {
+   "choices": [
+    "Uniquement des histoires inventées",
+    "Sa vie, mais aussi l'époque et les gens qu'il a connus",
+    "La vie d'un personnage imaginaire",
+    "Des contes pour enfants"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans des « mémoires », que raconte surtout l'auteur ?"
+  },
+  {
+   "choices": [
+    "Trois personnes différentes",
+    "L'auteur et un ami",
+    "La même personne",
+    "On ne peut jamais le savoir"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans une autobiographie, qui sont l'auteur, le narrateur et le personnage principal ?"
+  },
+  {
+   "choices": [
+    "Il",
+    "Tu",
+    "On",
+    "Je"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quel pronom utilise le plus souvent l'auteur d'une autobiographie pour parler de lui ?"
+  },
+  {
+   "choices": [
+    "Jean-Jacques Rousseau",
+    "Marcel Pagnol",
+    "Anne Frank",
+    "Jules Verne"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs ont écrit le récit de leur propre vie ?"
+  },
+  {
+   "choices": [
+    "Le journal intime",
+    "Les mémoires",
+    "L'autobiographie",
+    "Le roman policier"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces formes sont des récits de vie réels ?"
+  },
+  {
+   "choices": [
+    "Le Journal d'Anne Frank",
+    "Si c'est un homme de Primo Levi",
+    "La Nuit d'Elie Wiesel",
+    "Le Petit Prince d'Antoine de Saint-Exupéry"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces livres sont des témoignages sur la Seconde Guerre mondiale ?"
+  },
+  {
+   "choices": [
+    "Des souvenirs d'enfance",
+    "Des lieux réels",
+    "Des membres de la famille de l'auteur",
+    "Une planète entièrement inventée"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : que trouve-t-on souvent dans une autobiographie ?"
+  },
+  {
+   "choices": [
+    "Simone de Beauvoir",
+    "Alexandre Dumas",
+    "Annie Ernaux",
+    "Malala Yousafzai"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces écrivaines ont raconté leur propre vie dans leurs livres ?"
+  },
+  {
+   "choices": [
+    "Il raconte un événement réel",
+    "Il a été vécu par celui qui raconte",
+    "Il sert à transmettre une mémoire",
+    "Son héros a des superpouvoirs"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : qu'est-ce qui caractérise un témoignage ?"
+  },
+  {
+   "choices": [
+    "Parce que l'auteur écrit toujours la nuit",
+    "Parce que la mémoire transforme les souvenirs avec le temps",
+    "Parce que les éditeurs changent tous les mots",
+    "Parce qu'il est interdit de dire la vérité"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Pourquoi les souvenirs racontés dans une autobiographie peuvent-ils être un peu déformés ?"
+  },
+  {
+   "choices": [
+    "La biographie est toujours en bande dessinée",
+    "L'autobiographie est toujours plus courte",
+    "La biographie raconte la vie d'une personne, écrite par quelqu'un d'autre",
+    "Il n'y a aucune différence"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quelle est la différence entre une biographie et une autobiographie ?"
+  },
+  {
+   "choices": [
+    "Pour devenir célèbre à tout prix",
+    "Pour cacher la vérité",
+    "Pour vendre des produits",
+    "Pour transmettre la mémoire et éviter que cela se reproduise"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Pourquoi écrit-on souvent un témoignage après un événement grave ?"
+  },
+  {
+   "choices": [
+    "Les Souvenirs d'enfance",
+    "Les Contes de Provence",
+    "Les Mémoires du Sud",
+    "Les Histoires de Marseille"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on les souvenirs d'enfance racontés par Marcel Pagnol, dont « La Gloire de mon père » ?"
+  }
+ ],
+ "13": [
+  {
+   "choices": [
+    "La bulle",
+    "La case",
+    "La planche",
+    "Le cartouche"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans une bande dessinée, comment appelle-t-on l'espace où sont écrites les paroles d'un personnage ?"
+  },
+  {
+   "choices": [
+    "Un chapitre",
+    "Une case",
+    "Une strophe",
+    "Un paragraphe"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on chacune des images dessinées dans une bande dessinée ?"
+  },
+  {
+   "choices": [
+    "Un album",
+    "Un strip",
+    "Une planche",
+    "Une vignette"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on une page entière de bande dessinée ?"
+  },
+  {
+   "choices": [
+    "Un album très épais",
+    "Une page sans texte",
+    "Un personnage secondaire",
+    "Une bande horizontale de quelques cases"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'est-ce qu'un « strip » en bande dessinée ?"
+  },
+  {
+   "choices": [
+    "Hergé",
+    "Morris",
+    "Peyo",
+    "Franquin"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé le personnage de Tintin ?"
+  },
+  {
+   "choices": [
+    "Hergé et Jacobs",
+    "Goscinny et Uderzo",
+    "Morris et Goscinny",
+    "Peyo et Franquin"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui sont les créateurs d'Astérix ?"
+  },
+  {
+   "choices": [
+    "Uderzo",
+    "Hergé",
+    "Morris",
+    "Gotlib"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a créé Lucky Luke, le cow-boy qui tire plus vite que son ombre ?"
+  },
+  {
+   "choices": [
+    "Peyo",
+    "Morris",
+    "Hergé",
+    "Franquin"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a créé Gaston Lagaffe ?"
+  },
+  {
+   "choices": [
+    "Peyo",
+    "Franquin",
+    "Uderzo",
+    "Morris"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé les Schtroumpfs ?"
+  },
+  {
+   "choices": [
+    "Le dessinateur",
+    "Le scénariste (il écrivait les histoires)",
+    "Le coloriste",
+    "L'imprimeur"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans Astérix, quel était le rôle de René Goscinny ?"
+  },
+  {
+   "choices": [
+    "Un idéogramme",
+    "Un récitatif",
+    "Une onomatopée",
+    "Une ellipse"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans une BD, comment appelle-t-on un mot qui imite un bruit, comme « BOUM ! » ?"
+  },
+  {
+   "choices": [
+    "La bulle",
+    "La case",
+    "La planche",
+    "Le cartouche (ou récitatif)"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on l'encadré de texte qui donne des informations du narrateur, par exemple « Le lendemain matin… » ?"
+  },
+  {
+   "choices": [
+    "Le phylactère",
+    "Le gaufrier",
+    "Le strip",
+    "L'album"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Quel est l'autre nom savant de la bulle de bande dessinée ?"
+  },
+  {
+   "choices": [
+    "Le fait de découper les pages aux ciseaux",
+    "La façon de répartir l'histoire en cases et en planches",
+    "Le choix des couleurs",
+    "La fabrication de la couverture"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "En bande dessinée, qu'est-ce que le découpage ?"
+  },
+  {
+   "choices": [
+    "Une onomatopée",
+    "Un cartouche",
+    "Une ellipse",
+    "Un phylactère"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment appelle-t-on le saut dans le temps entre deux cases, que le lecteur doit imaginer ?"
+  },
+  {
+   "choices": [
+    "Le clair-obscur",
+    "Le pointillisme",
+    "Le cubisme",
+    "La ligne claire"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on le style de dessin d'Hergé, aux contours nets et réguliers ?"
+  },
+  {
+   "choices": [
+    "Angoulême",
+    "Cannes",
+    "Avignon",
+    "Lyon"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans quelle ville française a lieu un très célèbre festival de bande dessinée ?"
+  },
+  {
+   "choices": [
+    "Pilote d'avion",
+    "Groom (employé en uniforme dans un hôtel)",
+    "Détective",
+    "Professeur"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Quel métier exerce Spirou, le héros créé par Rob-Vel ?"
+  },
+  {
+   "choices": [
+    "Idéfix",
+    "Rantanplan",
+    "Milou",
+    "Bill"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment s'appelle le chien de Tintin ?"
+  },
+  {
+   "choices": [
+    "Milou",
+    "Cubitus",
+    "Rantanplan",
+    "Idéfix"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment s'appelle le petit chien d'Obélix ?"
+  },
+  {
+   "choices": [
+    "Tintin",
+    "Astérix",
+    "Lucky Luke",
+    "Superman"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces héros sont des personnages de bande dessinée franco-belge ?"
+  },
+  {
+   "choices": [
+    "Bulle",
+    "Case",
+    "Planche",
+    "Strophe"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces mots appartiennent au vocabulaire de la bande dessinée ?"
+  },
+  {
+   "choices": [
+    "René Goscinny",
+    "Hergé",
+    "Albert Uderzo",
+    "Morris"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : qui a travaillé sur les albums d'Astérix ?"
+  },
+  {
+   "choices": [
+    "BOUM !",
+    "SPLASH !",
+    "Le silence",
+    "BANG !"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces écritures sont des onomatopées ?"
+  },
+  {
+   "choices": [
+    "Astérix",
+    "Gaston Lagaffe",
+    "Les Schtroumpfs",
+    "Persepolis"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces séries de BD sont surtout humoristiques ?"
+  },
+  {
+   "choices": [
+    "Scénariste",
+    "Dessinateur",
+    "Coloriste",
+    "Monteur de cinéma"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quels métiers participent à la fabrication d'une bande dessinée ?"
+  },
+  {
+   "choices": [
+    "De droite à gauche",
+    "De gauche à droite et de haut en bas",
+    "De bas en haut",
+    "En commençant par la dernière page"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans quel sens lit-on une bande dessinée européenne ?"
+  },
+  {
+   "choices": [
+    "En forme de rectangle rouge",
+    "Avec des éclairs tout autour",
+    "En forme de nuage relié au personnage par de petits ronds",
+    "Sans aucun contour"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Comment dessine-t-on souvent une bulle de pensée dans une BD ?"
+  },
+  {
+   "choices": [
+    "Qu'il est devenu une star",
+    "Qu'il regarde le ciel",
+    "Qu'il a faim",
+    "Qu'il a reçu un coup et a mal"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans une BD, que signifient souvent les petites étoiles dessinées autour de la tête d'un personnage ?"
+  },
+  {
+   "choices": [
+    "Un gaufrier",
+    "Un strip",
+    "Un album",
+    "Un cartouche"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on une planche découpée en cases régulières, comme une grille ?"
+  }
+ ],
+ "14": [
+  {
+   "choices": [
+    "Une BD qui informe sur des faits réels",
+    "Une BD sans aucun dessin",
+    "Une BD réservée aux bibliothèques",
+    "Une BD dont les héros sont inventés"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'une bande dessinée documentaire ?"
+  },
+  {
+   "choices": [
+    "Riad Sattouf",
+    "Marjane Satrapi",
+    "Pénélope Bagieu",
+    "Guy Delisle"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit et dessiné « Persepolis », récit de son enfance en Iran ?"
+  },
+  {
+   "choices": [
+    "En chats",
+    "En chiens",
+    "En souris",
+    "En cochons"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « Maus » d'Art Spiegelman, comment sont dessinés les Juifs persécutés par les nazis ?"
+  },
+  {
+   "choices": [
+    "Au Japon",
+    "Au Brésil",
+    "En Égypte",
+    "En Afghanistan"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "« Le Photographe » d'Emmanuel Guibert raconte le voyage d'un photographe dans quel pays ?"
+  },
+  {
+   "choices": [
+    "Riad Sattouf",
+    "Marjane Satrapi",
+    "Joe Sacco",
+    "Étienne Davodeau"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a écrit et dessiné « L'Arabe du futur », récit de son enfance entre la France et la Syrie ?"
+  },
+  {
+   "choices": [
+    "Marjane Satrapi",
+    "Pénélope Bagieu",
+    "Catherine Meurisse",
+    "Chloé Cruchaudet"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a écrit et dessiné « Culottées », portraits de femmes remarquables ?"
+  },
+  {
+   "choices": [
+    "Joe Sacco",
+    "Art Spiegelman",
+    "Guy Delisle",
+    "Riad Sattouf"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a écrit et dessiné « Chroniques de Jérusalem » et « Pyongyang », carnets de voyage dessinés ?"
+  },
+  {
+   "choices": [
+    "Guy Delisle",
+    "Étienne Davodeau",
+    "Emmanuel Guibert",
+    "Joe Sacco"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui est l'auteur de « Palestine », célèbre reportage dessiné ?"
+  },
+  {
+   "choices": [
+    "Le vin et la vigne",
+    "La haute montagne",
+    "La pêche en mer",
+    "Le théâtre"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Les Ignorants » d'Étienne Davodeau, quel univers découvre l'auteur avec un vigneron ?"
+  },
+  {
+   "choices": [
+    "Un dessin fait de mémoire à la maison",
+    "Un reportage sur le terrain, raconté en bande dessinée",
+    "Un album de coloriage",
+    "Une BD sans texte"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'est-ce qu'un reportage dessiné ?"
+  },
+  {
+   "choices": [
+    "Uniquement sur son imagination",
+    "Sur des rêves",
+    "Sur des témoignages, des archives et des documents",
+    "Sur des contes de fées"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Sur quoi s'appuie un auteur de BD documentaire pour raconter des faits réels ?"
+  },
+  {
+   "choices": [
+    "La fiction",
+    "La poésie",
+    "La publicité",
+    "La vulgarisation"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Comment appelle-t-on le fait d'expliquer simplement un sujet de science au grand public, parfois en BD ?"
+  },
+  {
+   "choices": [
+    "La vie d'une personne réelle racontée en BD",
+    "La vie d'un personnage inventé",
+    "Un album sans personnages",
+    "Un recueil de blagues"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qu'est-ce qu'une biographie en bande dessinée ?"
+  },
+  {
+   "choices": [
+    "En couleurs vives",
+    "En noir et blanc",
+    "En bleu uniquement",
+    "En sépia"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "En quelles couleurs Marjane Satrapi a-t-elle dessiné « Persepolis » ?"
+  },
+  {
+   "choices": [
+    "La vie des souris dans un grenier",
+    "Un voyage dans l'espace",
+    "L'histoire de son père, survivant des camps nazis",
+    "Une enquête policière à New York"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que raconte « Maus » d'Art Spiegelman ?"
+  },
+  {
+   "choices": [
+    "Le prix Nobel de littérature",
+    "Un Oscar",
+    "Le prix Goncourt",
+    "Un prix Pulitzer spécial"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quel grand prix américain « Maus » a-t-il reçu ?"
+  },
+  {
+   "choices": [
+    "De l'auteur enfant",
+    "D'un journaliste étranger",
+    "D'un roi",
+    "D'un animal qui parle"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « L'Arabe du futur », à travers les yeux de qui l'histoire est-elle surtout racontée ?"
+  },
+  {
+   "choices": [
+    "La vie de reines de contes de fées",
+    "La vie de femmes réelles au destin remarquable",
+    "La vie d'animaux célèbres",
+    "La vie de super-héroïnes inventées"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Que racontent les portraits de « Culottées » de Pénélope Bagieu ?"
+  },
+  {
+   "choices": [
+    "Des batailles de super-héros",
+    "Des recettes de cuisine",
+    "La vie quotidienne des pays qu'il visite",
+    "Des histoires de pirates"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Que montre surtout Guy Delisle dans ses carnets de voyage dessinés ?"
+  },
+  {
+   "choices": [
+    "La BD documentaire est toujours en noir et blanc",
+    "La BD de fiction n'a pas de bulles",
+    "La BD documentaire n'a pas de personnages",
+    "La BD documentaire raconte des faits réels"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quelle est la différence principale entre une BD documentaire et une BD de fiction ?"
+  },
+  {
+   "choices": [
+    "Persepolis",
+    "Maus",
+    "L'Arabe du futur",
+    "Tintin au Tibet"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces œuvres sont des bandes dessinées documentaires ou autobiographiques ?"
+  },
+  {
+   "choices": [
+    "D'histoire",
+    "De science",
+    "De société",
+    "De dragons inventés"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : de quels sujets une BD documentaire peut-elle parler ?"
+  },
+  {
+   "choices": [
+    "Marjane Satrapi",
+    "Riad Sattouf",
+    "Pénélope Bagieu",
+    "Hergé"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs sont connus pour leurs BD du réel ?"
+  },
+  {
+   "choices": [
+    "Des entretiens avec des témoins",
+    "Des archives",
+    "Des photographies",
+    "L'invention totale des faits"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles sources un auteur de BD documentaire peut-il utiliser ?"
+  },
+  {
+   "choices": [
+    "Un reportage dessiné",
+    "Une biographie dessinée",
+    "Un carnet de voyage",
+    "Un conte de fées"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles formes peut prendre une BD documentaire ?"
+  },
+  {
+   "choices": [
+    "Des informations vérifiées",
+    "Le point de vue de l'auteur assumé",
+    "Des dessins qui aident à comprendre",
+    "Un héros aux superpouvoirs"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles sont des qualités d'une bonne BD documentaire ?"
+  },
+  {
+   "choices": [
+    "Parce qu'il dessine toujours de dos",
+    "Parce qu'il choisit ce qu'il montre et comment il le raconte",
+    "Parce qu'il n'a pas le droit d'écrire",
+    "Parce que les lecteurs choisissent les cases"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Même dans une BD documentaire, pourquoi dit-on que l'auteur garde un point de vue ?"
+  },
+  {
+   "choices": [
+    "Des pages entièrement blanches",
+    "Des bulles vides",
+    "Des cartes, des schémas et des frises chronologiques",
+    "Des couvertures sans titre"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Quels éléments visuels aident souvent à comprendre dans une BD documentaire ?"
+  },
+  {
+   "choices": [
+    "Un dessin signé par un témoin de mariage",
+    "Une BD sans aucun texte",
+    "Un portrait fait par un inconnu",
+    "Le récit dessiné d'une expérience réellement vécue"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qu'est-ce qu'un témoignage dessiné ?"
+  },
+  {
+   "choices": [
+    "En chats",
+    "En souris",
+    "En grenouilles",
+    "En chevaux"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Dans « Maus », comment sont dessinés les nazis ?"
+  }
+ ],
+ "15": [
+  {
+   "choices": [
+    "De Corée",
+    "Du Japon",
+    "De Chine",
+    "Des États-Unis"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "De quel pays vient le manga ?"
+  },
+  {
+   "choices": [
+    "De gauche à droite",
+    "De haut en bas uniquement",
+    "De droite à gauche",
+    "En commençant par le milieu"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans quel sens lit-on un manga en édition originale japonaise ?"
+  },
+  {
+   "choices": [
+    "Un mangaka",
+    "Un sensei de cuisine",
+    "Un otaku",
+    "Un samouraï"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on un auteur de manga ?"
+  },
+  {
+   "choices": [
+    "Un album",
+    "Un tome (tankōbon)",
+    "Un strip",
+    "Un magazine"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Comment appelle-t-on le livre relié qui rassemble plusieurs chapitres d'un manga ?"
+  },
+  {
+   "choices": [
+    "Aux très jeunes enfants",
+    "Aux personnes âgées",
+    "Aux garçons et adolescents",
+    "Uniquement aux adultes"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "À quel public le « shōnen » s'adresse-t-il d'abord ?"
+  },
+  {
+   "choices": [
+    "Aux filles et adolescentes",
+    "Aux garçons et adolescents",
+    "Aux bébés",
+    "Uniquement aux adultes"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "À quel public le « shōjo » s'adresse-t-il d'abord ?"
+  },
+  {
+   "choices": [
+    "Aux enfants de maternelle",
+    "Aux jeunes adultes et adultes",
+    "Aux filles et adolescentes",
+    "Aux garçons et adolescents"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "À quel public le « seinen » s'adresse-t-il d'abord ?"
+  },
+  {
+   "choices": [
+    "Akira Toriyama",
+    "Eiichirō Oda",
+    "Osamu Tezuka",
+    "Hayao Miyazaki"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui est considéré comme le « dieu du manga » et a créé Astro Boy ?"
+  },
+  {
+   "choices": [
+    "Masashi Kishimoto",
+    "Akira Toriyama",
+    "Eiichirō Oda",
+    "Takehiko Inoue"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a créé « Dragon Ball » ?"
+  },
+  {
+   "choices": [
+    "Eiichirō Oda",
+    "Akira Toriyama",
+    "Naoko Takeuchi",
+    "Gōshō Aoyama"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé « One Piece » ?"
+  },
+  {
+   "choices": [
+    "Eiichirō Oda",
+    "Masashi Kishimoto",
+    "Hiromu Arakawa",
+    "Osamu Tezuka"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qui a créé « Naruto » ?"
+  },
+  {
+   "choices": [
+    "Rumiko Takahashi",
+    "CLAMP",
+    "Naoko Takeuchi",
+    "Hiromu Arakawa"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Qui a créé « Sailor Moon » ?"
+  },
+  {
+   "choices": [
+    "Osamu Tezuka",
+    "Akira Toriyama",
+    "Eiichirō Oda",
+    "Hayao Miyazaki"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Qui a créé le manga « Nausicaä de la Vallée du Vent » ?"
+  },
+  {
+   "choices": [
+    "Gōshō Aoyama",
+    "Masashi Kishimoto",
+    "Takehiko Inoue",
+    "Naoko Takeuchi"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé « Détective Conan » ?"
+  },
+  {
+   "choices": [
+    "Un renard ninja",
+    "Un chat robot venu du futur",
+    "Un pirate",
+    "Un dragon"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Qu'est-ce que Doraemon, le personnage créé par Fujiko F. Fujio ?"
+  },
+  {
+   "choices": [
+    "Football",
+    "Tennis",
+    "Basket-ball",
+    "Judo"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "De quel sport parle le manga « Slam Dunk » de Takehiko Inoue ?"
+  },
+  {
+   "choices": [
+    "Elle s'endort",
+    "Elle devient invisible",
+    "Elle voyage dans le temps",
+    "Elle meurt"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Dans « Death Note », que se passe-t-il quand on écrit le nom d'une personne dans le cahier ?"
+  },
+  {
+   "choices": [
+    "Hiromu Arakawa",
+    "Naoko Takeuchi",
+    "Rumiko Takahashi",
+    "CLAMP"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Qui a créé « Fullmetal Alchemist », l'histoire des frères Elric ?"
+  },
+  {
+   "choices": [
+    "Suna",
+    "Konoha",
+    "Kiri",
+    "Kumo"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans « Naruto », comment s'appelle le village du héros ?"
+  },
+  {
+   "choices": [
+    "Un chapeau melon",
+    "Une casquette rouge",
+    "Un chapeau de paille",
+    "Un bonnet de laine"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Dans « One Piece », quel chapeau porte toujours Luffy ?"
+  },
+  {
+   "choices": [
+    "Dragon Ball",
+    "One Piece",
+    "Naruto",
+    "Sailor Moon"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces séries sont des shōnen très célèbres ?"
+  },
+  {
+   "choices": [
+    "Mangaka",
+    "Shōnen",
+    "Sonnet",
+    "Shōjo"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces mots appartiennent au vocabulaire du manga ?"
+  },
+  {
+   "choices": [
+    "Son Goku",
+    "Monkey D. Luffy",
+    "Naruto Uzumaki",
+    "Tintin"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages sont des héros de manga ?"
+  },
+  {
+   "choices": [
+    "Hergé",
+    "Akira Toriyama",
+    "Eiichirō Oda",
+    "Osamu Tezuka"
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "q": "Plusieurs réponses possibles : lesquels de ces auteurs sont des mangakas ?"
+  },
+  {
+   "choices": [
+    "Il est souvent en noir et blanc",
+    "Il se lit de droite à gauche",
+    "Il paraît d'abord en chapitres dans des magazines",
+    "Il est toujours entièrement en couleurs"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : quelles sont des caractéristiques fréquentes du manga papier ?"
+  },
+  {
+   "choices": [
+    "Shōnen",
+    "Shōjo",
+    "Seinen",
+    "Haïku"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "q": "Plusieurs réponses possibles : lesquelles de ces catégories désignent un public de manga ?"
+  },
+  {
+   "choices": [
+    "De gauche à droite",
+    "De droite à gauche",
+    "De bas en haut",
+    "Dans n'importe quel ordre"
+   ],
+   "correct": [
+    1
+   ],
+   "q": "Dans un manga, dans quel sens lit-on aussi les bulles d'une même page ?"
+  },
+  {
+   "choices": [
+    "Parce que le Japon n'a pas de couleurs",
+    "Parce que les mangakas détestent la couleur",
+    "Parce qu'ils paraissent vite, en chapitres, dans des magazines",
+    "Parce que c'est interdit de colorier"
+   ],
+   "correct": [
+    2
+   ],
+   "q": "Pourquoi beaucoup de mangas sont-ils publiés en noir et blanc ?"
+  },
+  {
+   "choices": [
+    "Il n'y en a aucune",
+    "Le manga est un film, l'anime est un livre",
+    "L'anime se lit, le manga se regarde",
+    "Le manga est une bande dessinée, l'anime est un dessin animé"
+   ],
+   "correct": [
+    3
+   ],
+   "q": "Quelle est la différence entre un manga et un anime ?"
+  },
+  {
+   "choices": [
+    "Le cosplay",
+    "Le karaoké",
+    "L'origami",
+    "Le judo"
+   ],
+   "correct": [
+    0
+   ],
+   "q": "Comment appelle-t-on le fait de se déguiser en personnage de manga ou d'anime ?"
+  }
+ ],
+ "16": [
+  {
+   "q": "Dans Naruto, quel est le village caché où vit le héros au début de l'histoire ?",
+   "choices": [
+    "Le village caché du Sable",
+    "Konoha, le village caché de la Feuille",
+    "Le village caché de la Brume",
+    "Le village caché des Nuages"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel fruit du démon a donné à Monkey D. Luffy un corps élastique dans One Piece ?",
+   "choices": [
+    "Le fruit du Feu",
+    "Le fruit de la Glace",
+    "Le fruit du Caoutchouc",
+    "Le fruit de l'Ombre"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "À quel peuple de guerriers appartient Son Goku dans Dragon Ball ?",
+   "choices": [
+    "Aux Nameks",
+    "Aux Saiyans",
+    "Aux Terriens d'origine",
+    "Aux dieux de la Destruction"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Eren Jäger est le héros de quel manga ?",
+   "choices": [
+    "L'Attaque des Titans",
+    "Bleach",
+    "Fairy Tail",
+    "Hunter × Hunter"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels de ces mangas sont des shōnen célèbres ?",
+   "choices": [
+    "Naruto",
+    "Sailor Moon",
+    "One Piece",
+    "Dragon Ball"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "q": "Comment s'appelle l'héroïne de Sailor Moon dans sa vie de collégienne ?",
+   "choices": [
+    "Sakura Kinomoto",
+    "Usagi Tsukino",
+    "Bulma Brief",
+    "Nami"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel est le vrai prénom de Détective Conan ?",
+   "choices": [
+    "Shinichi Kudō",
+    "Kaito Kid",
+    "Heiji Hattori",
+    "Ran Mōri"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Qui a réalisé Le Voyage de Chihiro, du studio Ghibli ?",
+   "choices": [
+    "Mamoru Hosoda",
+    "Makoto Shinkai",
+    "Hayao Miyazaki",
+    "Satoshi Kon"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels de ces films sont du studio Ghibli ?",
+   "choices": [
+    "Mon voisin Totoro",
+    "Akira",
+    "Princesse Mononoké",
+    "Le Voyage de Chihiro"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "q": "Qui est l'auteur du manga Akira ?",
+   "choices": [
+    "Akira Toriyama",
+    "Katsuhiro Ōtomo",
+    "Eiichirō Oda",
+    "Naoki Urasawa"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Dans Fullmetal Alchemist, comment s'appellent les deux frères héros ?",
+   "choices": [
+    "Edward et Alphonse Elric",
+    "Naruto et Sasuke Uchiha",
+    "Gon et Killua Zoldyck",
+    "Yugi et Joey Wheeler"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Que désigne le mot « tankōbon » dans l'édition manga ?",
+   "choices": [
+    "Un chapitre gratuit en ligne",
+    "Un volume relié qui rassemble plusieurs chapitres",
+    "Une jaquette de protection",
+    "Un dessin offert par l'auteur"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Que signifie le mot « senpai » ?",
+   "choices": [
+    "Un élève plus jeune",
+    "Un rival",
+    "Un aîné que l'on respecte",
+    "Un professeur de sport uniquement"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Que signifie le mot « sensei » ?",
+   "choices": [
+    "Maître ou professeur",
+    "Petit frère",
+    "Voisin",
+    "Marchand"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels de ces mots appartiennent au vocabulaire des fans de manga et d'anime ?",
+   "choices": [
+    "Otaku, un passionné",
+    "Cosplay, se déguiser en personnage",
+    "Chibi, un personnage petit et mignon",
+    "Boulangerie, un magasin de pain"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "q": "Quelle est la différence principale entre un manga et un anime ?",
+   "choices": [
+    "Le manga est en couleurs, l'anime en noir et blanc",
+    "Le manga est une bande dessinée, l'anime est un dessin animé",
+    "L'anime se lit de droite à gauche",
+    "Il n'y a aucune différence"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Dans My Hero Academia, quel est le surnom de héros d'Izuku Midoriya ?",
+   "choices": [
+    "Bakugo",
+    "Shoto",
+    "Deku",
+    "All Might"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Dans Demon Slayer, comment s'appelle la sœur de Tanjirō transformée en démon ?",
+   "choices": [
+    "Nezuko",
+    "Mitsuri",
+    "Shinobu",
+    "Kanao"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Dans Jujutsu Kaisen, que fait Yūji Itadori qui change sa vie ?",
+   "choices": [
+    "Il trouve une épée magique",
+    "Il avale un doigt maudit de Sukuna",
+    "Il gagne un tournoi d'arts martiaux",
+    "Il ouvre un restaurant"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Dans Spy × Family, quel pouvoir secret possède la petite Anya ?",
+   "choices": [
+    "Elle peut voler",
+    "Elle peut devenir invisible",
+    "Elle peut lire dans les pensées",
+    "Elle peut arrêter le temps"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : quelles associations héros et univers sont correctes ?",
+   "choices": [
+    "Naruto et les ninjas",
+    "Luffy et les pirates",
+    "Saitama et les chevaliers du Moyen Âge",
+    "Goku et les arts martiaux"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Qui est Saitama, le héros de One Punch Man ?",
+   "choices": [
+    "Un pirate au chapeau de paille",
+    "Un héros capable de vaincre un ennemi en un coup de poing",
+    "Un détective enfant",
+    "Un dresseur de monstres"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Le shōjo est un genre de manga destiné d'abord à quel public ?",
+   "choices": [
+    "Aux jeunes filles",
+    "Aux très jeunes enfants uniquement",
+    "Aux retraités",
+    "Aux sportifs professionnels"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Le seinen est un genre de manga destiné d'abord à quel public ?",
+   "choices": [
+    "Aux bébés",
+    "Aux jeunes garçons",
+    "Aux hommes adultes",
+    "Aux chats"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des studios d'animation japonais ?",
+   "choices": [
+    "Le studio Ghibli",
+    "Pixar",
+    "Toei Animation",
+    "MAPPA"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "q": "Dans Bleach, quel est le rôle d'Ichigo Kurosaki ?",
+   "choices": [
+    "Capitaine pirate",
+    "Shinigami remplaçant qui combat les Hollows",
+    "Ninja du village de Konoha",
+    "Alchimiste d'État"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Dans Death Note, qui est Ryuk ?",
+   "choices": [
+    "Un détective",
+    "Un shinigami, un dieu de la mort",
+    "Un professeur",
+    "Un policier"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Comment appelle-t-on les petites cases dessinées qui composent une page de manga ?",
+   "choices": [
+    "Des vignettes",
+    "Des bulles de savon",
+    "Des portées",
+    "Des couplets"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Dans Fairy Tail, quelle est la spécialité de Natsu Dragnir ?",
+   "choices": [
+    "La magie de glace",
+    "La magie du feu, en chasseur de dragon",
+    "La magie des plantes",
+    "La magie du son uniquement"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels de ces personnages sont des héroïnes de manga ou d'anime célèbres ?",
+   "choices": [
+    "Sailor Moon",
+    "Nami de One Piece",
+    "Sakura de Naruto",
+    "Mario de Nintendo"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "17": [
+  {
+   "q": "Comment appelle-t-on la très longue période avant l'invention de l'écriture ?",
+   "choices": [
+    "L'Antiquité",
+    "La Préhistoire",
+    "Le Moyen Âge",
+    "La Renaissance"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel animal les hommes préhistoriques peignaient-ils souvent dans les grottes, comme à Lascaux ?",
+   "choices": [
+    "Le cheval",
+    "Le kangourou",
+    "Le pingouin",
+    "Le panda"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Comment s'appelaient les rois de l'Égypte ancienne ?",
+   "choices": [
+    "Les empereurs",
+    "Les sultans",
+    "Les pharaons",
+    "Les tsars"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Près de quelle ville se trouvent les grandes pyramides de Gizeh ?",
+   "choices": [
+    "Rome",
+    "Athènes",
+    "Babylone",
+    "Le Caire"
+   ],
+   "correct": [
+    3
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels étaient des pharaons de l'Égypte ancienne ?",
+   "choices": [
+    "Ramsès II",
+    "Jules César",
+    "Toutânkhamon",
+    "Cléopâtre"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "q": "Quelle civilisation a construit le Colisée à Rome ?",
+   "choices": [
+    "Les Grecs",
+    "Les Romains",
+    "Les Vikings",
+    "Les Aztèques"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Qui était Jules César ?",
+   "choices": [
+    "Un général et homme politique romain",
+    "Un pharaon égyptien",
+    "Un roi de France du Moyen Âge",
+    "Un explorateur portugais"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Dans la Grèce antique, dans quelle ville se tenaient les premiers Jeux olympiques ?",
+   "choices": [
+    "Sparte",
+    "Athènes",
+    "Olympie",
+    "Delphes"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Comment s'appelle le guerrier à cheval du Moyen Âge, en armure ?",
+   "choices": [
+    "Le légionnaire",
+    "Le chevalier",
+    "Le samouraï européen",
+    "Le gladiateur"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : qu'est-ce qu'on trouvait dans un château fort du Moyen Âge ?",
+   "choices": [
+    "Un donjon",
+    "Des remparts",
+    "Un ascenseur électrique",
+    "Un pont-levis"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quelle jeune héroïne française a aidé le roi Charles VII pendant la guerre de Cent Ans ?",
+   "choices": [
+    "Marie-Antoinette",
+    "Jeanne d'Arc",
+    "Catherine de Médicis",
+    "Aliénor d'Aquitaine"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel artiste de la Renaissance a peint La Joconde ?",
+   "choices": [
+    "Pablo Picasso",
+    "Claude Monet",
+    "Léonard de Vinci",
+    "Vincent van Gogh"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Qui a perfectionné l'imprimerie à caractères mobiles en Europe au XVe siècle ?",
+   "choices": [
+    "Johannes Gutenberg",
+    "Isaac Newton",
+    "Galilée",
+    "Christophe Colomb"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+   "choices": [
+    "1492",
+    "1066",
+    "1789",
+    "1914"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des personnages célèbres de la Renaissance ?",
+   "choices": [
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Napoléon Bonaparte",
+    "François Ier"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "En quelle année a commencé la Révolution française ?",
+   "choices": [
+    "1515",
+    "1643",
+    "1789",
+    "1870"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel événement parisien célèbre a eu lieu le 14 juillet 1789 ?",
+   "choices": [
+    "La prise de la Bastille",
+    "Le couronnement de Napoléon",
+    "La construction de la tour Eiffel",
+    "La fin de la Première Guerre mondiale"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Qui est devenu empereur des Français en 1804 ?",
+   "choices": [
+    "Louis XIV",
+    "Napoléon Bonaparte",
+    "Charlemagne",
+    "Henri IV"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel roi de France surnommait-on le Roi-Soleil ?",
+   "choices": [
+    "Louis XIV",
+    "Louis XVI",
+    "François Ier",
+    "Philippe Auguste"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquelles de ces inventions sont anciennes, bien avant l'électricité ?",
+   "choices": [
+    "La roue",
+    "L'écriture",
+    "Le smartphone",
+    "La boussole"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quelles sont les dates de la Première Guerre mondiale ?",
+   "choices": [
+    "1870-1871",
+    "1914-1918",
+    "1939-1945",
+    "1954-1962"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelles sont les dates de la Seconde Guerre mondiale ?",
+   "choices": [
+    "1914-1918",
+    "1929-1933",
+    "1939-1945",
+    "1968-1975"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Qui fut le premier homme à marcher sur la Lune, en 1969 ?",
+   "choices": [
+    "Youri Gagarine",
+    "Neil Armstrong",
+    "Buzz Aldrin en premier",
+    "Thomas Pesquet"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Qui fut le premier homme à voyager dans l'espace, en 1961 ?",
+   "choices": [
+    "Neil Armstrong",
+    "Youri Gagarine",
+    "John Glenn",
+    "Alan Shepard"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels ont été de grands explorateurs par la mer ?",
+   "choices": [
+    "Christophe Colomb",
+    "Vasco de Gama",
+    "Jeanne d'Arc",
+    "Fernand de Magellan"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quel peuple venu de Scandinavie naviguait sur des drakkars au Moyen Âge ?",
+   "choices": [
+    "Les Romains",
+    "Les Vikings",
+    "Les Égyptiens",
+    "Les Incas"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle civilisation d'Amérique du Sud a construit Machu Picchu ?",
+   "choices": [
+    "Les Aztèques",
+    "Les Mayas",
+    "Les Incas",
+    "Les Sioux"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Comment s'appelait l'empereur qui a unifié une grande partie de l'Europe au début du Moyen Âge et fondé des écoles ?",
+   "choices": [
+    "Charlemagne",
+    "Auguste",
+    "Alexandre le Grand",
+    "Gengis Khan"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Quel conquérant macédonien de l'Antiquité a fondé la ville d'Alexandrie en Égypte ?",
+   "choices": [
+    "Périclès",
+    "Alexandre le Grand",
+    "Hannibal",
+    "Spartacus"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des monuments historiques célèbres ?",
+   "choices": [
+    "La tour Eiffel à Paris",
+    "Les pyramides de Gizeh",
+    "Le Colisée à Rome",
+    "Un centre commercial moderne"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "18": [
+  {
+   "q": "Quelle planète est la plus proche du Soleil ?",
+   "choices": [
+    "Vénus",
+    "Mercure",
+    "Mars",
+    "La Terre"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle est la plus grande planète du Système solaire ?",
+   "choices": [
+    "Saturne",
+    "Neptune",
+    "Jupiter",
+    "Uranus"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Le Soleil est...",
+   "choices": [
+    "Une planète",
+    "Une étoile",
+    "Un satellite",
+    "Une comète"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Combien de temps la Terre met-elle pour faire un tour complet autour du Soleil ?",
+   "choices": [
+    "Un jour",
+    "Une semaine",
+    "Environ un an",
+    "Dix ans"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquelles sont des planètes géantes gazeuses ou de glaces ?",
+   "choices": [
+    "Jupiter",
+    "Mars",
+    "Saturne",
+    "Neptune"
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la Lune par rapport à la Terre ?",
+   "choices": [
+    "Une étoile",
+    "Un satellite naturel",
+    "Une planète naine lointaine",
+    "Une comète"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle est la formule chimique de l'eau ?",
+   "choices": [
+    "CO2",
+    "O2",
+    "H2O",
+    "NaCl"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "choices": [
+    "L'oxygène",
+    "Le dioxyde de carbone",
+    "L'hydrogène",
+    "L'hélium"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel organe pompe le sang dans tout le corps ?",
+   "choices": [
+    "Le foie",
+    "Le poumon",
+    "Le cœur",
+    "L'estomac"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des sens du corps humain ?",
+   "choices": [
+    "La vue",
+    "L'ouïe",
+    "Le goût",
+    "La télépathie"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "q": "Combien d'os environ compte le squelette d'un adulte ?",
+   "choices": [
+    "Environ 50",
+    "Environ 100",
+    "Environ 206",
+    "Environ 1000"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel organe commande le corps et permet de penser ?",
+   "choices": [
+    "Le cerveau",
+    "Le rein",
+    "La rate",
+    "Le pancréas"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Qui a formulé la loi de la gravitation universelle, selon la célèbre histoire de la pomme ?",
+   "choices": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Louis Pasteur",
+    "Marie Curie"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Que fait un aimant ?",
+   "choices": [
+    "Il attire certains métaux comme le fer",
+    "Il attire le bois",
+    "Il repousse toujours l'eau",
+    "Il produit de la lumière"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : sous quelles formes l'eau peut-elle exister ?",
+   "choices": [
+    "Liquide",
+    "Solide, en glace",
+    "Gazeuse, en vapeur",
+    "En poudre de métal"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "q": "Quelle est l'unité de base du vivant, visible au microscope ?",
+   "choices": [
+    "L'atome",
+    "La cellule",
+    "La molécule d'eau",
+    "Le grain de sable"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle molécule porte les informations héréditaires, en forme de double hélice ?",
+   "choices": [
+    "L'ADN",
+    "Le glucose",
+    "La chlorophylle",
+    "Le calcaire"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Quel savant français a montré le rôle des microbes et créé un vaccin contre la rage ?",
+   "choices": [
+    "Louis Pasteur",
+    "Charles Darwin",
+    "Nicolas Copernic",
+    "Antoine Lavoisier"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Quel savant a défendu l'idée que la Terre tourne autour du Soleil et observé le ciel à la lunette ?",
+   "choices": [
+    "Galilée",
+    "Archimède",
+    "Pythagore",
+    "Hippocrate"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des instruments pour observer le ciel ?",
+   "choices": [
+    "Le télescope",
+    "La lunette astronomique",
+    "Le microscope",
+    "Les jumelles"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "À quelle température l'eau bout-elle au niveau de la mer ?",
+   "choices": [
+    "50 °C",
+    "80 °C",
+    "100 °C",
+    "150 °C"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel gaz respirons-nous pour vivre, présent dans l'air ?",
+   "choices": [
+    "L'oxygène",
+    "Le dioxyde de carbone pur",
+    "L'azote pur",
+    "Le méthane"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Pourquoi voit-on un arc-en-ciel ?",
+   "choices": [
+    "La Lune reflète les couleurs des fleurs",
+    "La lumière du Soleil est décomposée par des gouttes d'eau",
+    "Les nuages sont peints",
+    "C'est un pont en verre"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle force nous maintient au sol sur Terre ?",
+   "choices": [
+    "Le magnétisme des pôles uniquement",
+    "La gravité",
+    "Le vent",
+    "La pression de l'eau"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquelles sont de grandes inventions scientifiques et techniques ?",
+   "choices": [
+    "L'ampoule électrique",
+    "Le vaccin",
+    "La machine à vapeur",
+    "La baguette magique"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "q": "Qui a découvert la pénicilline, un antibiotique célèbre ?",
+   "choices": [
+    "Alexander Fleming",
+    "Thomas Edison",
+    "Les frères Wright",
+    "Guglielmo Marconi"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Quelle scientifique a travaillé sur la radioactivité et reçu deux prix Nobel ?",
+   "choices": [
+    "Rosalind Franklin",
+    "Marie Curie",
+    "Ada Lovelace",
+    "Jane Goodall"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Comment appelle-t-on un animal qui mange surtout des plantes ?",
+   "choices": [
+    "Carnivore",
+    "Herbivore",
+    "Omnivore de viande uniquement",
+    "Insectivore de pierres"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Que produisent les plantes vertes pendant la photosynthèse, en plus de leur nourriture ?",
+   "choices": [
+    "Du dioxyde de carbone",
+    "De l'oxygène",
+    "De l'hélium",
+    "Du sel"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des états ou des exemples liés à l'énergie ?",
+   "choices": [
+    "L'énergie solaire",
+    "L'énergie éolienne, du vent",
+    "L'énergie de l'eau qui coule",
+    "L'énergie des rêves"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "19": [
+  {
+   "q": "Combien de pattes possède un insecte adulte ?",
+   "choices": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Combien de pattes possède une araignée ?",
+   "choices": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel animal est un mammifère marin ?",
+   "choices": [
+    "Le requin",
+    "Le dauphin",
+    "La pieuvre",
+    "La méduse"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des mammifères ?",
+   "choices": [
+    "La chauve-souris",
+    "La baleine",
+    "Le pingouin",
+    "Le cheval"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quel oiseau ne vole pas mais nage très bien dans les mers froides du Sud ?",
+   "choices": [
+    "L'autruche",
+    "Le manchot",
+    "Le flamant rose",
+    "Le pigeon"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Que font les abeilles en butinant les fleurs ?",
+   "choices": [
+    "Elles transportent du pollen et aident les plantes à se reproduire",
+    "Elles mangent les feuilles",
+    "Elles construisent des nids en boue",
+    "Elles dorment tout l'hiver dans les fleurs"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Comment appelle-t-on un arbre qui perd ses feuilles en automne ?",
+   "choices": [
+    "Un conifère",
+    "Un arbre à feuilles caduques",
+    "Un palmier",
+    "Un cactus"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle saison vient juste après l'été dans l'hémisphère nord ?",
+   "choices": [
+    "Le printemps",
+    "L'hiver",
+    "L'automne",
+    "La saison des pluies"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des animaux surtout actifs la nuit ?",
+   "choices": [
+    "Le hibou",
+    "La chauve-souris",
+    "La poule",
+    "Le hérisson"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quel est le plus grand animal du monde ?",
+   "choices": [
+    "L'éléphant d'Afrique",
+    "La baleine bleue",
+    "La girafe",
+    "Le requin-baleine"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel animal porte sa maison sur son dos et avance lentement ?",
+   "choices": [
+    "La tortue",
+    "Le crabe",
+    "Le hérisson",
+    "La grenouille"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Comment s'appelle le petit de la grenouille ?",
+   "choices": [
+    "Le têtard",
+    "Le renardeau",
+    "Le poussin",
+    "Le faon"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Que mange principalement le panda géant ?",
+   "choices": [
+    "Des poissons",
+    "Du bambou",
+    "Des insectes uniquement",
+    "De l'herbe sèche uniquement"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des arbres que l'on trouve couramment en forêt en France ?",
+   "choices": [
+    "Le chêne",
+    "Le hêtre",
+    "Le baobab",
+    "Le pin"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quelle partie de la plante capte la lumière du Soleil pour fabriquer sa nourriture ?",
+   "choices": [
+    "La racine",
+    "La feuille",
+    "La graine uniquement",
+    "L'écorce morte"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Comment les graines du pissenlit voyagent-elles souvent ?",
+   "choices": [
+    "Portées par le vent grâce à leur petit parachute",
+    "Dans le ventre des poissons",
+    "En roulant comme des billes de verre",
+    "Attachées aux nuages"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Quel animal construit des barrages dans les rivières avec des branches ?",
+   "choices": [
+    "La loutre",
+    "Le castor",
+    "Le ragondin uniquement",
+    "Le héron"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel félin sauvage vit en Afrique et rugit, surnommé le roi des animaux ?",
+   "choices": [
+    "Le tigre",
+    "Le lion",
+    "Le lynx",
+    "Le guépard uniquement"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels de ces animaux pondent des œufs ?",
+   "choices": [
+    "La poule",
+    "La tortue",
+    "Le chien",
+    "La grenouille"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Comment appelle-t-on le long sommeil de certains animaux pendant l'hiver ?",
+   "choices": [
+    "La migration",
+    "L'hibernation",
+    "La mue",
+    "La métamorphose"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Que font les hirondelles en automne en Europe ?",
+   "choices": [
+    "Elles hibernent dans les arbres",
+    "Elles migrent vers des pays plus chauds",
+    "Elles perdent leurs ailes",
+    "Elles creusent des terriers"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel insecte se transforme en papillon après avoir été une chenille ?",
+   "choices": [
+    "La libellule",
+    "Le papillon lui-même, par métamorphose",
+    "L'abeille",
+    "La fourmi"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle fleur jaune en forme de trompette fleurit souvent au printemps ?",
+   "choices": [
+    "La jonquille",
+    "Le coquelicot",
+    "La lavande",
+    "Le tournesol"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des milieux naturels où vivent des animaux sauvages ?",
+   "choices": [
+    "La forêt",
+    "La mare",
+    "L'océan",
+    "Le parking souterrain"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "q": "Quel animal a une trompe et de grandes oreilles ?",
+   "choices": [
+    "Le rhinocéros",
+    "L'éléphant",
+    "L'hippopotame",
+    "La girafe"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel animal a un très long cou pour manger les feuilles des arbres ?",
+   "choices": [
+    "Le zèbre",
+    "La girafe",
+    "L'antilope",
+    "Le buffle"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Comment s'appelle la maison que les oiseaux construisent pour leurs œufs ?",
+   "choices": [
+    "Un terrier",
+    "Un nid",
+    "Une ruche",
+    "Une tanière"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel petit animal piquant se roule en boule pour se protéger ?",
+   "choices": [
+    "Le hérisson",
+    "La taupe",
+    "L'écureuil",
+    "Le lapin"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquelles sont des plantes à fleurs connues ?",
+   "choices": [
+    "La rose",
+    "Le tournesol",
+    "La fougère sans fleurs",
+    "La tulipe"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles de beaucoup d'arbres changent-elles de couleur en automne ?",
+   "choices": [
+    "Elles sont peintes par la pluie",
+    "La chlorophylle verte diminue avant leur chute",
+    "Le Soleil les brûle toujours",
+    "Les oiseaux les colorent"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ ],
+ "20": [
+  {
+   "q": "Quelle est la capitale de la France ?",
+   "choices": [
+    "Lyon",
+    "Paris",
+    "Marseille",
+    "Lille"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle est la capitale de l'Espagne ?",
+   "choices": [
+    "Barcelone",
+    "Séville",
+    "Madrid",
+    "Valence"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quelle est la capitale de l'Italie ?",
+   "choices": [
+    "Venise",
+    "Milan",
+    "Naples",
+    "Rome"
+   ],
+   "correct": [
+    3
+   ]
+  },
+  {
+   "q": "Quelle est la capitale du Japon ?",
+   "choices": [
+    "Kyoto",
+    "Tokyo",
+    "Osaka",
+    "Nagoya"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des continents ?",
+   "choices": [
+    "L'Afrique",
+    "L'Asie",
+    "L'océan Atlantique",
+    "L'Europe"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quel est le plus grand continent du monde ?",
+   "choices": [
+    "L'Afrique",
+    "L'Amérique du Nord",
+    "L'Asie",
+    "L'Europe"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel est le plus grand océan du monde ?",
+   "choices": [
+    "L'océan Atlantique",
+    "L'océan Pacifique",
+    "L'océan Indien",
+    "L'océan Arctique"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle mer borde le sud de la France ?",
+   "choices": [
+    "La mer du Nord",
+    "La mer Méditerranée",
+    "La mer Baltique",
+    "La mer Rouge"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel fleuve traverse Paris ?",
+   "choices": [
+    "La Loire",
+    "Le Rhône",
+    "La Seine",
+    "La Garonne"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont de grands fleuves du monde ?",
+   "choices": [
+    "Le Nil",
+    "L'Amazone",
+    "Le Sahara",
+    "Le Danube"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quel est le plus haut sommet du monde ?",
+   "choices": [
+    "Le mont Blanc",
+    "Le Kilimandjaro",
+    "L'Everest",
+    "L'Aconcagua"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+   "choices": [
+    "Les Alpes",
+    "Les Pyrénées",
+    "Le Massif central",
+    "Les Vosges"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle chaîne de montagnes abrite le mont Blanc ?",
+   "choices": [
+    "Les Pyrénées",
+    "Les Alpes",
+    "Les Ardennes",
+    "Le Jura uniquement"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel est le plus grand désert chaud du monde ?",
+   "choices": [
+    "Le désert de Gobi",
+    "Le Sahara",
+    "Le désert d'Atacama",
+    "Le Kalahari uniquement"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquelles sont des capitales européennes ?",
+   "choices": [
+    "Berlin",
+    "Londres",
+    "Tokyo",
+    "Madrid"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Quelle est la capitale du Canada ?",
+   "choices": [
+    "Toronto",
+    "Vancouver",
+    "Ottawa",
+    "Montréal"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quelle est la capitale de l'Australie ?",
+   "choices": [
+    "Sydney",
+    "Melbourne",
+    "Perth",
+    "Canberra"
+   ],
+   "correct": [
+    3
+   ]
+  },
+  {
+   "q": "Quelle est la capitale du Brésil ?",
+   "choices": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasilia",
+    "Salvador"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quelle est la capitale de l'Égypte ?",
+   "choices": [
+    "Alexandrie",
+    "Le Caire",
+    "Louxor",
+    "Assouan"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des pays d'Afrique ?",
+   "choices": [
+    "Le Maroc",
+    "Le Sénégal",
+    "Le Mexique",
+    "Le Kenya"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Sur quel continent se trouve le Brésil ?",
+   "choices": [
+    "L'Amérique du Sud",
+    "L'Afrique",
+    "L'Asie",
+    "L'Océanie"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  {
+   "q": "Sur quel continent se trouve l'Égypte, en grande partie ?",
+   "choices": [
+    "L'Asie",
+    "L'Europe",
+    "L'Afrique",
+    "L'Amérique du Nord"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quelle île française de Méditerranée est surnommée l'île de Beauté ?",
+   "choices": [
+    "La Réunion",
+    "La Corse",
+    "La Guadeloupe",
+    "Mayotte"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quel détroit sépare la France de l'Angleterre ?",
+   "choices": [
+    "Le détroit de Gibraltar",
+    "Le pas de Calais",
+    "Le détroit de Béring",
+    "Le canal de Suez"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des océans ?",
+   "choices": [
+    "L'Atlantique",
+    "Le Pacifique",
+    "La Méditerranée",
+    "L'Indien"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "q": "Dans quel pays se trouve la Grande Muraille ?",
+   "choices": [
+    "Au Japon",
+    "En Chine",
+    "En Inde",
+    "En Corée du Sud"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Dans quel pays se trouve la tour de Pise, célèbre pour son inclinaison ?",
+   "choices": [
+    "En Espagne",
+    "En France",
+    "En Italie",
+    "Au Portugal"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  {
+   "q": "Quel fleuve est le plus long de France ?",
+   "choices": [
+    "La Seine",
+    "La Loire",
+    "Le Rhin en France uniquement",
+    "La Somme"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Quelle ligne imaginaire partage la Terre en hémisphère nord et hémisphère sud ?",
+   "choices": [
+    "Le méridien de Greenwich",
+    "L'équateur",
+    "Le tropique du Cancer uniquement",
+    "Le cercle polaire"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  {
+   "q": "Plusieurs réponses possibles : lesquels sont des pays voisins de la France métropolitaine ?",
+   "choices": [
+    "La Belgique",
+    "L'Espagne",
+    "La Pologne",
+    "L'Italie"
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  }
+ ]
+}

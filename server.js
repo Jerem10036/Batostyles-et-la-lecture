@@ -3,9 +3,16 @@
  * Les Batostyles et la lecture — version publique autonome.
  * Serveur Node.js sans aucune dépendance externe.
  * Variables d'environnement :
- *   PORT           port d'écoute (fourni par l'hébergeur, défaut 3000)
- *   ADMIN_PASSWORD mot de passe de la partie administrateur (obligatoire en production)
- *   DATA_FILE      chemin du fichier JSON de données (défaut ./data.json)
+ *   PORT                      port d'écoute (fourni par l'hébergeur, défaut 3000)
+ *   ADMIN_PASSWORD            mot de passe administrateur (obligatoire en production)
+ *   SUPABASE_URL              adresse du projet Supabase (ex. https://xxxx.supabase.co)
+ *   SUPABASE_SERVICE_ROLE_KEY clé « service_role » Supabase (secrète, serveur uniquement)
+ *   DATA_FILE                 repli local uniquement : fichier JSON (défaut ./data.json)
+ *
+ * Si SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY sont définies, les comptes, points,
+ * collections, validations et sessions (joueur, admin et Quiz) vivent dans Supabase
+ * PostgreSQL : les redéploiements Render n'effacent rien. Sans ces deux variables,
+ * le serveur retombe sur le fichier local (tests sur ordinateur).
  */
 const http = require('http');
 const fs = require('fs');
@@ -17,6 +24,14 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || '';
 const DATA_FILE = process.env.DATA_FILE
   ? path.resolve(process.env.DATA_FILE)
   : path.join(__dirname, 'data.json');
+const SUPABASE_URL = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
+const SUPABASE_SERVICE_ROLE_KEY = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
+if (Boolean(SUPABASE_URL) !== Boolean(SUPABASE_SERVICE_ROLE_KEY)) {
+  console.error('ERREUR : SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY doivent être définies ensemble. ' +
+    'Le serveur refuse de démarrer pour ne pas enregistrer les comptes dans le fichier éphémère.');
+  process.exit(1);
+}
+const USE_SUPABASE = Boolean(SUPABASE_URL);
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'cards.json'), 'utf8'));
 // Banque de questions Quiz : lue côté serveur uniquement, jamais servie au navigateur
@@ -27,7 +42,7 @@ try {
 } catch (err) {
   console.error('Banque de questions Quiz illisible :', err.message);
 }
-const quizSessions = new Map(); // id -> session de quiz en cours (mémoire, anti double validation)
+const quizSessions = new Map(); // id -> session de quiz en cours (persistée, anti double validation)
 const CARD_BY_KEY = new Map(CARDS.map((c) => [c.key, c]));
 // La carte Banco 1 fait partie du catalogue (même modèle que Batostyles),
 // mais elle seule ne compte pas dans les cartes différentes collectionnées :
@@ -38,9 +53,18 @@ const COLLECTIBLE_KEYS = new Set(COLLECTIBLE_CARDS.map((c) => c.key));
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 30; // 30 jours
 const MAX_BODY = 64 * 1024;
 
-/* ---------------- Persistance (fichier JSON, écritures atomiques) ---------------- */
-let db = { players: [], plays: [], sessions: [] };
-function loadDb() {
+/* ---------------- Persistance ----------------
+ * Deux modes, même comportement joueur :
+ *  - Supabase (production) : PostgreSQL via l'API REST, clé service_role côté
+ *    serveur uniquement. Chaque écriture est confirmée par Supabase AVANT la
+ *    réponse au joueur ; en cas d'échec, rien n'est ajouté en mémoire et le
+ *    joueur reçoit une erreur claire plutôt qu'une validation fantôme.
+ *  - Fichier local (tests) : data.json, écritures atomiques.
+ * L'état est chargé en mémoire au démarrage (une seule instance Render).
+ */
+let db = { players: [], plays: [], sessions: [], quizSessions: [] };
+
+function loadLocalDb() {
   try {
     const raw = fs.readFileSync(DATA_FILE, 'utf8');
     const parsed = JSON.parse(raw);
@@ -48,14 +72,15 @@ function loadDb() {
       players: Array.isArray(parsed.players) ? parsed.players : [],
       plays: Array.isArray(parsed.plays) ? parsed.plays : [],
       sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
+      quizSessions: Array.isArray(parsed.quizSessions) ? parsed.quizSessions : [],
     };
   } catch (err) {
     if (err.code !== 'ENOENT') console.error('Lecture des données impossible :', err.message);
-    db = { players: [], plays: [], sessions: [] };
+    db = { players: [], plays: [], sessions: [], quizSessions: [] };
   }
 }
 let saveQueue = Promise.resolve();
-function saveDb() {
+function saveLocalDb() {
   const snapshot = JSON.stringify(db, null, 2);
   saveQueue = saveQueue.then(() => new Promise((resolve) => {
     const dir = path.dirname(DATA_FILE);
@@ -72,7 +97,210 @@ function saveDb() {
   }));
   return saveQueue;
 }
-loadDb();
+
+/* ----- Client Supabase REST (PostgREST), sans dépendance ----- */
+const T = {
+  players: 'lecture_players',
+  plays: 'lecture_plays',
+  sessions: 'lecture_sessions',
+  quizSessions: 'lecture_quiz_sessions',
+};
+function dbError(message) {
+  const err = new Error(message);
+  err.statusCode = 503;
+  return err;
+}
+async function sbRequest(pathname, options) {
+  const opts = options || {};
+  let lastErr = null;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(SUPABASE_URL + '/rest/v1/' + pathname, {
+        method: opts.method || 'GET',
+        headers: Object.assign({
+          apikey: SUPABASE_SERVICE_ROLE_KEY,
+          'Content-Type': 'application/json',
+          Prefer: opts.prefer || 'return=representation',
+        // Ancienne clé service_role (JWT) : aussi en Authorization.
+        // Nouvelle clé secrète sb_secret_… : en-tête apikey uniquement.
+        }, SUPABASE_SERVICE_ROLE_KEY.startsWith('sb_')
+          ? {}
+          : { Authorization: 'Bearer ' + SUPABASE_SERVICE_ROLE_KEY }),
+        body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
+      });
+      const text = await res.text();
+      let data = null;
+      if (text) { try { data = JSON.parse(text); } catch { data = text; } }
+      if (res.ok) return data;
+      console.error('Supabase a refusé une requête :', res.status, String(text).slice(0, 300));
+      if (res.status < 500) throw dbError('La base de données a refusé l\'enregistrement. Réessaie dans un instant.');
+      lastErr = dbError('La base de données est momentanément indisponible. Réessaie dans un instant.');
+    } catch (err) {
+      if (err.statusCode) throw err;
+      console.error('Supabase injoignable :', err.message);
+      lastErr = dbError('La base de données est momentanément indisponible. Réessaie dans un instant.');
+    }
+    await new Promise((r) => setTimeout(r, 400 * (attempt + 1)));
+  }
+  throw lastErr;
+}
+const sbInsert = (table, rows) => sbRequest(table, { method: 'POST', body: rows });
+const sbDelete = (table, filter) => sbRequest(table + '?' + filter, { method: 'DELETE', prefer: 'return=minimal' });
+
+/* ----- Correspondance lignes Supabase <-> objets du jeu ----- */
+const playerToRow = (p) => ({
+  id: p.id, first_name: p.firstName, last_name: p.lastName,
+  name_key: nameKey(p.firstName, p.lastName), code_hash: p.codeHash, created_at: p.createdAt,
+});
+const rowToPlayer = (r) => ({
+  id: r.id, firstName: r.first_name, lastName: r.last_name,
+  codeHash: r.code_hash, createdAt: r.created_at,
+});
+const playToRow = (p) => ({
+  id: p.id, player_id: p.playerId, card_key: p.cardKey, result: p.result,
+  linked_card_key: p.linkedCardKey || null, detail: p.detail || null,
+  points: p.points, created_at: p.createdAt,
+});
+const rowToPlay = (r) => ({
+  id: r.id, playerId: r.player_id, cardKey: r.card_key, result: r.result,
+  linkedCardKey: r.linked_card_key || null, detail: r.detail || null,
+  points: Number(r.points), createdAt: r.created_at,
+});
+const sessionToRow = (s) => ({
+  token_hash: s.tokenHash, kind: s.kind, player_id: s.playerId || null,
+  expires_at: new Date(s.expiresAt).toISOString(),
+});
+const rowToSession = (r) => ({
+  tokenHash: r.token_hash, kind: r.kind, playerId: r.player_id || null,
+  expiresAt: new Date(r.expires_at).getTime(),
+});
+const quizToRow = (id, q) => ({
+  id, player_id: q.playerId, card_key: q.cardKey, via_hasard: q.viaHasard,
+  questions: q.questions, used: q.used, expires_at: new Date(q.expiresAt).toISOString(),
+});
+const rowToQuiz = (r) => ({
+  playerId: r.player_id, cardKey: r.card_key, viaHasard: Boolean(r.via_hasard),
+  questions: r.questions, used: Boolean(r.used),
+  expiresAt: new Date(r.expires_at).getTime(),
+});
+
+async function loadSupabaseDb() {
+  const nowIso = new Date().toISOString();
+  const [players, plays, sessions, quiz] = await Promise.all([
+    sbRequest(T.players + '?select=*&order=seq.asc'),
+    sbRequest(T.plays + '?select=*&order=seq.asc'),
+    sbRequest(T.sessions + '?select=*&expires_at=gt.' + encodeURIComponent(nowIso)),
+    sbRequest(T.quizSessions + '?select=*&used=eq.false&expires_at=gt.' + encodeURIComponent(nowIso)),
+  ]);
+  db = {
+    players: players.map(rowToPlayer),
+    plays: plays.map(rowToPlay),
+    sessions: sessions.map(rowToSession),
+    quizSessions: quiz.map((r) => Object.assign({ id: r.id }, rowToQuiz(r))),
+  };
+  // Migration douce : base Supabase vide + ancien fichier local présent
+  // (par exemple un data.json exporté) -> import automatique, une seule fois.
+  if (!db.players.length && fs.existsSync(DATA_FILE)) {
+    loadLocalDb();
+    if (db.players.length) {
+      console.log('Migration : import de ' + db.players.length + ' joueur(s) depuis ' + DATA_FILE + ' vers Supabase…');
+      await sbInsert(T.players, db.players.map(playerToRow));
+      if (db.plays.length) await sbInsert(T.plays, db.plays.map(playToRow));
+      const validSessions = db.sessions.filter((s) => s.expiresAt > Date.now());
+      if (validSessions.length) await sbInsert(T.sessions, validSessions.map(sessionToRow));
+      db.sessions = validSessions;
+      db.quizSessions = []; // les quiz en cours de l'ancien fichier ne sont pas migrés
+      console.log('Migration terminée : comptes et points conservés dans Supabase.');
+    } else {
+      db = { players: [], plays: [], sessions: [], quizSessions: [] };
+    }
+  }
+  quizSessions.clear();
+  for (const q of db.quizSessions) {
+    const { id, ...sess } = q;
+    quizSessions.set(id, sess);
+  }
+}
+
+/* ----- Écritures : Supabase d'abord, mémoire ensuite ----- */
+async function persistNewPlayer(player, session) {
+  if (!USE_SUPABASE) { db.players.push(player); db.sessions.push(session); return saveLocalDb(); }
+  await sbInsert(T.players, playerToRow(player));
+  try { await sbInsert(T.sessions, sessionToRow(session)); }
+  catch (err) { await sbDelete(T.players, 'id=eq.' + player.id).catch(() => {}); throw err; }
+  db.players.push(player); db.sessions.push(session);
+}
+async function persistNewSession(session) {
+  if (!USE_SUPABASE) { db.sessions.push(session); return saveLocalDb(); }
+  await sbInsert(T.sessions, sessionToRow(session));
+  db.sessions.push(session);
+}
+async function persistDeleteSession(tokenHash, kind) {
+  if (USE_SUPABASE) {
+    await sbDelete(T.sessions, 'token_hash=eq.' + encodeURIComponent(tokenHash) + '&kind=eq.' + kind);
+  }
+  db.sessions = db.sessions.filter((s) => !(s.kind === kind && s.tokenHash === tokenHash));
+  if (!USE_SUPABASE) await saveLocalDb();
+}
+async function persistNewPlay(play) {
+  if (!USE_SUPABASE) { db.plays.push(play); return saveLocalDb(); }
+  await sbInsert(T.plays, playToRow(play));
+  db.plays.push(play);
+}
+async function persistDeletePlay(playId) {
+  if (USE_SUPABASE) await sbDelete(T.plays, 'id=eq.' + encodeURIComponent(playId));
+  db.plays = db.plays.filter((p) => p.id !== playId);
+  if (!USE_SUPABASE) await saveLocalDb();
+}
+async function persistDeletePlayer(playerId) {
+  // ON DELETE CASCADE supprime aussi validations et sessions du joueur.
+  if (USE_SUPABASE) await sbDelete(T.players, 'id=eq.' + encodeURIComponent(playerId));
+  db.players = db.players.filter((p) => p.id !== playerId);
+  db.plays = db.plays.filter((p) => p.playerId !== playerId);
+  db.sessions = db.sessions.filter((s) => s.playerId !== playerId);
+  for (const [id, sess] of quizSessions) if (sess.playerId === playerId) quizSessions.delete(id);
+  if (!USE_SUPABASE) { syncLocalQuizSessions(); await saveLocalDb(); }
+}
+function syncLocalQuizSessions() {
+  db.quizSessions = Array.from(quizSessions.entries()).map(([id, q]) => Object.assign({ id }, q));
+}
+async function persistNewQuizSession(id, sess) {
+  if (!USE_SUPABASE) { quizSessions.set(id, sess); syncLocalQuizSessions(); return saveLocalDb(); }
+  await sbInsert(T.quizSessions, quizToRow(id, sess));
+  quizSessions.set(id, sess);
+}
+async function persistQuizUsed(id) {
+  // Mise à jour conditionnelle : une seule validation possible, même après redémarrage.
+  if (!USE_SUPABASE) { syncLocalQuizSessions(); return saveLocalDb(); }
+  const rows = await sbRequest(T.quizSessions + '?id=eq.' + encodeURIComponent(id) + '&used=eq.false',
+    { method: 'PATCH', body: { used: true } });
+  if (!Array.isArray(rows) || !rows.length) {
+    throw dbError('Cette partie de quiz est déjà validée. Relance un quiz !');
+  }
+}
+async function persistQuizUnused(id) {
+  if (USE_SUPABASE) {
+    await sbRequest(T.quizSessions + '?id=eq.' + encodeURIComponent(id),
+      { method: 'PATCH', body: { used: false } }).catch(() => {});
+  }
+}
+async function cleanupExpired() {
+  const now = Date.now();
+  const beforeSessions = db.sessions.length;
+  db.sessions = db.sessions.filter((s) => s.expiresAt > now);
+  let quizChanged = false;
+  for (const [id, sess] of quizSessions) {
+    if (sess.used || sess.expiresAt < now) { quizSessions.delete(id); quizChanged = true; }
+  }
+  if (USE_SUPABASE) {
+    const nowIso = encodeURIComponent(new Date(now).toISOString());
+    sbDelete(T.sessions, 'expires_at=lt.' + nowIso).catch(() => {});
+    sbDelete(T.quizSessions, 'or=(used.eq.true,expires_at.lt.' + nowIso + ')').catch(() => {});
+  } else if (db.sessions.length !== beforeSessions || quizChanged) {
+    syncLocalQuizSessions();
+    await saveLocalDb();
+  }
+}
 
 /* ---------------- Sécurité : hachage, sessions, limitation ---------------- */
 function hashCode(code) {
@@ -92,16 +320,17 @@ function adminPasswordOk(candidate) {
   if (!ADMIN_PASSWORD) return false;
   return crypto.timingSafeEqual(sha256(candidate), sha256(ADMIN_PASSWORD));
 }
-function newSession(kind, playerId) {
+function makeSession(kind, playerId) {
   const token = crypto.randomBytes(32).toString('hex');
-  db.sessions = db.sessions.filter((s) => s.expiresAt > Date.now());
-  db.sessions.push({
-    tokenHash: sha256(token).toString('hex'),
-    kind, // 'player' | 'admin'
-    playerId: playerId || null,
-    expiresAt: Date.now() + SESSION_TTL_MS,
-  });
-  return token;
+  return {
+    token,
+    session: {
+      tokenHash: sha256(token).toString('hex'),
+      kind, // 'player' | 'admin'
+      playerId: playerId || null,
+      expiresAt: Date.now() + SESSION_TTL_MS,
+    },
+  };
 }
 function sessionFromRequest(req, kind) {
   const cookies = parseCookies(req.headers.cookie || '');
@@ -111,12 +340,11 @@ function sessionFromRequest(req, kind) {
   const session = db.sessions.find((s) => s.kind === kind && s.tokenHash === hash && s.expiresAt > Date.now());
   return session || null;
 }
-function destroySession(req, kind) {
+async function destroySession(req, kind) {
   const cookies = parseCookies(req.headers.cookie || '');
   const token = cookies[kind === 'admin' ? 'bato_lecture_admin' : 'bato_lecture_player'];
   if (!token) return;
-  const hash = sha256(token).toString('hex');
-  db.sessions = db.sessions.filter((s) => !(s.kind === kind && s.tokenHash === hash));
+  await persistDeleteSession(sha256(token).toString('hex'), kind);
 }
 const loginAttempts = new Map(); // clé -> [horodatages]
 function rateLimited(key) {
@@ -158,12 +386,12 @@ function sendJson(res, status, obj, extraHeaders) {
   }, extraHeaders || {}));
   res.end(body);
 }
-function readJsonBody(req) {
+function readJsonBody(req, limit) {
   return new Promise((resolve, reject) => {
     let size = 0; const chunks = [];
     req.on('data', (chunk) => {
       size += chunk.length;
-      if (size > MAX_BODY) { reject(new Error('Corps trop volumineux')); req.destroy(); return; }
+      if (size > (limit || MAX_BODY)) { reject(new Error('Corps trop volumineux')); req.destroy(); return; }
       chunks.push(chunk);
     });
     req.on('end', () => {
@@ -253,6 +481,15 @@ async function handleApi(req, res, url) {
     return sendJson(res, 200, { cards: CARDS });
   }
 
+  if (route === '/api/health' && method === 'GET') {
+    return sendJson(res, 200, {
+      ok: true,
+      storage: USE_SUPABASE ? 'supabase' : 'local',
+      cards: CARDS.length,
+      players: db.players.length,
+    });
+  }
+
   if (route === '/api/register' && method === 'POST') {
     const body = await readJsonBody(req);
     const firstName = cleanName(body.firstName);
@@ -272,9 +509,9 @@ async function handleApi(req, res, url) {
       codeHash: hashCode(code),
       createdAt: new Date().toISOString(),
     };
-    db.players.push(player);
-    const token = newSession('player', player.id);
-    await saveDb();
+    await cleanupExpired();
+    const { token, session } = makeSession('player', player.id);
+    await persistNewPlayer(player, session);
     return sendJson(res, 201, { player: publicPlayer(player) },
       { 'Set-Cookie': sessionCookie(req, 'bato_lecture_player', token) });
   }
@@ -294,15 +531,15 @@ async function handleApi(req, res, url) {
       recordFailedLogin(limitKey);
       return sendJson(res, 401, { error: 'Prénom, nom ou code personnel incorrect.' });
     }
-    const token = newSession('player', player.id);
-    await saveDb();
+    await cleanupExpired();
+    const { token, session } = makeSession('player', player.id);
+    await persistNewSession(session);
     return sendJson(res, 200, { player: publicPlayer(player) },
       { 'Set-Cookie': sessionCookie(req, 'bato_lecture_player', token) });
   }
 
   if (route === '/api/logout' && method === 'POST') {
-    destroySession(req, 'player');
-    await saveDb();
+    await destroySession(req, 'player');
     return sendJson(res, 200, { ok: true }, { 'Set-Cookie': clearCookie('bato_lecture_player') });
   }
 
@@ -360,13 +597,10 @@ async function handleApi(req, res, url) {
         multi: item.correct.length > 1,
       };
     });
-    // Ménage des sessions expirées (2 heures) ou déjà validées.
+    await cleanupExpired();
     const now = Date.now();
-    for (const [id, sess] of quizSessions) {
-      if (sess.used || sess.expiresAt < now) quizSessions.delete(id);
-    }
     const sessionId = crypto.randomUUID();
-    quizSessions.set(sessionId, {
+    await persistNewQuizSession(sessionId, {
       playerId: player.id,
       cardKey: card.key,
       viaHasard,
@@ -396,6 +630,7 @@ async function handleApi(req, res, url) {
       return sendJson(res, 400, { error: 'Réponds à toutes les questions avant de valider.' });
     }
     sess.used = true; // anti double validation, avant même la correction
+    await persistQuizUsed(body.sessionId);
     let correctCount = 0;
     const corrections = sess.questions.map((item, i) => {
       const chosen = Array.isArray(answers[i])
@@ -438,8 +673,8 @@ async function handleApi(req, res, url) {
       points,
       createdAt: new Date().toISOString(),
     };
-    db.plays.push(play);
-    await saveDb();
+    try { await persistNewPlay(play); }
+    catch (err) { sess.used = false; await persistQuizUnused(body.sessionId); throw err; }
     return sendJson(res, 201, {
       correctCount,
       quizPoints,
@@ -510,8 +745,7 @@ async function handleApi(req, res, url) {
       points,
       createdAt: new Date().toISOString(),
     };
-    db.plays.push(play);
-    await saveDb();
+    await persistNewPlay(play);
     return sendJson(res, 201, { play: publicPlay(play), player: publicPlayer(player) });
   }
 
@@ -529,8 +763,9 @@ async function handleApi(req, res, url) {
       recordFailedLogin(limitKey);
       return sendJson(res, 401, { error: 'Mot de passe administrateur incorrect.' });
     }
-    const token = newSession('admin', null);
-    await saveDb();
+    await cleanupExpired();
+    const { token, session } = makeSession('admin', null);
+    await persistNewSession(session);
     return sendJson(res, 200, { ok: true },
       { 'Set-Cookie': sessionCookie(req, 'bato_lecture_admin', token) });
   }
@@ -540,8 +775,7 @@ async function handleApi(req, res, url) {
       return sendJson(res, 401, { error: 'Accès administrateur requis.' });
     }
     if (route === '/api/admin/logout' && method === 'POST') {
-      destroySession(req, 'admin');
-      await saveDb();
+      await destroySession(req, 'admin');
       return sendJson(res, 200, { ok: true }, { 'Set-Cookie': clearCookie('bato_lecture_admin') });
     }
     if (route === '/api/admin/state' && method === 'GET') {
@@ -550,22 +784,87 @@ async function handleApi(req, res, url) {
       const plays = db.plays.map(publicPlay).slice().reverse();
       return sendJson(res, 200, { players, plays });
     }
+    if (route === '/api/admin/export' && method === 'GET') {
+      // Sauvegarde complète (codes hachés, jamais en clair) pour migration.
+      return sendJson(res, 200, {
+        exportedAt: new Date().toISOString(),
+        players: db.players,
+        plays: db.plays,
+      }, { 'Content-Disposition': 'attachment; filename="batostyles-lecture-sauvegarde.json"' });
+    }
+    if (route === '/api/admin/import' && method === 'POST') {
+      // Import d'une sauvegarde exportée, ou de l'état admin d'une ancienne
+      // version (joueurs sans codeHash : fournir alors temporaryCode par joueur).
+      const body = await readJsonBody(req, 5 * 1024 * 1024);
+      const inPlayers = Array.isArray(body.players) ? body.players : [];
+      const inPlays = Array.isArray(body.plays) ? body.plays : [];
+      const knownIds = new Set(db.players.map((p) => p.id));
+      const knownNames = new Set(db.players.map((p) => nameKey(p.firstName, p.lastName)));
+      const newPlayers = [];
+      const skippedPlayers = [];
+      for (const raw of inPlayers) {
+        const firstName = cleanName(raw && raw.firstName);
+        const lastName = cleanName(raw && raw.lastName);
+        const id = raw && typeof raw.id === 'string' && /^[\w-]+$/.test(raw.id) ? raw.id : crypto.randomUUID();
+        let codeHash = raw && typeof raw.codeHash === 'string' && raw.codeHash.includes(':') ? raw.codeHash : null;
+        if (!codeHash && raw && typeof raw.temporaryCode === 'string' && raw.temporaryCode.length >= 4) {
+          codeHash = hashCode(raw.temporaryCode);
+        }
+        if (!firstName || !lastName || !codeHash || knownIds.has(id) ||
+            knownNames.has(nameKey(firstName, lastName))) {
+          skippedPlayers.push((firstName + ' ' + lastName).trim() || id);
+          continue;
+        }
+        knownIds.add(id); knownNames.add(nameKey(firstName, lastName));
+        newPlayers.push({
+          id, firstName, lastName, codeHash,
+          createdAt: raw.createdAt && !Number.isNaN(Date.parse(raw.createdAt))
+            ? new Date(raw.createdAt).toISOString() : new Date().toISOString(),
+        });
+      }
+      const knownPlayIds = new Set(db.plays.map((p) => p.id));
+      const newPlays = [];
+      for (const raw of inPlays) {
+        if (!raw || typeof raw.id !== 'string' || knownPlayIds.has(raw.id)) continue;
+        if (!knownIds.has(raw.playerId) || !CARD_BY_KEY.has(raw.cardKey)) continue;
+        if (typeof raw.result !== 'string' || !Number.isFinite(Number(raw.points))) continue;
+        knownPlayIds.add(raw.id);
+        newPlays.push({
+          id: raw.id, playerId: raw.playerId, cardKey: raw.cardKey, result: raw.result,
+          linkedCardKey: raw.linkedCardKey || null,
+          detail: typeof raw.detail === 'string' ? raw.detail.slice(0, 500) : null,
+          points: Number(raw.points),
+          createdAt: raw.createdAt && !Number.isNaN(Date.parse(raw.createdAt))
+            ? new Date(raw.createdAt).toISOString() : new Date().toISOString(),
+        });
+      }
+      if (USE_SUPABASE) {
+        if (newPlayers.length) await sbInsert(T.players, newPlayers.map(playerToRow));
+        if (newPlays.length) await sbInsert(T.plays, newPlays.map(playToRow));
+      }
+      db.players.push(...newPlayers);
+      db.plays.push(...newPlays);
+      if (!USE_SUPABASE) await saveLocalDb();
+      return sendJson(res, 200, {
+        importedPlayers: newPlayers.length,
+        importedPlays: newPlays.length,
+        skippedPlayers,
+      });
+    }
     const playMatch = route.match(/^\/api\/admin\/plays\/([\w-]+)$/);
     if (playMatch && method === 'DELETE') {
-      const before = db.plays.length;
-      db.plays = db.plays.filter((p) => p.id !== playMatch[1]);
-      if (db.plays.length === before) return sendJson(res, 404, { error: 'Validation introuvable.' });
-      await saveDb();
+      if (!db.plays.some((p) => p.id === playMatch[1])) {
+        return sendJson(res, 404, { error: 'Validation introuvable.' });
+      }
+      await persistDeletePlay(playMatch[1]);
       return sendJson(res, 200, { ok: true });
     }
     const playerMatch = route.match(/^\/api\/admin\/players\/([\w-]+)$/);
     if (playerMatch && method === 'DELETE') {
-      const before = db.players.length;
-      db.players = db.players.filter((p) => p.id !== playerMatch[1]);
-      if (db.players.length === before) return sendJson(res, 404, { error: 'Joueur introuvable.' });
-      db.plays = db.plays.filter((p) => p.playerId !== playerMatch[1]);
-      db.sessions = db.sessions.filter((s) => s.playerId !== playerMatch[1]);
-      await saveDb();
+      if (!db.players.some((p) => p.id === playerMatch[1])) {
+        return sendJson(res, 404, { error: 'Joueur introuvable.' });
+      }
+      await persistDeletePlayer(playerMatch[1]);
       return sendJson(res, 200, { ok: true });
     }
   }
@@ -589,7 +888,7 @@ function serveStatic(req, res, url) {
   if (pathname === '/') pathname = '/index.html';
   // Fichiers serveur jamais servis : banque de questions (bonnes réponses),
   // données des joueurs et code du serveur.
-  if (['quiz-questions.json', 'data.json', 'server.js', 'cards.json'].includes(path.basename(pathname))) {
+  if (['quiz-questions.json', 'data.json', 'server.js', 'cards.json', 'supabase-schema.sql', 'GUIDE-SUPABASE.md', '.env', '.env.example'].includes(path.basename(pathname))) {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     return res.end('Page introuvable');
   }
@@ -626,7 +925,7 @@ const server = http.createServer((req, res) => {
   if (url.pathname.startsWith('/api/')) {
     handleApi(req, res, url).catch((err) => {
       console.error(err);
-      if (!res.headersSent) sendJson(res, 400, { error: err.message || 'Erreur.' });
+      if (!res.headersSent) sendJson(res, err.statusCode || 400, { error: err.message || 'Erreur.' });
     });
   } else if (req.method === 'GET') {
     serveStatic(req, res, url);
@@ -635,10 +934,30 @@ const server = http.createServer((req, res) => {
   }
 });
 
-server.listen(PORT, () => {
-  console.log(`Les Batostyles et la lecture en écoute sur le port ${PORT}`);
-  console.log(`Données : ${DATA_FILE}`);
-  if (!ADMIN_PASSWORD) {
-    console.warn('ATTENTION : ADMIN_PASSWORD non défini, la partie administrateur est désactivée.');
+async function start() {
+  if (USE_SUPABASE) {
+    await loadSupabaseDb();
+    console.log('Données : Supabase (' + db.players.length + ' joueur(s), ' + db.plays.length + ' validation(s))');
+  } else {
+    loadLocalDb();
+    quizSessions.clear();
+    for (const q of db.quizSessions) {
+      if (!q.used && q.expiresAt > Date.now()) {
+        const { id, ...sess } = q;
+        quizSessions.set(id, sess);
+      }
+    }
+    console.log('Données : fichier local ' + DATA_FILE + ' (repli tests, éphémère chez l\'hébergeur)');
   }
+  server.listen(PORT, () => {
+    console.log(`Les Batostyles et la lecture en écoute sur le port ${PORT}`);
+    if (!ADMIN_PASSWORD) {
+      console.warn('ATTENTION : ADMIN_PASSWORD non défini, la partie administrateur est désactivée.');
+    }
+  });
+}
+start().catch((err) => {
+  console.error('Démarrage impossible :', err.message);
+  console.error('Vérifie SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY et que le script supabase-schema.sql a bien été exécuté dans Supabase.');
+  process.exit(1);
 });

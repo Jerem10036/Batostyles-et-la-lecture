@@ -163,7 +163,7 @@
     "key": "basique-17",
     "category": "Lecture basique",
     "number": 17,
-    "name": "Le devin des pages",
+    "name": "Le presse-livre",
     "tl": null,
     "points": 20,
     "typeLabel": "Livre 17",
@@ -173,7 +173,7 @@
     "key": "basique-18",
     "category": "Lecture basique",
     "number": 18,
-    "name": "Le presse-livre",
+    "name": "Le devin des pages",
     "tl": null,
     "points": 20,
     "typeLabel": "Livre 18",
@@ -685,5 +685,25 @@
     "mode": "quiz",
     "pointsLabel": "10 questions · 10 points par bonne réponse · 10/10 = 1000 points",
     "image": "/cards/quiz-20.jpg"
+  },
+  {
+    "key": "accomplie-1",
+    "category": "Lecture accomplie",
+    "number": 1,
+    "name": "Le livre terminé",
+    "tl": null,
+    "points": 1000,
+    "typeLabel": "Roman terminé",
+    "image": "/cards/accomplie-1.jpg"
+  },
+  {
+    "key": "accomplie-2",
+    "category": "Lecture accomplie",
+    "number": 2,
+    "name": "L'aidant et l'aidé",
+    "tl": null,
+    "points": 1000,
+    "typeLabel": "Lire ensemble",
+    "image": "/cards/accomplie-2.jpg"
   }
 ]

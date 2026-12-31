@@ -47,7 +47,7 @@ const CARD_BY_KEY = new Map(CARDS.map((c) => [c.key, c]));
 // La carte Banco 1 fait partie du catalogue (même modèle que Batostyles),
 // mais elle seule ne compte pas dans les cartes différentes collectionnées :
 // 20 Lecture basique + 20 Lecture spéciale + 5 Obstacle + 20 Quiz + la carte
-// Hasard = 66 cartes à collectionner.
+// Hasard + 2 Lecture accomplie = 68 cartes à collectionner (catalogue : 69).
 const COLLECTIBLE_CARDS = CARDS.filter((c) => c.mode !== 'banco1');
 const COLLECTIBLE_KEYS = new Set(COLLECTIBLE_CARDS.map((c) => c.key));
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 30; // 30 jours
@@ -133,7 +133,12 @@ async function sbRequest(pathname, options) {
       if (text) { try { data = JSON.parse(text); } catch { data = text; } }
       if (res.ok) return data;
       console.error('Supabase a refusé une requête :', res.status, String(text).slice(0, 300));
-      if (res.status < 500) throw dbError('La base de données a refusé l\'enregistrement. Réessaie dans un instant.');
+      if (res.status < 500) {
+        const err = dbError('La base de données a refusé l\'enregistrement. Réessaie dans un instant.');
+        err.sbStatus = res.status;
+        err.sbBody = String(text).slice(0, 500);
+        throw err;
+      }
       lastErr = dbError('La base de données est momentanément indisponible. Réessaie dans un instant.');
     } catch (err) {
       if (err.statusCode) throw err;
@@ -150,10 +155,15 @@ const sbDelete = (table, filter) => sbRequest(table + '?' + filter, { method: 'D
 /* ----- Correspondance lignes Supabase <-> objets du jeu ----- */
 const playerToRow = (p) => ({
   id: p.id, first_name: p.firstName, last_name: p.lastName,
-  name_key: nameKey(p.firstName, p.lastName), code_hash: p.codeHash, created_at: p.createdAt,
+  name_key: nameKey(p.firstName, p.lastName),
+  pseudo: p.pseudo || null,
+  pseudo_key: p.pseudo ? pseudoKey(p.pseudo) : null,
+  email: p.email || null,
+  code_hash: p.codeHash, created_at: p.createdAt,
 });
 const rowToPlayer = (r) => ({
   id: r.id, firstName: r.first_name, lastName: r.last_name,
+  pseudo: r.pseudo || null, email: r.email || null,
   codeHash: r.code_hash, createdAt: r.created_at,
 });
 const playToRow = (p) => ({
@@ -260,6 +270,30 @@ async function persistDeletePlayer(playerId) {
   db.sessions = db.sessions.filter((s) => s.playerId !== playerId);
   for (const [id, sess] of quizSessions) if (sess.playerId === playerId) quizSessions.delete(id);
   if (!USE_SUPABASE) { syncLocalQuizSessions(); await saveLocalDb(); }
+}
+async function persistPlayerUpdate(player, fields) {
+  // fields : sous-ensemble de { pseudo, email, codeHash } déjà validé.
+  if (USE_SUPABASE) {
+    const row = {};
+    if ('pseudo' in fields) {
+      row.pseudo = fields.pseudo || null;
+      row.pseudo_key = fields.pseudo ? pseudoKey(fields.pseudo) : null;
+    }
+    if ('email' in fields) row.email = fields.email || null;
+    if ('codeHash' in fields) row.code_hash = fields.codeHash;
+    const rows = await sbRequest(T.players + '?id=eq.' + encodeURIComponent(player.id),
+      { method: 'PATCH', body: row });
+    if (!Array.isArray(rows) || !rows.length) throw dbError('Joueur introuvable dans la base de données.');
+  }
+  Object.assign(player, fields);
+  if (!USE_SUPABASE) await saveLocalDb();
+}
+async function persistDeletePlayerSessions(playerId) {
+  if (USE_SUPABASE) {
+    await sbDelete(T.sessions, 'player_id=eq.' + encodeURIComponent(playerId) + '&kind=eq.player');
+  }
+  db.sessions = db.sessions.filter((s) => !(s.kind === 'player' && s.playerId === playerId));
+  if (!USE_SUPABASE) await saveLocalDb();
 }
 function syncLocalQuizSessions() {
   db.quizSessions = Array.from(quizSessions.entries()).map(([id, q]) => Object.assign({ id }, q));
@@ -417,6 +451,44 @@ function nameKey(firstName, lastName) {
   return (firstName + ' ' + lastName).toLocaleLowerCase('fr-FR')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
+function cleanPseudo(value) {
+  if (typeof value !== 'string') return '';
+  return value.replace(/\s+/g, ' ').trim();
+}
+function pseudoKey(pseudo) {
+  return cleanPseudo(pseudo).toLocaleLowerCase('fr-FR')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+const RESERVED_PSEUDOS = new Set(['admin', 'administrateur', 'batostyles']);
+function pseudoError(pseudo) {
+  if (pseudo.length < 3 || pseudo.length > 24) {
+    return 'Choisis un pseudo de 3 à 24 caractères.';
+  }
+  if (!/^[\p{L}\p{N} .'_\u2019-]+$/u.test(pseudo)) {
+    return 'Le pseudo peut contenir des lettres, des chiffres, des espaces, un tiret, une apostrophe, un point ou un underscore (pas de @).';
+  }
+  if (RESERVED_PSEUDOS.has(pseudoKey(pseudo))) {
+    return 'Ce pseudo est réservé. Choisis-en un autre.';
+  }
+  return null;
+}
+function cleanEmail(value) {
+  if (typeof value !== 'string') return '';
+  const email = value.trim();
+  const at = email.lastIndexOf('@');
+  if (at < 1) return email;
+  return email.slice(0, at) + '@' + email.slice(at + 1).toLowerCase();
+}
+function emailError(email) {
+  if (!email || email.length > 254 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    return 'Indique une adresse e-mail valide (pour un enfant, celle d\'un parent).';
+  }
+  return null;
+}
+function needsProfileCompletion(player) {
+  return !player.pseudo || !player.email;
+}
 const SUCCESS_RESULTS = new Set(['reussite', 'banco-reussi', 'hasard-reussi', 'quiz-reussi', 'hasard-quiz-reussi']);
 function collectedCardKeys(plays) {
   const keys = new Set();
@@ -429,13 +501,11 @@ function collectedCardKeys(plays) {
   }
   return keys;
 }
-function publicPlayer(player) {
+function playerStats(player) {
   const plays = db.plays.filter((p) => p.playerId === player.id);
   const collected = collectedCardKeys(plays);
   return {
     id: player.id,
-    firstName: player.firstName,
-    lastName: player.lastName,
     createdAt: player.createdAt,
     points: plays.reduce((sum, p) => sum + p.points, 0),
     reussites: plays.filter((p) => SUCCESS_RESULTS.has(p.result)).length,
@@ -445,6 +515,31 @@ function publicPlayer(player) {
     collectedCardKeys: Array.from(collected),
     lastPlayedAt: plays.length ? plays[plays.length - 1].createdAt : null,
   };
+}
+// Classement public : pseudo seul (prénom seul en attendant la complétion
+// des anciens comptes), jamais le nom de famille ni l'adresse e-mail.
+function rankingPlayer(player) {
+  return Object.assign(playerStats(player), {
+    pseudo: player.pseudo || null,
+    displayName: player.pseudo || player.firstName,
+  });
+}
+// Compte du joueur connecté : ses propres informations, dont son e-mail.
+function selfPlayer(player) {
+  return Object.assign(playerStats(player), {
+    firstName: player.firstName,
+    lastName: player.lastName,
+    pseudo: player.pseudo || null,
+    email: player.email || null,
+    displayName: player.pseudo || player.firstName,
+    needsProfileCompletion: needsProfileCompletion(player),
+  });
+}
+// Administration : identité complète et adresse e-mail (admin uniquement).
+function adminPlayer(player) {
+  return Object.assign(selfPlayer(player), {
+    needsProfileCompletion: needsProfileCompletion(player),
+  });
 }
 function publicPlay(play) {
   const card = CARD_BY_KEY.get(play.cardKey);
@@ -494,47 +589,76 @@ async function handleApi(req, res, url) {
     const body = await readJsonBody(req);
     const firstName = cleanName(body.firstName);
     const lastName = cleanName(body.lastName);
+    const pseudo = cleanPseudo(body.pseudo);
+    const email = cleanEmail(body.email);
     const code = typeof body.code === 'string' ? body.code : '';
     if (!firstName || !lastName) return sendJson(res, 400, { error: 'Indique ton prénom et ton nom.' });
+    const pErr = pseudoError(pseudo);
+    if (pErr) return sendJson(res, 400, { error: pErr });
+    const eErr = emailError(email);
+    if (eErr) return sendJson(res, 400, { error: eErr });
     if (code.length < 4 || code.length > 64) {
       return sendJson(res, 400, { error: 'Choisis un code personnel de 4 caractères minimum (garde-le en tête, il servira à te reconnecter).' });
     }
     const key = nameKey(firstName, lastName);
     if (db.players.some((p) => nameKey(p.firstName, p.lastName) === key)) {
-      return sendJson(res, 409, { error: 'Un joueur avec ce prénom et ce nom existe déjà. Connecte-toi avec ton code personnel.' });
+      return sendJson(res, 409, { error: 'Un joueur avec ce prénom et ce nom existe déjà. Connecte-toi avec ton pseudo et ton code personnel.' });
+    }
+    if (db.players.some((p) => p.pseudo && pseudoKey(p.pseudo) === pseudoKey(pseudo))) {
+      return sendJson(res, 409, { error: 'Ce pseudo est déjà pris. Choisis-en un autre.' });
     }
     const player = {
       id: crypto.randomUUID(),
-      firstName, lastName,
+      firstName, lastName, pseudo, email,
       codeHash: hashCode(code),
       createdAt: new Date().toISOString(),
     };
     await cleanupExpired();
     const { token, session } = makeSession('player', player.id);
-    await persistNewPlayer(player, session);
-    return sendJson(res, 201, { player: publicPlayer(player) },
+    try {
+      await persistNewPlayer(player, session);
+    } catch (err) {
+      // Course entre deux inscriptions : l'index unique Supabase tranche.
+      if (err.sbStatus === 409 && /pseudo_key/.test(err.sbBody || '')) {
+        return sendJson(res, 409, { error: 'Ce pseudo est déjà pris. Choisis-en un autre.' });
+      }
+      if (err.sbStatus === 409 && /name_key/.test(err.sbBody || '')) {
+        return sendJson(res, 409, { error: 'Un joueur avec ce prénom et ce nom existe déjà. Connecte-toi avec ton pseudo et ton code personnel.' });
+      }
+      throw err;
+    }
+    return sendJson(res, 201, { player: selfPlayer(player) },
       { 'Set-Cookie': sessionCookie(req, 'bato_lecture_player', token) });
   }
 
   if (route === '/api/login' && method === 'POST') {
     const body = await readJsonBody(req);
+    const pseudo = cleanPseudo(body.pseudo);
     const firstName = cleanName(body.firstName);
     const lastName = cleanName(body.lastName);
     const code = typeof body.code === 'string' ? body.code : '';
-    const limitKey = 'player:' + clientIp(req) + ':' + nameKey(firstName, lastName);
+    // Connexion normale : pseudo + code. Secours (anciens comptes pas encore
+    // complétés, pseudo oublié) : prénom + nom + code.
+    const identifier = pseudo ? 'pseudo:' + pseudoKey(pseudo)
+      : 'nom:' + nameKey(firstName, lastName);
+    const limitKey = 'player:' + clientIp(req) + ':' + identifier;
     if (rateLimited(limitKey)) {
       return sendJson(res, 429, { error: 'Trop de tentatives. Réessaie dans quelques minutes.' });
     }
-    const key = nameKey(firstName, lastName);
-    const player = db.players.find((p) => nameKey(p.firstName, p.lastName) === key);
+    const player = pseudo
+      ? db.players.find((p) => p.pseudo && pseudoKey(p.pseudo) === pseudoKey(pseudo))
+      : db.players.find((p) => nameKey(p.firstName, p.lastName) === nameKey(firstName, lastName));
     if (!player || !verifyCode(code, player.codeHash)) {
       recordFailedLogin(limitKey);
-      return sendJson(res, 401, { error: 'Prénom, nom ou code personnel incorrect.' });
+      return sendJson(res, 401, {
+        error: pseudo ? 'Pseudo ou code personnel incorrect.'
+          : 'Prénom, nom ou code personnel incorrect.',
+      });
     }
     await cleanupExpired();
     const { token, session } = makeSession('player', player.id);
     await persistNewSession(session);
-    return sendJson(res, 200, { player: publicPlayer(player) },
+    return sendJson(res, 200, { player: selfPlayer(player) },
       { 'Set-Cookie': sessionCookie(req, 'bato_lecture_player', token) });
   }
 
@@ -547,15 +671,52 @@ async function handleApi(req, res, url) {
     const player = currentPlayer(req);
     if (!player) return sendJson(res, 401, { error: 'Non connecté.' });
     const plays = db.plays.filter((p) => p.playerId === player.id).map(publicPlay);
-    return sendJson(res, 200, { player: publicPlayer(player), plays });
+    return sendJson(res, 200, { player: selfPlayer(player), plays });
+  }
+
+  // Complétion des anciens comptes (pseudo + e-mail) et correction de
+  // l'adresse e-mail. Le pseudo, une fois choisi, n'est pas modifiable
+  // par le joueur (classement stable) ; l'administrateur peut corriger.
+  if (route === '/api/profile' && method === 'POST') {
+    const player = currentPlayer(req);
+    if (!player) return sendJson(res, 401, { error: 'Non connecté.' });
+    const body = await readJsonBody(req);
+    const fields = {};
+    if (!player.pseudo) {
+      const pseudo = cleanPseudo(body.pseudo);
+      const pErr = pseudoError(pseudo);
+      if (pErr) return sendJson(res, 400, { error: pErr });
+      if (db.players.some((p) => p.id !== player.id && p.pseudo &&
+          pseudoKey(p.pseudo) === pseudoKey(pseudo))) {
+        return sendJson(res, 409, { error: 'Ce pseudo est déjà pris. Choisis-en un autre.' });
+      }
+      fields.pseudo = pseudo;
+    } else if (body.pseudo !== undefined && cleanPseudo(body.pseudo) !== player.pseudo) {
+      return sendJson(res, 400, { error: 'Ton pseudo ne peut pas être modifié. Demande à l\'administrateur en cas d\'erreur.' });
+    }
+    if (body.email !== undefined || !player.email) {
+      const email = cleanEmail(body.email);
+      const eErr = emailError(email);
+      if (eErr) return sendJson(res, 400, { error: eErr });
+      fields.email = email;
+    }
+    try {
+      await persistPlayerUpdate(player, fields);
+    } catch (err) {
+      if (err.sbStatus === 409 && /pseudo_key/.test(err.sbBody || '')) {
+        return sendJson(res, 409, { error: 'Ce pseudo est déjà pris. Choisis-en un autre.' });
+      }
+      throw err;
+    }
+    return sendJson(res, 200, { player: selfPlayer(player) });
   }
 
   if (route === '/api/ranking' && method === 'GET') {
     if (!currentPlayer(req)) return sendJson(res, 401, { error: 'Connecte-toi pour voir le classement.' });
-    const players = db.players.map(publicPlayer)
+    const players = db.players.map(rankingPlayer)
       .sort((a, b) => b.points - a.points || b.distinctCards - a.distinctCards ||
         b.reussites - a.reussites ||
-        (a.firstName + ' ' + a.lastName).localeCompare(b.firstName + ' ' + b.lastName, 'fr-FR'));
+        a.displayName.localeCompare(b.displayName, 'fr-FR'));
     return sendJson(res, 200, { players, totalCollectibleCards: COLLECTIBLE_CARDS.length });
   }
 
@@ -564,6 +725,9 @@ async function handleApi(req, res, url) {
   if (route === '/api/quiz/start' && method === 'POST') {
     const player = currentPlayer(req);
     if (!player) return sendJson(res, 401, { error: 'Connecte-toi pour jouer.' });
+    if (needsProfileCompletion(player)) {
+      return sendJson(res, 403, { error: 'Complète ton compte (pseudo et adresse e-mail) avant de rejouer.', needsProfileCompletion: true });
+    }
     const body = await readJsonBody(req);
     let card;
     const viaHasard = body.hasard === true;
@@ -620,6 +784,9 @@ async function handleApi(req, res, url) {
   if (route === '/api/quiz/submit' && method === 'POST') {
     const player = currentPlayer(req);
     if (!player) return sendJson(res, 401, { error: 'Connecte-toi pour jouer.' });
+    if (needsProfileCompletion(player)) {
+      return sendJson(res, 403, { error: 'Complète ton compte (pseudo et adresse e-mail) avant de rejouer.', needsProfileCompletion: true });
+    }
     const body = await readJsonBody(req);
     const sess = quizSessions.get(body.sessionId);
     if (!sess || sess.playerId !== player.id || sess.used || sess.expiresAt < Date.now()) {
@@ -682,13 +849,16 @@ async function handleApi(req, res, url) {
       viaHasard: sess.viaHasard,
       corrections,
       play: publicPlay(play),
-      player: publicPlayer(player),
+      player: selfPlayer(player),
     });
   }
 
   if (route === '/api/plays' && method === 'POST') {
     const player = currentPlayer(req);
     if (!player) return sendJson(res, 401, { error: 'Connecte-toi pour jouer.' });
+    if (needsProfileCompletion(player)) {
+      return sendJson(res, 403, { error: 'Complète ton compte (pseudo et adresse e-mail) avant de rejouer.', needsProfileCompletion: true });
+    }
     const body = await readJsonBody(req);
     const card = CARD_BY_KEY.get(body.cardKey);
     if (!card) return sendJson(res, 400, { error: 'Carte inconnue.' });
@@ -746,7 +916,7 @@ async function handleApi(req, res, url) {
       createdAt: new Date().toISOString(),
     };
     await persistNewPlay(play);
-    return sendJson(res, 201, { play: publicPlay(play), player: publicPlayer(player) });
+    return sendJson(res, 201, { play: publicPlay(play), player: selfPlayer(player) });
   }
 
   /* ----- Administration (protégée par ADMIN_PASSWORD) ----- */
@@ -779,7 +949,7 @@ async function handleApi(req, res, url) {
       return sendJson(res, 200, { ok: true }, { 'Set-Cookie': clearCookie('bato_lecture_admin') });
     }
     if (route === '/api/admin/state' && method === 'GET') {
-      const players = db.players.map(publicPlayer)
+      const players = db.players.map(adminPlayer)
         .sort((a, b) => b.points - a.points || b.distinctCards - a.distinctCards || b.reussites - a.reussites);
       const plays = db.plays.map(publicPlay).slice().reverse();
       return sendJson(res, 200, { players, plays });
@@ -800,6 +970,7 @@ async function handleApi(req, res, url) {
       const inPlays = Array.isArray(body.plays) ? body.plays : [];
       const knownIds = new Set(db.players.map((p) => p.id));
       const knownNames = new Set(db.players.map((p) => nameKey(p.firstName, p.lastName)));
+      const knownPseudos = new Set(db.players.filter((p) => p.pseudo).map((p) => pseudoKey(p.pseudo)));
       const newPlayers = [];
       const skippedPlayers = [];
       for (const raw of inPlayers) {
@@ -810,14 +981,21 @@ async function handleApi(req, res, url) {
         if (!codeHash && raw && typeof raw.temporaryCode === 'string' && raw.temporaryCode.length >= 4) {
           codeHash = hashCode(raw.temporaryCode);
         }
+        // Pseudo et e-mail facultatifs à l'import (anciennes sauvegardes) :
+        // s'ils sont fournis, ils doivent être valides, pseudo unique.
+        const pseudo = raw && raw.pseudo ? cleanPseudo(raw.pseudo) : null;
+        const email = raw && raw.email ? cleanEmail(raw.email) : null;
         if (!firstName || !lastName || !codeHash || knownIds.has(id) ||
-            knownNames.has(nameKey(firstName, lastName))) {
+            knownNames.has(nameKey(firstName, lastName)) ||
+            (pseudo && (pseudoError(pseudo) || knownPseudos.has(pseudoKey(pseudo)))) ||
+            (email && emailError(email))) {
           skippedPlayers.push((firstName + ' ' + lastName).trim() || id);
           continue;
         }
         knownIds.add(id); knownNames.add(nameKey(firstName, lastName));
+        if (pseudo) knownPseudos.add(pseudoKey(pseudo));
         newPlayers.push({
-          id, firstName, lastName, codeHash,
+          id, firstName, lastName, pseudo, email, codeHash,
           createdAt: raw.createdAt && !Number.isNaN(Date.parse(raw.createdAt))
             ? new Date(raw.createdAt).toISOString() : new Date().toISOString(),
         });
@@ -850,6 +1028,21 @@ async function handleApi(req, res, url) {
         importedPlays: newPlays.length,
         skippedPlayers,
       });
+    }
+    const newCodeMatch = route.match(/^\/api\/admin\/players\/([\w-]+)\/new-code$/);
+    if (newCodeMatch && method === 'POST') {
+      const player = db.players.find((p) => p.id === newCodeMatch[1]);
+      if (!player) return sendJson(res, 404, { error: 'Joueur introuvable.' });
+      // Code temporaire lisible, affiché une seule fois à l'administrateur,
+      // stocké uniquement haché. L'ancien code cesse de fonctionner et les
+      // sessions du joueur sont déconnectées.
+      const alphabet = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+      let suffix = '';
+      for (let i = 0; i < 6; i++) suffix += alphabet[crypto.randomInt(alphabet.length)];
+      const temporaryCode = 'BATO-' + suffix;
+      await persistPlayerUpdate(player, { codeHash: hashCode(temporaryCode) });
+      await persistDeletePlayerSessions(player.id);
+      return sendJson(res, 200, { temporaryCode, player: adminPlayer(player) });
     }
     const playMatch = route.match(/^\/api\/admin\/plays\/([\w-]+)$/);
     if (playMatch && method === 'DELETE') {
@@ -888,7 +1081,7 @@ function serveStatic(req, res, url) {
   if (pathname === '/') pathname = '/index.html';
   // Fichiers serveur jamais servis : banque de questions (bonnes réponses),
   // données des joueurs et code du serveur.
-  if (['quiz-questions.json', 'data.json', 'server.js', 'cards.json', 'supabase-schema.sql', 'GUIDE-SUPABASE.md', '.env', '.env.example'].includes(path.basename(pathname))) {
+  if (['quiz-questions.json', 'data.json', 'server.js', 'cards.json', 'supabase-schema.sql', 'batostyles-lecture-migration-pseudo-email.sql', 'GUIDE-SUPABASE.md', '.env', '.env.example'].includes(path.basename(pathname))) {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     return res.end('Page introuvable');
   }

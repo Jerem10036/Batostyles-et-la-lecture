@@ -108,3 +108,26 @@ tr.current-player { background: #fff3cf; font-weight: 700; }
 .quiz-correction.ko { border-color: #e76f51; background: #fdf1ec; }
 .quiz-correction li.correct { font-weight: 700; color: #146c43; }
 .quiz-correction li.wrong { color: #c1121f; }
+
+/* Pseudo, e-mail, complétion de compte et nouveau code admin */
+#complete-section {
+  max-width: 440px; margin: 24px auto; background: #fff; border: 2px solid #222;
+  border-radius: 16px; padding: 20px; line-height: 1.5;
+}
+#complete-section h2 { margin-top: 0; }
+#account-box {
+  background: #fff; border: 2px solid #222; border-radius: 14px;
+  padding: 10px 16px; margin-bottom: 16px;
+}
+#account-box summary { cursor: pointer; font-weight: 700; }
+#admin-section { max-width: 980px; }
+#admin-ranking { overflow-x: auto; }
+#admin-ranking td button { margin: 2px; white-space: nowrap; }
+.new-code-box {
+  background: #eefaf7; border: 2px solid #2a9d8f; border-radius: 14px;
+  padding: 14px 18px; margin: 14px 0; line-height: 1.5;
+}
+.new-code-value {
+  font-size: 1.6rem; font-weight: 800; letter-spacing: 2px; margin: 8px 0;
+  user-select: all;
+}

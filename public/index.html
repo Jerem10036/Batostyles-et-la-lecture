@@ -9,7 +9,7 @@
 <body>
 <header>
   <h1>🃏 Les Batostyles et la lecture</h1>
-  <p class="tagline">Lis, valide tes cartes et collectionne les 66 cartes !</p>
+  <p class="tagline">Lis, valide tes cartes et collectionne les 68 cartes !</p>
   <div id="player-bar" hidden>
     <span id="player-name"></span>
     <span id="player-points" class="points-badge"></span>
@@ -26,16 +26,37 @@
       <button id="tab-register" type="button">S'inscrire</button>
     </div>
     <form id="auth-form">
-      <label>Prénom <input id="first-name" required maxlength="50" autocomplete="given-name"></label>
-      <label>Nom <input id="last-name" required maxlength="50" autocomplete="family-name"></label>
+      <label id="first-name-field" hidden>Prénom <input id="first-name" maxlength="50" autocomplete="given-name"></label>
+      <label id="last-name-field" hidden>Nom <input id="last-name" maxlength="50" autocomplete="family-name"></label>
+      <label id="pseudo-field">Pseudo
+        <input id="pseudo" maxlength="24" autocomplete="username">
+      </label>
+      <p id="pseudo-hint" class="hint" hidden>C'est ce pseudo qui apparaîtra dans le classement, à la place de ton prénom et de ton nom. Il doit être unique : si quelqu'un l'a déjà choisi, il faudra en prendre un autre.</p>
+      <label id="email-field" hidden>Adresse e-mail
+        <input id="email" type="email" maxlength="254" autocomplete="email">
+      </label>
+      <p id="email-hint" class="hint" hidden>Elle servira uniquement à t'envoyer un nouveau code si tu perds le tien. Elle ne sera pas affichée dans le classement. Pour un enfant, adresse d'un parent.</p>
       <label>Code personnel
         <input id="code" type="password" required minlength="4" maxlength="64" autocomplete="current-password">
       </label>
       <p id="auth-hint" class="hint" hidden>Choisis un code personnel (4 caractères minimum) et retiens-le bien : il te servira à retrouver ton compte et tes points.</p>
       <p id="auth-error" class="error" role="alert"></p>
       <button id="auth-submit" type="submit" class="primary">Se connecter</button>
+      <p id="legacy-login-row" class="hint"><a href="#" id="legacy-login-link">Compte créé avant les pseudos ou pseudo oublié ?</a></p>
     </form>
     <p class="admin-link"><a href="#" id="show-rules-auth">📜 Règles du jeu</a> · <a href="#" id="show-admin">Accès administrateur</a></p>
+  </section>
+
+  <!-- Complétion des anciens comptes -->
+  <section id="complete-section" hidden>
+    <h2>Complète ton compte</h2>
+    <p>Choisis ton pseudo : c'est lui qui apparaîtra dans le classement, à la place de ton prénom et de ton nom. Il doit être unique. Indique aussi une adresse e-mail : elle servira uniquement à t'envoyer un nouveau code si tu perds le tien, elle ne sera pas affichée dans le classement. Pour un enfant, adresse d'un parent.</p>
+    <form id="complete-form">
+      <label>Pseudo <input id="complete-pseudo" required maxlength="24" autocomplete="username"></label>
+      <label>Adresse e-mail <input id="complete-email" type="email" required maxlength="254" autocomplete="email"></label>
+      <p id="complete-error" class="error" role="alert"></p>
+      <button type="submit" class="primary">Valider et jouer</button>
+    </form>
   </section>
 
   <!-- Jeu -->
@@ -48,6 +69,17 @@
       <button type="button" data-tab="regles">📜 Règles du jeu</button>
     </nav>
 
+    <details id="account-box">
+      <summary>Mon compte</summary>
+      <p id="account-summary" class="hint"></p>
+      <form id="account-form">
+        <label>Adresse e-mail <input id="account-email" type="email" required maxlength="254" autocomplete="email"></label>
+        <p class="hint">Elle sert uniquement à t'envoyer un nouveau code si tu perds le tien. Ton pseudo, lui, ne peut pas être modifié.</p>
+        <p id="account-error" class="error" role="alert"></p>
+        <button type="submit">Enregistrer mon adresse e-mail</button>
+      </form>
+    </details>
+
     <div id="tab-cards">
       <div class="filters">
         <select id="family-filter" aria-label="Famille de cartes">
@@ -58,6 +90,7 @@
           <option value="Banco">Carte Banco 1 Lecteur</option>
           <option value="Quiz">Cartes Quiz</option>
           <option value="Hasard">Carte Hasard</option>
+          <option value="Lecture accomplie">Cartes Lecture accomplie</option>
         </select>
         <input id="search" type="search" placeholder="Rechercher une carte…">
       </div>
@@ -96,7 +129,7 @@
   <section id="rules-section" hidden>
     <div class="rules">
       <h2>📜 Règles du jeu — Les Batostyles et la lecture</h2>
-      <p><strong>Le but :</strong> lire pour de vrai, valider tes cartes, cumuler le plus de points et collectionner les <strong>66 cartes différentes</strong> du jeu : 20 cartes Lecture basique, 20 cartes Lecture spéciale, 5 cartes Obstacle, 20 cartes Quiz et la carte Hasard.</p>
+      <p><strong>Le but :</strong> lire pour de vrai, valider tes cartes, cumuler le plus de points et collectionner les <strong>68 cartes différentes</strong> du jeu : 20 cartes Lecture basique, 20 cartes Lecture spéciale, 5 cartes Obstacle, 20 cartes Quiz, la carte Hasard et les 2 cartes Lecture accomplie (Le livre terminé et L'aidant et l'aidé).</p>
       <h3>Avant de commencer</h3>
       <ul>
         <li>Annonce toujours ton activité à l'adulte ou à l'observateur <strong>avant</strong> de commencer.</li>
@@ -106,13 +139,23 @@
       </ul>
       <h3>Les points par famille</h3>
       <ul>
-        <li><strong>Lecture basique et Lecture spéciale :</strong> réussite (niveau 2) = les points écrits sur la carte ; tentative non réussie (niveau 1) = +1 point. Ces cartes lecture peuvent aussi être choisies pour le Banco 1 Lecteur.</li>
+        <li><strong>Lecture basique :</strong> réussite (niveau 2) = les points écrits sur la carte ; tentative non réussie (niveau 1) = +1 point. Certaines cartes basiques sont associées à une autre carte basique (par exemple la carte duo 15 avec la carte 2, la carte 16 avec une des 5 premières, la carte 20 avec la carte 5) : on les annonce avant de commencer et on les valide en même temps, à la fin de la même activité, leurs points s'additionnent. Ces cartes peuvent aussi être choisies pour le Banco 1 Lecteur.</li>
+      </ul>
+      <h3>Les cartes Lecture spéciale : des cartes à anticiper !</h3>
+      <p>Les cartes Lecture spéciale correspondent chacune à un genre littéraire ou à un type d'ouvrage : roman d'aventure, roman policier, poésie, manga, magazine nature…</p>
+      <p>Pour certaines d'entre elles, en particulier quand la lecture est longue, comme un roman, la carte demande à être anticipée. Quand je choisis un genre littéraire et que je commence un ouvrage, j'anticipe la carte spéciale que je vais pouvoir valider pendant cette lecture.</p>
+      <p>Il faut parfois être bien rentré dans l'histoire pour pouvoir répondre à la contrainte demandée sur la carte : ni trop tôt, ni trop tard, mais au bon moment de mon avancée dans l'ouvrage. On ne choisit donc pas ces cartes au hasard, sans avoir commencé le livre : l'objectif est d'avancer dans la lecture, et à terme de terminer l'ouvrage.</p>
+      <p>La réponse que je vais apporter n'est pas forcément liée au temps de lecture indiqué sur la carte : elle dépend surtout de mon avancée dans le livre, le magazine ou l'ouvrage. En revanche, le temps de lecture indiqué sur la carte est obligatoire pour valider la carte : si la carte demande 15 minutes de lecture, je dois avoir lu 15 minutes avant de répondre à la contrainte demandée.</p>
+      <ul>
+        <li><strong>Lecture spéciale :</strong> réussite (niveau 2) = les points écrits sur la carte ; tentative non réussie (niveau 1) = +1 point. Ces cartes peuvent aussi être choisies pour le Banco 1 Lecteur.</li>
+        <li><strong>Lecture accomplie :</strong> réussite = 1000 points. La carte « Le livre terminé » est validable à l'infini, à chaque nouveau roman terminé, 1000 points à chaque fois. La carte « L'aidant et l'aidé » rapporte 1000 points à chaque lecteur qui réalise la même carte ensemble, en s'entraidant. Tentative = +1 point.</li>
         <li><strong>Obstacle :</strong> réussite = les points du TL ; tentative = +1 point.</li>
       </ul>
       <h3>La collection et le classement</h3>
       <ul>
-        <li>Chaque carte <strong>réussie</strong> rejoint ta collection. Une carte réussie plusieurs fois ne compte qu'<strong>une seule fois</strong> dans ton nombre de cartes différentes collectionnées, sur 66, mais elle rapporte ses points à chaque réussite.</li>
+        <li>Chaque carte <strong>réussie</strong> rejoint ta collection. Une carte réussie plusieurs fois ne compte qu'<strong>une seule fois</strong> dans ton nombre de cartes différentes collectionnées, sur 68, mais elle rapporte ses points à chaque réussite.</li>
         <li>Le <strong>classement des participants</strong> est trié d'abord par les points gagnés. À égalité de points, celui qui a collectionné le plus de cartes différentes passe devant.</li>
+        <li>Dans le classement, c'est ton <strong>pseudo</strong> qui apparaît, pas ton prénom et ton nom. Ton adresse e-mail, demandée à l'inscription, sert uniquement à t'envoyer un nouveau code si tu perds le tien : elle n'est jamais affichée dans le classement.</li>
       </ul>
       <h3>La carte Banco 1 Lecteur : le pari ! 🎲</h3>
       <ul>
@@ -120,7 +163,7 @@
         <li>Choisis une carte Lecture basique ou Lecture spéciale, lis-la, puis raconte ce que tu as lu à l'observateur en 1 minute maximum. Il peut te poser des questions.</li>
         <li>Le Banco <strong>remplace</strong> les points normaux de la carte lecture : on ne cumule pas les deux.</li>
         <li>Banco réussi : les points de la carte lecture sont <strong>multipliés par 10</strong>, et la carte lecture choisie rejoint ta collection. Banco raté : tu <strong>perds les points de la carte lecture</strong>.</li>
-        <li>La carte Banco 1 elle-même ne fait pas partie des 66 cartes à collectionner.</li>
+        <li>La carte Banco 1 elle-même ne fait pas partie des 68 cartes à collectionner.</li>
         <li>À la fin, annonce le résultat à l'observateur et réponds à ses questions sans confusion.</li>
       </ul>
       <h3>Les cartes Quiz : 10 questions par thème ! 🧠</h3>
@@ -137,7 +180,7 @@
         <li>Annonce la carte désignée à l'observateur et réalise-la en respectant ses contraintes. Impossible de changer de carte !</li>
         <li>Hasard réussi : les points de la carte désignée sont <strong>multipliés par 100</strong>, et la carte désignée rejoint ta collection. Hasard raté : tu gagnes les points de la carte désignée <strong>divisés par 100</strong>.</li>
         <li>Tu peux aussi demander un <strong>Quiz au hasard</strong> : la carte Hasard désigne alors une carte parmi les <strong>20 cartes Quiz</strong>, et tu réponds à ses 10 questions. Si tu réussis le quiz avec <strong>au moins 5 bonnes réponses</strong>, le score du quiz est <strong>multiplié par 100</strong> et la carte Quiz désignée rejoint ta collection. En dessous de 5 bonnes réponses, le score du quiz est <strong>divisé par 100</strong>.</li>
-        <li>La carte Hasard fait partie des 66 cartes à collectionner : un Hasard réussi la fait entrer dans ta collection, en plus de la carte désignée.</li>
+        <li>La carte Hasard fait partie des 68 cartes à collectionner : un Hasard réussi la fait entrer dans ta collection, en plus de la carte désignée.</li>
       </ul>
       <p>Bon jeu, et que le meilleur lecteur gagne ! 🃏</p>
             <p id="rules-back-row"><button type="button" id="rules-back">Retour</button></p>
@@ -157,6 +200,7 @@
     </form>
     <div id="admin-panel" hidden>
       <p><button type="button" id="admin-logout">Se déconnecter de l'administration</button></p>
+      <div id="admin-new-code" class="new-code-box" hidden></div>
       <h3>Classement des joueurs</h3>
       <div id="admin-ranking"></div>
       <h3 id="admin-history-title">Historique</h3>

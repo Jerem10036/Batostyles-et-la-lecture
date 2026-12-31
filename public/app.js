@@ -3,6 +3,7 @@ const $ = (id) => document.getElementById(id);
 let cards = [];
 let me = null; // { player, plays }
 let authMode = 'login';
+let legacyLogin = false;
 let adminState = null;
 let adminSelectedPlayer = null;
 let ranking = null;
@@ -54,30 +55,94 @@ function pointsText(points) {
 /* ---------- Authentification joueur ---------- */
 function setAuthMode(mode) {
   authMode = mode;
+  if (mode === 'register') legacyLogin = false;
   $('tab-login').classList.toggle('active', mode === 'login');
   $('tab-register').classList.toggle('active', mode === 'register');
   $('auth-submit').textContent = mode === 'login' ? 'Se connecter' : "S'inscrire et jouer";
-  $('auth-hint').hidden = mode !== 'register';
+  const register = mode === 'register';
+  const legacy = mode === 'login' && legacyLogin;
+  // Inscription : prénom, nom, pseudo, e-mail, code.
+  // Connexion : pseudo + code, ou prénom + nom + code en secours.
+  $('first-name-field').hidden = !(register || legacy);
+  $('last-name-field').hidden = !(register || legacy);
+  $('pseudo-field').hidden = legacy;
+  $('pseudo-hint').hidden = !register;
+  $('email-field').hidden = !register;
+  $('email-hint').hidden = !register;
+  $('auth-hint').hidden = !register;
+  $('legacy-login-row').hidden = register;
+  $('legacy-login-link').textContent = legacy
+    ? 'Se connecter avec mon pseudo'
+    : 'Compte créé avant les pseudos ou pseudo oublié ?';
+  $('first-name').required = register || legacy;
+  $('last-name').required = register || legacy;
+  $('pseudo').required = !legacy;
+  $('email').required = register;
   $('auth-error').textContent = '';
 }
 $('tab-login').addEventListener('click', () => setAuthMode('login'));
 $('tab-register').addEventListener('click', () => setAuthMode('register'));
+$('legacy-login-link').addEventListener('click', (event) => {
+  event.preventDefault();
+  legacyLogin = !legacyLogin;
+  setAuthMode('login');
+});
 $('auth-form').addEventListener('submit', async (event) => {
   event.preventDefault();
   $('auth-error').textContent = '';
+  const payload = { code: $('code').value };
+  if (authMode === 'register') {
+    payload.firstName = $('first-name').value;
+    payload.lastName = $('last-name').value;
+    payload.pseudo = $('pseudo').value;
+    payload.email = $('email').value;
+  } else if (legacyLogin) {
+    payload.firstName = $('first-name').value;
+    payload.lastName = $('last-name').value;
+  } else {
+    payload.pseudo = $('pseudo').value;
+  }
   try {
     await api(authMode === 'login' ? '/api/login' : '/api/register', {
       method: 'POST',
-      body: JSON.stringify({
-        firstName: $('first-name').value,
-        lastName: $('last-name').value,
-        code: $('code').value,
-      }),
+      body: JSON.stringify(payload),
     });
     await loadMe();
     toast(authMode === 'login' ? 'Bon retour !' : 'Bienvenue dans Les Batostyles et la lecture !');
   } catch (err) {
     $('auth-error').textContent = err.message;
+  }
+});
+$('complete-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  $('complete-error').textContent = '';
+  try {
+    await api('/api/profile', {
+      method: 'POST',
+      body: JSON.stringify({
+        pseudo: $('complete-pseudo').value,
+        email: $('complete-email').value,
+      }),
+    });
+    await loadMe();
+    toast('Compte complété, à toi de jouer !');
+  } catch (err) {
+    $('complete-error').textContent = err.message;
+  }
+});
+$('account-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  $('account-error').textContent = '';
+  try {
+    const data = await api('/api/profile', {
+      method: 'POST',
+      body: JSON.stringify({ email: $('account-email').value }),
+    });
+    me.player = data.player;
+    render();
+    toast('Adresse e-mail enregistrée.');
+  } catch (err) {
+    $('account-error').textContent = err.message;
   }
 });
 $('logout-btn').addEventListener('click', async () => {
@@ -99,18 +164,27 @@ async function loadMe() {
 }
 function render() {
   const logged = Boolean(me);
+  const needsCompletion = logged && me.player.needsProfileCompletion;
   $('auth-section').hidden = logged || !$('admin-section').hidden || !$('rules-section').hidden;
-  $('game-section').hidden = !logged;
+  $('complete-section').hidden = !needsCompletion;
+  $('game-section').hidden = !logged || needsCompletion;
   $('player-bar').hidden = !logged;
   if (logged) {
-    $('player-name').textContent = me.player.firstName + ' ' + me.player.lastName;
+    $('player-name').textContent = me.player.displayName;
     $('player-points').textContent = me.player.points + ' points';
     $('player-collection').textContent = '🃏 ' + me.player.distinctCards + ' / ' + me.player.totalCollectibleCards + ' cartes différentes';
     $('count-reussites').textContent = me.player.reussites;
     $('count-tentatives').textContent = me.player.tentatives;
-    renderCards();
-    renderPlays(true, $('reussites-list'));
-    renderPlays(false, $('tentatives-list'));
+    $('account-summary').textContent = 'Pseudo : ' + (me.player.pseudo || 'à choisir') +
+      ' · ' + me.player.firstName + ' ' + me.player.lastName;
+    if (document.activeElement !== $('account-email')) {
+      $('account-email').value = me.player.email || '';
+    }
+    if (!needsCompletion) {
+      renderCards();
+      renderPlays(true, $('reussites-list'));
+      renderPlays(false, $('tentatives-list'));
+    }
   }
 }
 function successPoints(card) { return card.points != null ? card.points : card.tl; }
@@ -421,7 +495,7 @@ function renderRanking() {
   ranking.players.forEach((player, index) => {
     const row = el('tr', me && player.id === me.player.id ? 'current-player' : null);
     row.appendChild(el('td', null, String(index + 1)));
-    row.appendChild(el('td', null, player.firstName + ' ' + player.lastName));
+    row.appendChild(el('td', null, player.displayName));
     row.appendChild(el('td', null, String(player.points)));
     row.appendChild(el('td', null, player.distinctCards + ' / ' + player.totalCollectibleCards));
     row.appendChild(el('td', null, String(player.reussites)));
@@ -489,6 +563,8 @@ $('admin-logout').addEventListener('click', async () => {
   await api('/api/admin/logout', { method: 'POST', body: '{}' }).catch(() => {});
   adminState = null;
   adminSelectedPlayer = null;
+  $('admin-new-code').hidden = true;
+  $('admin-new-code').replaceChildren();
   $('admin-panel').hidden = true;
   $('admin-login-form').hidden = false;
 });
@@ -510,7 +586,7 @@ function renderAdmin() {
   } else {
     const table = el('table');
     const head = el('tr');
-    for (const label of ['#', 'Joueur', 'Points', 'Cartes différentes', 'Réussites', 'Tentatives', 'Dernière partie', '']) {
+    for (const label of ['#', 'Pseudo', 'Joueur', 'Adresse e-mail', 'Points', 'Cartes différentes', 'Réussites', 'Tentatives', 'Dernière partie', '']) {
       head.appendChild(el('th', null, label));
     }
     table.appendChild(head);
@@ -518,13 +594,55 @@ function renderAdmin() {
       const row = el('tr', 'clickable');
       row.title = "Voir l'historique de ce joueur";
       row.appendChild(el('td', null, String(index + 1)));
+      row.appendChild(el('td', null, player.pseudo || '(à compléter)'));
       row.appendChild(el('td', null, player.firstName + ' ' + player.lastName));
+      const emailCell = el('td');
+      if (player.email) {
+        const mail = el('a', null, player.email);
+        mail.href = 'mailto:' + player.email;
+        mail.addEventListener('click', (event) => event.stopPropagation());
+        emailCell.appendChild(mail);
+      } else {
+        emailCell.textContent = '—';
+      }
+      row.appendChild(emailCell);
       row.appendChild(el('td', null, String(player.points)));
       row.appendChild(el('td', null, player.distinctCards + ' / ' + player.totalCollectibleCards));
       row.appendChild(el('td', null, String(player.reussites)));
       row.appendChild(el('td', null, String(player.tentatives)));
       row.appendChild(el('td', null, player.lastPlayedAt ? formatDate(player.lastPlayedAt) : '—'));
       const cell = el('td');
+      const newCode = el('button', null, 'Nouveau code');
+      newCode.type = 'button';
+      newCode.addEventListener('click', async (event) => {
+        event.stopPropagation();
+        if (!confirm('Générer un nouveau code pour ' + (player.pseudo || player.firstName) +
+            ' ? Son ancien code ne fonctionnera plus et il sera déconnecté.')) return;
+        try {
+          const data = await api('/api/admin/players/' + player.id + '/new-code',
+            { method: 'POST', body: '{}' });
+          const box = $('admin-new-code');
+          box.replaceChildren();
+          box.appendChild(el('p', null,
+            'Nouveau code de ' + (data.player.pseudo || data.player.firstName) +
+            ' (affiché une seule fois, copie-le maintenant' +
+            (data.player.email ? ' et envoie-le à ' + data.player.email : '') + ') :'));
+          const codeLine = el('p', 'new-code-value', data.temporaryCode);
+          box.appendChild(codeLine);
+          const copy = el('button', null, 'Copier le code');
+          copy.type = 'button';
+          copy.addEventListener('click', async () => {
+            try { await navigator.clipboard.writeText(data.temporaryCode); toast('Code copié.'); }
+            catch { toast('Copie impossible : recopie le code à la main.'); }
+          });
+          box.appendChild(copy);
+          box.hidden = false;
+          box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } catch (err) {
+          toast(err.message);
+        }
+      });
+      cell.appendChild(newCode);
       const del = el('button', null, 'Supprimer');
       del.type = 'button';
       del.addEventListener('click', async (event) => {
@@ -548,9 +666,10 @@ function renderAdmin() {
   history.replaceChildren();
   const selected = adminState.players.find((p) => p.id === adminSelectedPlayer);
   $('admin-history-title').textContent = selected
-    ? 'Historique de ' + selected.firstName + ' ' + selected.lastName + ' (clique à nouveau sur la ligne pour tout afficher)'
+    ? 'Historique de ' + (selected.pseudo || selected.firstName) + ' (' + selected.firstName + ' ' + selected.lastName + ') (clique à nouveau sur la ligne pour tout afficher)'
     : 'Historique de tous les joueurs';
-  const nameById = new Map(adminState.players.map((p) => [p.id, p.firstName + ' ' + p.lastName]));
+  const nameById = new Map(adminState.players.map((p) => [p.id,
+    (p.pseudo ? p.pseudo + ' (' : '') + p.firstName + ' ' + p.lastName + (p.pseudo ? ')' : '')]));
   const plays = adminState.plays.filter((p) => !adminSelectedPlayer || p.playerId === adminSelectedPlayer);
   if (!plays.length) {
     history.appendChild(el('p', 'empty', 'Aucune validation pour le moment.'));
@@ -572,6 +691,7 @@ function renderAdmin() {
 }
 
 /* ---------- Démarrage ---------- */
+setAuthMode('login');
 (async () => {
   await loadCards().catch(() => { cards = []; });
   await loadMe();

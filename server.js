@@ -1075,6 +1075,7 @@ const MIME = {
   '.png': 'image/png',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
 };
 function serveStatic(req, res, url) {
   let pathname = decodeURIComponent(url.pathname);
@@ -1102,7 +1103,7 @@ function serveStatic(req, res, url) {
     const ext = path.extname(filePath).toLowerCase();
     res.writeHead(200, {
       'Content-Type': MIME[ext] || 'application/octet-stream',
-      'Cache-Control': ext === '.jpg' ? 'public, max-age=604800' : 'no-cache',
+      'Cache-Control': (ext === '.jpg' || ext === '.png') ? 'public, max-age=604800' : 'no-cache',
     });
     res.end(data);
     });

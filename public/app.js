@@ -696,3 +696,63 @@ setAuthMode('login');
   await loadCards().catch(() => { cards = []; });
   await loadMe();
 })();
+
+/* ---------- Version installable (application sur smartphone) ---------- */
+(function initInstall() {
+  const box = $('install-box');
+  if (!box) return;
+
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches
+    || window.navigator.standalone === true;
+  if (isStandalone) return; // déjà installée et ouverte depuis l'icône
+
+  let dismissed = false;
+  try { dismissed = localStorage.getItem('batostyles-install-dismissed') === '1'; } catch (e) { /* stockage indisponible */ }
+  if (dismissed) return;
+
+  const isIos = /iphone|ipad|ipod/i.test(window.navigator.userAgent)
+    || (window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1);
+  let deferredPrompt = null;
+
+  const showBox = () => { box.hidden = false; };
+
+  // Android / Chrome : le navigateur propose l'installation.
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    deferredPrompt = event;
+    $('install-btn').hidden = false;
+    showBox();
+  });
+
+  // iPhone / iPad : pas de bouton automatique, on montre les étapes Safari.
+  if (isIos) showBox();
+
+  $('install-btn').addEventListener('click', async () => {
+    if (!deferredPrompt) {
+      $('install-help').hidden = false;
+      return;
+    }
+    deferredPrompt.prompt();
+    const choice = await deferredPrompt.userChoice.catch(() => null);
+    deferredPrompt = null;
+    if (choice && choice.outcome === 'accepted') box.hidden = true;
+  });
+
+  $('install-help-btn').addEventListener('click', () => {
+    const help = $('install-help');
+    help.hidden = !help.hidden;
+  });
+
+  $('install-dismiss').addEventListener('click', () => {
+    box.hidden = true;
+    try { localStorage.setItem('batostyles-install-dismissed', '1'); } catch (e) { /* stockage indisponible */ }
+  });
+
+  window.addEventListener('appinstalled', () => { box.hidden = true; });
+})();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => { /* le site marche sans */ });
+  });
+}

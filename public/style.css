@@ -131,3 +131,14 @@ tr.current-player { background: #fff3cf; font-weight: 700; }
   font-size: 1.6rem; font-weight: 800; letter-spacing: 2px; margin: 8px 0;
   user-select: all;
 }
+
+/* Encart « Installer l'application » */
+#install-box {
+  max-width: 640px; margin: 0 auto 16px; background: #fff;
+  border: 2px solid #222; border-radius: 16px; padding: 16px 20px; line-height: 1.5;
+}
+#install-box .install-title { font-size: 1.15rem; font-weight: 800; margin: 0 0 6px; }
+#install-box p { margin: 6px 0; }
+#install-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+#install-actions button { flex: 1; min-width: 150px; }
+#install-help { margin-top: 10px; border-top: 1.5px dashed #bbb; padding-top: 8px; }

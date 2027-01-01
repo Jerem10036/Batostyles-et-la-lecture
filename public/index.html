@@ -4,7 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les Batostyles et la lecture</title>
+<meta name="description" content="Lis, valide tes cartes et collectionne les 68 cartes ! Cartes-défis de lecture, Quiz en ligne et classement par pseudo.">
 <link rel="stylesheet" href="/style.css">
+<!-- Version installable sur smartphone (application) -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#ff9f1c">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Batostyles">
 </head>
 <body>
 <header>
@@ -19,6 +29,22 @@
 </header>
 
 <main>
+  <!-- Installer l'application sur le smartphone -->
+  <section id="install-box" hidden>
+    <p class="install-title">📱 Mets le jeu sur ton téléphone !</p>
+    <p>Installe <strong>Les Batostyles et la lecture</strong> comme une application : une icône sur ton écran d'accueil, le jeu en plein écran, avec ton compte, tes points et ta collection. C'est gratuit et ça ne prend presque pas de place.</p>
+    <p id="install-actions">
+      <button type="button" id="install-btn" class="primary" hidden>Installer l'application</button>
+      <button type="button" id="install-help-btn">Comment l'installer ?</button>
+      <button type="button" id="install-dismiss">Plus tard</button>
+    </p>
+    <div id="install-help" hidden>
+      <p><strong>Sur iPhone ou iPad (avec Safari) :</strong> touche le bouton <strong>Partager</strong> (le carré avec une flèche vers le haut), puis <strong>« Sur l'écran d'accueil »</strong>, puis <strong>« Ajouter »</strong>. L'icône Batostyles apparaît sur ton écran d'accueil.</p>
+      <p><strong>Sur Android (avec Chrome) :</strong> touche le bouton <strong>« Installer l'application »</strong> ci-dessus s'il s'affiche, sinon touche les <strong>trois points ⋮</strong> en haut à droite, puis <strong>« Installer l'application »</strong> ou <strong>« Ajouter à l'écran d'accueil »</strong>.</p>
+      <p>Ensuite, ouvre le jeu depuis son icône et connecte-toi avec ton pseudo et ton code, comme d'habitude.</p>
+    </div>
+  </section>
+
   <!-- Connexion / inscription -->
   <section id="auth-section">
     <div class="auth-tabs">
